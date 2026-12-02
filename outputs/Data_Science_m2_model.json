@@ -1,0 +1,1395 @@
+{
+  "meta": {
+    "subject_id": "subject1_data_science",
+    "doc_id": "Data_Science",
+    "num_pages": 117,
+    "num_sections": 66,
+    "num_content_sections": 45,
+    "num_tables": 9,
+    "num_figures": 38
+  },
+  "sections": [
+    {
+      "id": "sec-f0",
+      "number": null,
+      "title": "About PA-ADOPT",
+      "level": 1,
+      "type": "frontmatter",
+      "parent_id": null,
+      "char_count": 523,
+      "text": "About PA-ADOPT\n\nThe Pennsylvania Alliance for Design of Open Textbooks (PA-ADOPT) is made up \nof four participating institutions from the Pennsylvania State System of Higher \nEducation (PASSHE) that are all regional and primarily undergraduate \ninstitutions, situated in Southeastern Pennsylvania. The PA-ADOPT project \naddresses gaps in the open textbook marketplace, improves student learning, \nand mitigates rising student costs. PA-ADOPT was made possible by the US \nDepartment of Education Open Textbook Pilot Program.",
+      "page_start": 3,
+      "page_end": 4
+    },
+    {
+      "id": "sec-f1",
+      "number": null,
+      "title": "Preface",
+      "level": 1,
+      "type": "frontmatter",
+      "parent_id": null,
+      "char_count": 772,
+      "text": "Preface\n\nData science is the process of representing models that fit data. Its goal is to \npredict future output based on past observations of inputs. In data science, one \ncollects information and interprets it to make decisions.\n\nA data scientist must have programming skills and an understanding of \nmathematics and statistical concepts. The first part of this book is an introduction \nto Python programming, which is a highly used language by data scientists, and \nthe second part is an introduction to machine learning and statistical knowledge \nrequired for data science. Python is a popular programming language because of \nits scalability, readability, and strong community support. But perhaps the most \nimportant aspect is its extensive libraries and frameworks.",
+      "page_start": 4,
+      "page_end": 5
+    },
+    {
+      "id": "sec-f2",
+      "number": null,
+      "title": "About OER",
+      "level": 1,
+      "type": "frontmatter",
+      "parent_id": null,
+      "char_count": 694,
+      "text": "About OER\n\nOpen Educational Resources (OER) are instructional, learning, and research \nmaterials, digital or non, that are open-source and in the public domain or that \nare licensed so that users have free and perpetual permission to engage in the \nfollowing activities:\n\n• Retain: the right to make, own, and control copies of the content\n\n• Reuse: the right to use the content in a wide range of ways\n\n• Revise: the right to adapt, adjust, modify, or alter the content itself\n\n• Remix: the right to combine the original or revised content with other open\n\ncontent to create something new\n\n• Redistribute: the right to share copies of the original content, revisions,\n\nand remixes with others.",
+      "page_start": 5,
+      "page_end": 6
+    },
+    {
+      "id": "sec-f3",
+      "number": null,
+      "title": "Table of Contents",
+      "level": 1,
+      "type": "frontmatter",
+      "parent_id": null,
+      "char_count": 2024,
+      "text": "Table of Contents\n\nAbout PA-ADOPT\t\n \n3\n\nPreface\t\n \n4\n\nAbout OER\t\n \n5\n\nTable of Contents\t\n \n6\n\n1. Installing Python\t\n \n8\n\n2. Introduction to Programming\t\n \n10\n\n2.1. Variables\t\n \n11\n\n2.1.1. Boolean Variables\t\n \n13\n\n2.1.2. Random Variables\t\n \n15\n\n2.2. Strings\t\n \n15\n\n2.3. ASCII Code\t\n \n16\n\n2.4. Practice Questions\t\n \n21\n\n3. Decision Structures\t\n \n22\n\n3.1. Nested Decision Structures\t\n \n23\n\n3.2. Practice Questions\t\n \n25\n\n4. Repetitions\t\n \n27\n\n4.1. While Loops\t\n \n27\n\n4.2. For Loops\t\n \n29\n\n4.3. Practice Questions\t\n \n32\n\n4.4. Nested Loops\t\n \n33\n\n4.5. Practice Questions\t\n \n34\n\n5. Functions\t\n \n37\n\n5.1. Void and Value Returning Functions\t\n \n38\n\n5.2. Passing Data to and From Functions\t\n \n39\n\n5.3. Mathematical Built-in Functions\t\n \n40\n\n5.4. Practice Questions\t\n \n42\n\n6. Recursion\t\n \n43\n\n7. File Access\t\n \n45\n\n7.1. Read From a File\t\n \n46\n\n7.2. Write to a File\t\n \n46\n\n7.2.1. New File\t\n \n47\n\n7.2.2. An Existing File\t\n \n47\n\n7.3. Notable Built-in Functions\t\n \n47\n\n7.4. Practice Questions\t\n \n49\n\n8. Lists\t\n \n50\n\n8.1. Practice Questions\t\n \n55\n\n9. Arrays\t\n \n56\n\n9.1 Practice Questions\t\n \n57\n\n10. Plotting Graphs\t\n \n58\n\n11. Object Oriented Programming\t\n \n65\n\n11.1 Constructor\t\n \n66\n\n11.2 Inheritance\t\n \n66\n\n11.3 Polymorphism\t\n \n67\n\n12. Using Python Packages\t\n \n69\n\n13. Python and Graph Theory\t\n \n71\n\n13.1 Networkx\t\n \n72\n\n13.2 Matplotlib\t\n \n75\n\n14. Python and Machine Learning\t\n \n77\n\n14.1 Supervised Learning\t\n \n78\n\n14.1.2 Regression\t\n \n78\n\n14.1.3 Linear Functions\t\n \n78\n\n14.1.4 Polynomial Functions\t\n \n79\n\n14.2. Unsupervised Learning\t\n \n81\n\n15. Python and Statistics\t\n \n84\n\n15.1 Standardizing Data by Scaling\t\n \n86\n\n15.2 T-Test\t\n \n87\n\nReferences\t\n \n89\n\nAppendix\t\n \n90\n\nSolutions for Practice Questions (2.4)\t\n \n90\n\nSolutions for Practice Questions (3.2)\t\n \n93\n\nSolutions for Practice Questions (4.3)\t\n \n99\n\nSolutions for Practice Questions (4.5)\t\n \n103\n\nSolutions for Practice Questions (5.4)\t\n \n106\n\nSolutions for Practice Questions (7.4)\t\n \n110\n\nSolutions for Practice Questions (8.1)\t\n \n114\n\nSolutions for Practice Questions (9.1)\t\n115",
+      "page_start": 6,
+      "page_end": 8
+    },
+    {
+      "id": "sec-1",
+      "number": "1",
+      "title": "Installing Python",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 2402,
+      "text": "1. Installing Python\n\nA computer program is a list of step-by-step instructions to solve a given \nproblem. Imagine you need to have a typewritten essay. The first issue is in what \nlanguage the essay should be written: English, French, German, etc. Then, you \nneed to use software to type in your essay. Programming languages recognize \nonly plain text files that use a character encoding American Standard Code for \nInformation Interchange (ASCII) to represent numbers, letters, and symbols.\n\nHere, we will use Python as our programming language, so you will need to \ninstall Python 3.12 (the latest version of this writing) or a later version, as \ndepicted in Figure 1-1.\n\nPython is available for Windows, Mac, and other platforms. When you install the \nPython interpreter, IDLE will also automatically be installed. IDLE is an integrated \ndevelopment environment for Python—a Python shell is depicted in Figure 1-2.\n\n8\n\nFigure 1-1 Python Interpreter\n\nFigure 1-2 Screenshot of Python shell\n\nUsing a Python shell, you can test your Python program in an interactive mode. \nOr you can use the text editor to type in your Python program; this is called \nscript mode. Python keywords are displayed in orange, comments are shown in \nred, string literals are indicated in green, and built-in functions are displayed in \npurple. The syntax of Python is easy so beginners can learn Python with no \ndifficulty. (Python is named after a comedy show, Monty Python.) Python has \nseveral applications, including web development, machine learning, and data \nanalysis.\n\nA high-level language lets you create programs without knowing how the internal \nunits of a computer work. A compiler translates a high-level language into a \nmachine language program. Machine language programs can then be executed at \nany time. Python uses an interpreter, which translates and runs in a high-level \nlanguage.\n\nDownload Python from their website. Installation steps are simple: accept the \nagreement and finish the installation. There are many helpful Python resources \non the web, such as:\n\n• Python Software Foundation\n\n• Python Documentation\n\nRunning Python programs: Mistakes in programs are called errors. IDLE catches \nsyntax errors; run time errors only occur while a program runs. When an error \noccurs, Python stops executing and instead displays several lines of text \ncontaining helpful information about the error.\n\n9",
+      "page_start": 8,
+      "page_end": 10
+    },
+    {
+      "id": "sec-2",
+      "number": "2",
+      "title": "Introduction to Programming",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1809,
+      "text": "2. Introduction to Programming\n\nProgramming is the process of writing computer programs. Python is a \nstraightforward but powerful object-oriented programming language. A built-in \nfunction in Python is called a function, which is a prewritten program. Let us \nbegin with print(argument), which is a widely used function. Consider the Python \nstatement of print(“west”); the argument is the message you write inside \nparentheses. The word “west” is a word or a phrase but in Python, it is \nconsidered a string literal and is the program's output, which will be displayed on \nthe screen.\n\nBy default, the operating system connects standard output to the terminal \nwindow. String literal is any text that is enclosed in quotation marks. The quotes \nsurrounding a string are called delimiters because they tell Python where a string \nbegins and ends.\n\nTo display a string literal, you can use single-quote marks (‘’) or double-quote \nmarks (“”). If you have multiple arguments in a print () function, they are \nseparated by a space when they are displayed.\n\n• Use sep to specify how to separate multiple items.\n\n• Python inserts a space between each of the arguments of the print\n\nfunction.\n\n• Use \\n to display the output on the following line.\n\n• Use \\’ or \\” to display single-quote or double-quote marks.\n\n• The print( ) function automatically advances to the following line.\n\n• Use end to keep the print function from advancing to the following line.\n\n• To deal with long strings, break them into multiple lines and put a\n\nbackslash at the end of every line except for the last line.\n\nComments improve the readability of a program, but they do not change the \noutcome of a program. Use the # symbol to mark the start of a line as a \ncomment line. For comments that span several lines, use triple quotes.\n\n10",
+      "page_start": 10,
+      "page_end": 11
+    },
+    {
+      "id": "sec-2.1",
+      "number": "2.1",
+      "title": "Variables",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-2",
+      "char_count": 3251,
+      "text": "2.1. Variables\n\nThe variable is a symbolic name representing a value whose associated value \nmay change. A variable must first be created to be utilized. Variables keep values \naccessible. Values are assigned to variable names using the assignment operator \n=. The assignment operator takes the value to the right side of the operation and \ngives it to the name on the left side of the operator.\n\nA variable can be overwritten for any number of times, but only the latest one \nwill be used in the program. Consider the following statements:\n\nname= ‘West’\n\nname= ‘Chester’\n\nname= ‘University’\n\nThe variable name is being overwritten, the latest value assigned to the variable \nname is university, and the program cannot access the old values of the variable \nname. To name a variable, you must follow specific rules:\n\n• Names are case-sensitive, so a variable named temp differs from one\n\nnamed Temp.\n\n• The name of a variable cannot contain space.\n\n• The first symbol must be a letter between a to z or A to Z.\n\n• After the first symbol, you may use any letter, digit, or underscore symbol.\n\n• The first symbol can be the underscore symbol.\n\n• Descriptive names are better than short names.\n\n• Limiting variable names to a maximum of three or four is a good rule of\n\nthumb.\n\n• Do not use Python keywords; Here is a list of some Python keywords: and,\n\ndef, elif, else, FALSE, for, if, import, in, not, or, pass, return, TRUE, and \nwhile.\n\nThere are different numerical types in Python, such as integers and float. \nConsider 7 and 7.1234, both are numerical values, the first one is an integer and \nthe second one is a float. int() and float() can produce numbers of a specific\n\n11\n\ntype. Int() returns an integer constructed from a number or string. Float() \nreturns a floating-point number built from a number or string.\n\nFloating-point numbers always have at least one decimal place of precision. \nPython supports mixed arithmetic: when a binary arithmetic operator has \noperands of different numeric types, the operand with the narrower type is \nwidened, where the integer is more limited than the floating point.\n\nTo read data from the keyboard as input, use the input(prompt) function, which \nreads a line from input and converts it to a string (stripping a trailing new line). \nIf the prompt argument is present, it is written to standard output. Consider the \nfollowing two statements:\n\nname= input (‘Please enter a name’)\n\nprint (name)\n\nThis is a Python program to get input from the user. The string literal is the \nprompt displayed on the screen, and the print statement will show the input on \nthe screen.\n\nOne primary reason to use a variable is to remember a value from one part of a \nprogram to be used in another part. Let's assume that we need to have three \nvariables, and we call them x, y, and z. If\n\nx = 10\n\ny = 100\n\nz = -2\n\ny = 10\n\nx = x + y + z\n\nThen, variable x is initialized with the value of 10; variable y is initially 100, then \noverwritten by 10, and the final value of x is 18.\n\nAll numeric types support the four primary mathematical operations: sum (+), \ndifference (-), product (*), and quotient (/). Additionally, you can use the \nfollowing operations: exponent (**), floored quotient (//), and the remainder \n(%).\n\n12",
+      "page_start": 11,
+      "page_end": 13
+    },
+    {
+      "id": "sec-2.1.1",
+      "number": "2.1.1",
+      "title": "Boolean Variables",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-2.1",
+      "char_count": 2431,
+      "text": "2.1.1. Boolean Variables\n\nBoolean variables: Any object can be tested for truth value in conditional \nstatements. A Boolean variable is either true or false. Boolean returns zero for \nfalse and one for true. You can use and, or and not to combine Boolean variables. \nTable 2-1. depicts the logical meaning of using and, or operators.\n\nAND operator takes two expressions and generates one new expression that is \ntrue if both expressions are true. OR operator takes two expressions and \ngenerates one new expression that is true if at least one of the expressions is \ntrue.\n\nPrecedence of operation: To determine which operation needs to be evaluated \nfirst, an operator with the highest precedence will be considered first if an \nexpression has more than one operator.\n\nThe highest priority is given to the following:\n\n• exponentiation\n\n• remainder, multiplication, division\n\n• sum and difference\n\nPython provides several ways to format a text. F-string embeds expressions \ninside string literals. F-string is an expression that will be evaluated at run time \nand is not a constant value. A string must end with the same character; if it \nbegins with a single quote, it must end with a single quote.\n\nF-strings are string literals that have an f before the opening quotation mark. \nInclude Python expressions enclosed in curly braces. Python will replace those \nexpressions with their resulting values.\n\nP\nQ\nP AND Q\nP OR Q\n\nTRUE\nTRUE\nTRUE\nTRUE\n\nTRUE\nFALSE\nFALSE\nTRUE\n\nFALSE\nTRUE\nFALSE\nTRUE\n\nFALSE\nFALSE\nFALSE\nFALSE\n\nTable 2-1 Logical And, Or\n\n13\n\nConsider the following statements in Python:\n\nnumber = 1234.56\n\nprint (f’{number}’)\n\nprint (f’{number:10.4f}’)\n\nprint (f’{number:.1f}’)\n\nprint (f’{number:,.5f}’)\n\nThis example illustrates formatting a given number in four different ways. The \nnumber after the “:” represents the width of the displayed output, the number \nafter the “.” means the total number of digits after the decimal point and will be \nrounded up or down accordingly, “,” is used to separate every three digits from \nthe integer part of the number.\n\nA Python program to convert a degree from Fahrenheit to Celsius can be written \nas follows:\n\nF = 212\n\nC = (F – 32) * 5/9\n\nprint (C)\n\nAnother example is to write a Python program to convert seconds into hours, \nminutes, and seconds. We may have the following program:\n\nNum = 86400\n\nH = Num / 3600\n\nM = (Num % 3600) // 60\n\nS = Num % 60\n\nprint (H, “:”, M, “:”, S)\n\n14",
+      "page_start": 13,
+      "page_end": 15
+    },
+    {
+      "id": "sec-2.1.2",
+      "number": "2.1.2",
+      "title": "Random Variables",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-2.1",
+      "char_count": 978,
+      "text": "2.1.2. Random Variables\n\nThere are several ways to generate random numbers in Python using its \nfunctions. The built-in random() function generates a random float number \nbetween 0.0 and 1.0, with 53-bit precision. Each time this function is called, it \nreturns values uniformly distributed in the given range.\n\nA Python program can gain access to another Python program by importing. By \nimporting, you bind two or more programs together. The interpreter has built-in \nfunctions, such as the print() function. If a function is not part of the standard \nlibrary of Python, then you need to use import to bind it to your Python program; \nfor example, you may write it as the following:\n\nimport random\n\nnumber = random.randint (5,10)\n\nprint (number)\n\nwhich generates a random number in the given range; the randomly generated \nnumber includes five and ten. The built-in randint(a,b) function generates a \nrandom number that is an integer and is between a and b, including a and b.",
+      "page_start": 15,
+      "page_end": 15
+    },
+    {
+      "id": "sec-2.2",
+      "number": "2.2",
+      "title": "Strings",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-2",
+      "char_count": 1450,
+      "text": "2.2. Strings\n\nThe string is a primary data type in Python. Strings are used to represent texts. \nA string contains individual symbols or elements. Another built-in function in \nPython is len(), which returns the total number of elements in each string.\n\nOne can access each string element in Python by referring to its index. Indices \nstart from zero and proceed with increments of one at a time. Therefore, every \nelement of a string has a numbered position. Consider a string such as Name = \n“ABCD”; here, Name [0] is A, Name [1] is B, and so on.\n\nSometimes, we may need to select more than one element of a string, \ntechnically a span of elements is called a slice. To get a slice of the above Name \nvariable in Python, one can have Name [start: end], which returns elements \nstarting at position start, up to (not including) the element at position end.\n\nStrings are immutable, which means they cannot be changed once they have \nbeen created. The “+” operator concatenates two strings; this means “1” + “2” is \n“12” and not “3”. If the element on either side of “+” is a string, Python performs \nconcatenation; if both sides are numbers, then it is a mathematical addition.\n\n15\n\nIn Python, one can multiply a string by an integer, which will result in displaying \nthe string for an integer number of times. However, you cannot multiply two \nstrings. One can convert strings to numeral values by use of int(input(prompt)) \nor float(input(prompt)).",
+      "page_start": 15,
+      "page_end": 16
+    },
+    {
+      "id": "sec-2.3",
+      "number": "2.3",
+      "title": "ASCII Code",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-2",
+      "char_count": 5033,
+      "text": "2.3. ASCII Code\n\nThe American Standard Code for Information Interchange is called ASCII and is \nused for communication between computers. In this coding system, each \ncharacter and symbol is translated into a code readable by computers.\n\nASCII uses one byte of memory to display symbols, therefore it only displays 256 \npossible characters. This includes numbers, capital and lowercase letters, and a \nfew more symbols. This is not enough and a new standard has been created and \nis called Unicode, which utilizes more than one byte supports more than 65,000 \ncharacters, and includes all letters from all international languages and symbols. \nTable 2-2 depicts the ASCII table.\n\nDEC.\nHEX.\nSymbol\nSymbol Description\n\n0\n00h\nNULL\n(Null character)\n\n1\n01h\nSOH\n(Start of Header)\n\n2\n02h\nSTX\n(Start of Text)\n\n3\n03h\nETX\n(End of Text)\n\n4\n04h\nEOT\n(End of Transmission)\n\n5\n05h\nENQ\n(Enquiry)\n\n6\n06h\nACK\n(Acknowledgement)\n\n7\n07h\nBEL\n(Bell)\n\n8\n08h\nBS\n(Backspace)\n\n9\n09h\nHT\n(Horizontal Tab)\n\n10\n0Ah\nLF\n(Line feed)\n\n11\n0Bh\nVT\n(Vertical Tab)\n\n12\n0Ch\nFF\n(Form feed)\n\n13\n0Dh\nCR\n(Carriage return)\n\n14\n0Eh\nSO\n(Shift Out)\n\n15\n0Fh\nSI\n(Shift In)\n\n16\n10h\nDLE\n(Data link escape)\n\n17\n11h\nDC1\n(Device control 1)\n\n18\n12h\nDC2\n(Device control 2)\n\n16\n\n19\n13h\nDC3\n(Device control 3)\n\n20\n14h\nDC4\n(Device control 4)\n\n21\n15h\nNAK\n(Negative acknowledgement)\n\n22\n16h\nSYN\n(Synchronous idle)\n\n23\n17h\nETB\n(End of transmission block)\n\n24\n18h\nCAN\n(Cancel)\n\n25\n19h\nEM\n(End of medium)\n\n26\n1Ah\nSUB\n(Substitute)\n\n27\n1Bh\nESC\n(Escape)\n\n28\n1Ch\nFS\n(File separator)\n\n29\n1Dh\nGS\n(Group separator)\n\n30\n1Eh\nRS\n(Record separator)\n\n31\n1Fh\nUS\n(Unit separator)\n\n32\n20h\n \n(Space)\n\n33\n21h\n!\n(Exclamation mark)\n\n34\n22h\n\"\n(Quotation mark; quotes)\n\n35\n23h\n#\n(Number sign)\n\n36\n24h\n$\n(Dollar sign)\n\n37\n25h\n%\n(Percent sign)\n\n38\n26h\n&\n(Ampersand)\n\n39\n27h\n'\n(Apostrophe)\n\n40\n28h\n(\n(round brackets or parentheses)\n\n41\n29h\n)\n(round brackets or parentheses)\n\n42\n2Ah\n*\n(Asterisk)\n\n43\n2Bh\n+\n(Plus sign)\n\n44\n2Ch\n,\n(Comma)\n\n45\n2Dh\n-\n(Hyphen)\n\n46\n2Eh\n.\n(Dot, full stop)\n\n47\n2Fh\n/\n(Slash)\n\n48\n30h\n0\n(number zero)\n\n49\n31h\n1\n(number one)\n\n50\n32h\n2\n(number two)\n\n51\n33h\n3\n(number three)\n\n52\n34h\n4\n(number four)\n\nDEC.\nHEX.\nSymbol\nSymbol Description\n\n17\n\n53\n35h\n5\n(number five)\n\n54\n36h\n6\n(number six)\n\n55\n37h\n7\n(number seven)\n\n56\n38h\n8\n(number eight)\n\n57\n39h\n9\n(number nine)\n\n58\n3Ah\n:\n(Colon)\n\n59\n3Bh\n;\n(Semicolon)\n\n60\n3Ch\n<\n(Less-than sign)\n\n61\n3Dh\n=\n(Equals sign)\n\n62\n3Eh\n>\n(Greater-than sign; Inequality)\n\n63\n3Fh\n?\n(Question mark)\n\n64\n40H\n@\n(At sign)\n\n65\n41h\nA\n(Capital A)\n\n66\n42h\nB\n(Capital B)\n\n67\n43h\nC\n(Capital C)\n\n68\n44h\nD\n(Capital D)\n\n69\n45h\nE\n(Capital E)\n\n70\n46h\nF\n(Capital F)\n\n71\n47h\nG\n(Capital G)\n\n72\n48h\nH\n(Capital H)\n\n73\n49h\nI\n(Capital I)\n\n74\n4Ah\nJ\n(Capital J)\n\n75\n4Bh\nK\n(Capital K)\n\n76\n4Ch\nL\n(Capital L)\n\n77\n4Dh\nM\n(Capital M)\n\n78\n4Eh\nN\n(Capital N)\n\n79\n4Fh\nO\n(Capital O)\n\n80\n50h\nP\n(Capital P)\n\n81\n51h\nQ\n(Capital Q)\n\n82\n52h\nR\n(Capital R)\n\n83\n53h\nS\n(Capital S)\n\n84\n54h\nT\n(Capital T)\n\n85\n55h\nU\n(Capital U)\n\n86\n56h\nV\n(Capital V)\n\nDEC.\nHEX.\nSymbol\nSymbol Description\n\n18\n\n87\n57h\nW\n(Capital W)\n\n88\n58h\nX\n(Capital X)\n\n89\n59h\nY\n(Capital Y)\n\n90\n5Ah\nZ\n(Capital Z)\n\n91\n5Bh\n[\n(square brackets or box brackets)\n\n92\n5Ch\n\\\n(Backslash)\n\n93\n5Dh\n]\n(square brackets or box brackets)\n\n94\n5Eh\n^\n(Caret or circumflex accent)\n\n95\n5Fh\n_\n(underscore, understrike, underbar or low line)\n\n96\n60h\n`\n(Grave accent)\n\n97\n61h\na\n(Lowercase a)\n\n98\n62h\nb\n(Lowercase b)\n\n99\n63h\nc\n(Lowercase c)\n\n100\n64h\nd\n(Lowercase d)\n\n101\n65h\ne\n(Lowercase e)\n\n102\n66h\nf\n(Lowercase f)\n\n103\n67h\ng\n(Lowercase g)\n\n104\n68h\nh\n(Lowercase h)\n\n105\n69h\ni\n(Lowercase i)\n\n106\n6Ah\nj\n(Lowercase j)\n\n107\n6Bh\nk\n(Lowercase k)\n\n108\n6Ch\nl\n(Lowercase l)\n\n109\n6Dh\nm\n(Lowercase m)\n\n110\n6Eh\nn\n(Lowercase n)\n\n111\n6Fh\no\n(Lowercase o)\n\n112\n70h\np\n(Lowercase p)\n\n113\n71h\nq\n(Lowercase q)\n\n114\n72h\nr\n(Lowercase r)\n\n115\n73h\ns\n(Lowercase s)\n\n116\n74h\nt\n(Lowercase t)\n\n117\n75h\nu\n(Lowercase u)\n\n118\n76h\nv\n(Lowercase v)\n\n119\n77h\nw\n(Lowercase w)\n\n120\n78h\nx\n(Lowercase x)\n\nDEC.\nHEX.\nSymbol\nSymbol Description\n\n19\n\nEvery character in the Unicode System has a numerical equivalent. Python \nutilizes built-in functions such as chr() and ord() for these coding systems. Use \nchr() to get the numerical value of a character and use ord() to get the character \nequivalent to a numerical value.\n\nTable 2-3 depicts Python print() commands, which use some of the above built-in \nfunctions.\n\n121\n79h\ny\n(Lowercase y)\n\n122\n7Ah\nz\n(Lowercase z)\n\n123\n7Bh\n{\n(curly brackets or braces)\n\n124\n7Ch\n|\n(vertical-bar, vbar, vertical line or vertical slash)\n\n125\n7Dh\n}\n(curly brackets or braces)\n\n126\n7Eh\n~\n(Tilde; swung dash)\n\n127\n20h\nDEL\n(Delete)\n\nDEC.\nHEX.\nSymbol\nSymbol Description\n\nTable 2-2 ASCII Characters\n\nCode\nOutput\n\nprint(ord('A'))\nAn Integer representing character A is 65\n\nprint(ord('a'))\nAn Integer representing character a is 97\n\nprint(chr(65))\nA character representing unicode 65 is A\n\nprint(\"\\u221a\")\n√ (The symbol of square root)\n\nprint(\"\\u270E\")\n✎ (A symbol of a pen pointing at right)\n\nprint(“\\u2709\")\n✉ (A symbol of an envelope)\n\nTable 2-3 Some special symbols using ASCII extended characters\n\n20",
+      "page_start": 16,
+      "page_end": 21
+    },
+    {
+      "id": "sec-2.4",
+      "number": "2.4",
+      "title": "Practice Questions",
+      "level": 3,
+      "type": "practice",
+      "parent_id": "sec-2",
+      "char_count": 896,
+      "text": "2.4. Practice Questions\n\n1. Write a Python program to get a number, then calculate its squared and cubed\n\nvalue.\n\n2. Write a Python program to get a number such as n as input and then calculate\n\n.\n\n3. Write a Python program to get a number that contains three digits and then\n\ndisplay each digit on a single line.\n\n4. Write a Python program to get a circle's radius and calculate its area.\n\n5. Write a Python program to find the roots of a quadratic equation.\n\n6. Write a Python program to get a name as input and display it five times.\n\n7. Write a Python program to get today’s date as three integers and display it as\n\nm/day/year.\n\n8. Write a Python program to simulate the roll of a die.\n\n9. Write a Python program to simulate the roll of a pair of dice.\n\n10.Write a Python program to generate an even random number between one\n\nand one hundred.\n\nGo to 2.4 Practice Question Solutions.\n\nnn\n\n21",
+      "page_start": 21,
+      "page_end": 22
+    },
+    {
+      "id": "sec-3",
+      "number": "3",
+      "title": "Decision Structures",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 2161,
+      "text": "3. Decision Structures\n\nDecision is the process of deciding something. This decision is always based on a \nlogical question or condition in programming languages. Decision structures, also \nknown as if-then-else or conditional statements, change the path of executing a \nprogram. A program is a sequence of several lines of code. Anytime we have a \ndecision structure in a program, the program flow could go to different paths, \nand it is all based on the given logical condition. Many times, a computer \nproblem can not be solved by executing sequential lines of codes, and alternative \npaths of executions are needed, where based on a condition, the program could \ntake alternative paths. We use decision structures to handle these alternative \npaths of programs.\n\nFor example, whether an integer is even or odd, we would like to display a \nmessage; accordingly, we must have two separate printing messages in this \ncase, only one will execute based on the given input. Therefore, the control of \nthe program goes to different paths. Let us consider the following program:\n\nNum=12\n\nif (Num %2 ==0):\n\nprint (“Even”)\n\nelse:\n\nprint (“Odd”)\n\nIf the condition in front of the if statement is true, the program displays “Even”; \notherwise, it shows “Odd.” It would be impossible to show both messages. In \nPython, the structure of a conditional statement is as follows:\n\nIf (question/condition):\n\nAction 1\n\nelse:\n\nAction 2\n\nThe indentation is required, and control of the program goes either to Action 1 or \nAction 2. After both if and else statements, you need to include a colon. The if \nand else statements must be aligned together. Spaces matter at the beginning of \nlines but not elsewhere.\n\n22\n\nComparison operations: A logical condition that uses numerical values can \nincorporate operations such as less, less or equal, more, more and equal, equal, \nand not equal to compare several operands, as depicted in Table 3-1.\n\nConditional statements can be combined by use of relational operators, as \ndiscussed in Table 2-1.\n\nOperation\nMeaning\n\n<\nLess than\n\n<=\nLess or Equal\n\n>\nGreater\n\n>=\nGreater or Equal\n\n!=\nNot Equal\n\n= =\nEqual\n\nTable 3-1 Comparison Operators",
+      "page_start": 22,
+      "page_end": 23
+    },
+    {
+      "id": "sec-3.1",
+      "number": "3.1",
+      "title": "Nested Decision Structures",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-3",
+      "char_count": 1038,
+      "text": "3.1. Nested Decision Structures\n\nConditional statements can be nested, as it is possible to have a program with a \nseries of conditions that need testing. In the example given in section 3, Action 1 \nand Action 2 each could be another conditional statement such as the following:\n\nif (Q1):\n\nif (Q2):\n\nAction 1\n\nelse:\n\nAction 2\n\nelse:\n\nif (Q3):\n\nAction 3\n\nelse:\n\nAction 4\n\n23\n\nSince the logic of nested conditional statements can be complex, a more \nstraightforward approach is available, which is called an if-elif-else statement.\n\nif(Q1):\n\nAction 1\n\nelif(Q2):\n\nAction2\n\nelif(Q3):\n\nAction 3\n\nelse:\n\nAction 4\n\nIn each conditional statement, if the condition is true, the statements following if \nare executed, and if the condition is false, the statements following else are \nexecuted. The following program finds the largest value among three numbers.\n\nnum1=0\n\nnum2=-1\n\nnum3=1\n\nif(num1>=num2) and (num1>=num3):\n\nmaximum=num1\n\nelif(num2>=num1) and (num2>=num3):\n\nmaximum=num2\n\nelse:\n\nmaximum=num3\n\nprint(\"The maximum value is\",maximum)\n\n24",
+      "page_start": 23,
+      "page_end": 25
+    },
+    {
+      "id": "sec-3.2",
+      "number": "3.2",
+      "title": "Practice Questions",
+      "level": 3,
+      "type": "practice",
+      "parent_id": "sec-3",
+      "char_count": 2099,
+      "text": "3.2. Practice Questions\n\n1. Write a Python program to get a number and verify if it is divisible by five.\n\n2. Write a Python program to get a number and verify if it is divisible by five or\n\nby three.\n\n3. Write a Python program to get a year and verify whether it is a leap or a\n\ncommon year. A year is a leap year if it is divisible by four, except those years \ndivisible by a hundred are not leap years unless they are also divisible by four \nhundred.\n\n4. Write a Python program to get a date and check if it is a magic date. A date is\n\nmagical when you multiply month by day and get the year. For example, \nFebruary 12th, 2024 is a magical date: \n.\n\n5. Write a Python program to get a number between one and five and convert it\n\nto a Roman numeral.\n\n6. Write a Python program to check if a given input is odd or even without using\n\nremainder (%).\n\n7. Write a Python program to get a word that contains three symbols and display\n\nit in reverse order.\n\n8. Write a Python program to get a word with a length of four as input and then\n\ndisplay each string element on one line.\n\n9. Write a Python program to get a word with a length of four as input, then\n\nswitch the first and last elements and redisplay the new word.\n\n10.Write a Python program to get a word with a length of four as input and verify\n\nif it is a palindrome.\n\n11.Write a Python program to get a word with a length of four as input and then\n\nreverse it.\n\n12.Write a Python program to get a word with a length of four as input, and if it\n\nstarts with ‘a’, replace ‘a’ with ‘A’ and redisplay the name; otherwise, display \nthe last two elements of the name.\n\n13.Write a Python program to get a word, and if the length of the word is even,\n\nextract the first element and display it; otherwise, display the last element of \nthe string.\n\n2 × 12 = 24\n\n25\n\n14.Write a Python program to get a word with a length of four as input and count\n\nthe total number of times it contains ‘e’ or ‘E.’\n\n15.Write a Python program to get a word with a length of four as input and then\n\nreplace every ‘e’ with ‘X.’\n\nGo to 3.2 Practice Question Solutions.\n\n26",
+      "page_start": 25,
+      "page_end": 27
+    },
+    {
+      "id": "sec-4",
+      "number": "4",
+      "title": "Repetitions",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 454,
+      "text": "4. Repetitions\n\nRepetition is the recurrence of an action. In programming, it means repeating \nsomething that has already been written. Imagine you need to write a program \nto get a student’s name, last name, and ID and then display these on the screen. \nA Python program to do so would be like the following example:\n\nName=input(“Please enter a name”)\n\nLast=input(“Please enter a last name”)\n\nNumber=input(“Please enter an ID#”)\n\nprint(Name,Last,Number)",
+      "page_start": 27,
+      "page_end": 27
+    },
+    {
+      "id": "sec-4.1",
+      "number": "4.1",
+      "title": "While Loops",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-4",
+      "char_count": 2691,
+      "text": "4.1. While Loops\n\nNow imagine that you must write the above program for five hundred students. \nOne way is to copy the above program five hundred times, which is impractical. \nAnd what if we had an even more significant number of students? A feasible way \nis incorporating repetitions, and that means utilizing loops.\n\nThere are several ways that you can use loops. The first approach is called a \nwhile loop. Let us have a closer look at a while loop. Generally, the structure of \nthe while loop is as follows:\n\nwhile (condition):\n\nHere is the body of the loop\n\nThe loop's body is the part of the program that will be repeated; this part should \nbe indented. The total time of the repetition depends on the given condition at \nthe beginning of the while loop. This condition is either true or false.\n\n• If the condition is true, the body of the while loop will be repeated.\n\n• As soon as the condition is not valid anymore, the program's control goes\n\nout of the loop and directly to the first line right after the while loop, and \nrepetition stops.\n\n• If the condition is not valid, the while loop never begins.\n\n27\n\n• If the condition is always true, the program goes into an infinite loop, and\n\nthe programmer must halt the program by pressing external keys on the \nkeyboard to stop the loop.\n\n• The condition must be updated inside the loop's body to ensure that the\n\nwhile loop would not stick in an infinite loop.\n\nTo write a Python program to display numbers between one and five, we have:\n\nn=1\n\nwhile(n<6):\n\nprint(n)\n\nn=n+1\n\nHere, n begins at one, and if n is less than six, it prints the current value of n and \nincreases the value of n at each iteration of the while loop by one. To write a \nPython program to display numbers between five and one, we have the \nfollowing:\n\nn=5\n\nwhile(n>0):\n\nprint(n)\n\nn=n-1\n\nHere, n begins at five, and if n is greater than zero, it prints the current value of \nn and decreases the value of n at each iteration of the while loop by one. A \nPython program to display the sum of numbers from one to ten would be:\n\nn=1\n\ntotal=0\n\nwhile(n<=10):\n\ntotal=total+ n\n\nn=n+1\n\nprint(total)\n\nHere, we need to have two variables: total, which represents the total \nsummation of numbers, and n, which represents the total ten numbers that we\n\n28\n\nare adding together. At each iteration inside the while loop, we need to add the \ncurrent value of n to the total summation.\n\nIn our last example, we write a Python program to display the following sum\n\n. As you can see, the only difference is the increments of\n\nn, which go by increments of ten at each iteration.\n\nn=0\n\ntotal=0\n\nwhile (n<=100):\n\ntotal=total+ n\n\nn=n+10\n\nprint (total)\n\n0 + 10 + 20 + 30 + . . . + 100",
+      "page_start": 27,
+      "page_end": 29
+    },
+    {
+      "id": "sec-4.2",
+      "number": "4.2",
+      "title": "For Loops",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-4",
+      "char_count": 2368,
+      "text": "4.2. For Loops\n\nThere are several ways that you can utilize loops. The second approach is called \na for loop. Generally, the structure of the for loop is as follows:\n\nfor (condition):\n\nHere is the body of the loop\n\nThe condition can be written as a variable name in range (number of times to \nrepeat). As we saw in the while loop, the body of the loop is the part of the \nprogram that will be repeated; this part should be indented. The total time of the \nrepetition depends on the given condition at the beginning of the for loop. This \ncondition is always a Boolean variable.\n\n• The condition should be given as a range.\n\n• Elements of the range should be separated by commas and listed inside a\n\nset of brackets.\n\nPython has a built-in function, which is called range. The range () function \nreturns a sequence of numbers. By default, it begins at zero, with increments of \none.\n\n• range (m)\n\n✦Generates numbers from 0 up to and including m-1.\n\n29\n\n• range (m, n)\n\n✦Generates numbers from m up to and including n-1.\n\n• range (m, n, k)\n\n✦Generates numbers from m up to and including n-1 with the increments\n\nof k.\n\nNow, let us rewrite the programs that we discussed in section 4-1, by using for \nloops. To write a Python program to display numbers between one and five, we \nhave the following:\n\nfor n in range (1,6)\n\nprint(n)\n\nHere, n begins at one, and increases by one at each iteration of the loop, the last \nvalue of n is five.\n\nTo write a Python program to display numbers between five and one, we have \nthe following:\n\nfor n in range (5,0,-1)\n\nprint(n)\n\nHere, n begins at five and decreases by one at each iteration, the last value of n \nis 1.\n\nA Python program to display the sum of numbers from one to ten would be as \nfollows:\n\ntotal=0\n\nfor n in range (1,11)\n\ntotal=total+ n\n\nprint(total)\n\nHere, we need to have two variables: total, which represents the total \nsummation of numbers, and n, which represents the total ten numbers that we \nare adding together. At each iteration inside the for loop, we need to add the \ncurrent value of n to the total summation.\n\n30\n\nIn our last example, we write a Python program to display the following sum\n\n. As you can see, the only difference is the increments of\n\nn, which go by increments of ten at each iteration.\n\ntotal=0\n\nfor n in range (0,101,10)\n\ntotal=total+ n\n\nprint(total)\n\n0 + 10 + 20 + 30 + . . . + 100\n\n31",
+      "page_start": 29,
+      "page_end": 32
+    },
+    {
+      "id": "sec-4.3",
+      "number": "4.3",
+      "title": "Practice Questions",
+      "level": 3,
+      "type": "practice",
+      "parent_id": "sec-4",
+      "char_count": 1162,
+      "text": "4.3. Practice Questions\n\n1. Write a Python program to display numbers between one and five.\n\n2. Write a Python program to display numbers between five and one.\n\n3. Write a Python program to show at which temperature Fahrenheit and\n\nCentigrade have the same reading.\n\n4. Write a Python program to calculate the following sum: \n.\n\n5. Write a program to calculate the following sum: \n.\n\n6. Write a program to display numbers between one and five using a for loop.\n\n7. Write a program to display numbers between five and one using a for loop.\n\n8. Write a program to simulate rolling a pair of dice and show how many tries it\n\ntakes to get a pair.\n\n9. Write a program to get five numbers as input and calculate their average.\n\n10.Write a program to get inputs from the keyboard, where “-1” indicates the\n\nend of inputs, and then calculate their average.\n\n11.Write a program to check whether a given word is a palindrome.\n\n12.Write a program to get a word as input and replace every string character\n\nwith its first character; for example,“abcd” would change to “aaaa”.\n\nGo to 4.3 Practice Question Solutions.\n\n1 + 2 + 3 + ... + 10\n\n1\n1 + 1\n\n2 + 1\n\n3 + ... + 1\n\n10\n\n32",
+      "page_start": 32,
+      "page_end": 33
+    },
+    {
+      "id": "sec-4.4",
+      "number": "4.4",
+      "title": "Nested Loops",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-4",
+      "char_count": 821,
+      "text": "4.4. Nested Loops\n\nA nested loop means a loop inside another loop, and these are typically used for \nworking with two dimensions. When a loop is nested inside another loop, the \ninner loop runs many times inside the outer loop. The inner loop will be re-\nstarted in each iteration of the outer loop. The inner loop must finish all its \niterations before the outer loop can continue to its next iteration. Consider the \nfollowing program:\n\nfor i in range (1,4):\n\nfor j in range (1,7):\n\nprint (\"*\", end=\" \")\n\nprint (\"\\n\")\n\nHere, for every iteration of the outer loop, the program must finish all iterations \nof the inner loop. The outer loop iterates three times, and the inner loop iterates \nsix times. The program generates three lines; on each line, it prints six asterisks, \n(as depicted in Figure 4-1).\n\n33\n\nFigure 4-1",
+      "page_start": 33,
+      "page_end": 34
+    },
+    {
+      "id": "sec-4.5",
+      "number": "4.5",
+      "title": "Practice Questions",
+      "level": 3,
+      "type": "practice",
+      "parent_id": "sec-4",
+      "char_count": 897,
+      "text": "4.5. Practice Questions\n\n1. Write a Python program to display the pattern in Figure 4-2.\n\n2. Write a Python program to display the pattern in Figure 4-3.\n\n3. Write a Python program to display the pattern in Figure 4-4.\n\n34\n\nFigure 4-2\n\nFigure 4-3\n\nFigure 4-4\n\n4. Write a Python program to display the pattern in Figure 4-5.\n\n5. Write a Python program to display the pattern in Figure 4-6.\n\n6. Write a Python program to display the pattern in Figure 4-7.\n\n7. Write a Python program to display the pattern as depicted in Figure 4-8.\n\n35\n\nFigure 4-5\n\nFigure 4-6\n\nFigure 4-7\n\nFigure 4-8\n\n8. Write a Python program to display the pattern as depicted in Figure 4-9.\n\n9. Write a Python program to display the pattern as depicted in Figure 4-10.\n\n10.Write a Python program to display the pattern as depicted in Figure 4-11.\n\nGo to 4.5 Practice Question Solutions.\n\n36\n\nFigure 4-9\n\nFigure 4-10\n\nFigure 4-11",
+      "page_start": 34,
+      "page_end": 37
+    },
+    {
+      "id": "sec-5",
+      "number": "5",
+      "title": "Functions",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1976,
+      "text": "5. Functions\n\nA function is a block of code that only runs when called. You can pass data into a \nfunction. Therefore, you can write a code block, call it a function, and then use it \nmany times. A large Python program can be broken into several functions by \nisolating each task into one function.\n\nTo call a function, write the function’s name followed by two parentheses (). The \nsame set of restrictions for a variable’s name is applied while naming a function. \nThe structure of a function in Python is as follows:\n\ndef function’s name():\n\nBody of the function\n\nThe first line of a function is its definition and is called the function header; it \nbegins with the keyword def. Every line of code that is part of a block of codes is \nindented. To run a function, it must be called. To call a function, write its name \nfollowed by a set of parentheses.\n\nLet us consider the following program:\n\ndef func1():\n\nprint(\"you just called function1\")\n\ndef func2 ():\n\nprint(\"you just called function2\")\n\nfor m in range(0,3):\n\nfunc1()\n\nfunc2()\n\nHere func1 and func2 are two functions we defined; each prints a literal string. In \nthe for loop, each function is called three times. When you define a function, it is \ncreated, but you still need to call it. When a function is called, the program's \ncontrol is transferred to that function.\n\n37\n\nNow let’s consider the following program:\n\nm=20\n\ndef func1():\n\nm=100\n\nfunc1()\n\nprint (m)\n\nvariable m is initialized with a value of twenty; in function func1(), there is also a \nvariable m, two different variables with the same name. Variable m in func1() is \na local variable, and any changes that happen to m in func1() do not affect \nvariable m that is outside of fucn1().\n\nA local variable is any variable that is created inside of a function and is only \naccessible from inside of the function. Several functions can have variables with \nthe same name, and they do not affect each other, as they cannot access each \nother’s variables.",
+      "page_start": 37,
+      "page_end": 38
+    },
+    {
+      "id": "sec-5.1",
+      "number": "5.1",
+      "title": "Void and Value Returning Functions",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-5",
+      "char_count": 988,
+      "text": "5.1. Void and Value Returning Functions\n\nOne way to categorize functions is based on the value that they return. A void \nfunction is a function that does not return any value; it executes its block of code \nand then terminates. On the other hand, a value-returning function executes its \nblock of code and then returns a value to the program that called it. In the \nfollowing example, func1() is the function that prints a variable and terminates; \nit is a void function.\n\ndef func1():\n\nprint(m)\n\nA value-returning function must have a return statement as the last line in the \nfunction. In the following example, func1() is the function that returns a value \nstored in variable m; since it is returning a variable, func1() is a value-returning \nfunction. A function may return more than one value; in Python, if you have \nmore than one value to return, the result is displayed as a list, such as (a,b,c), \nmembers in a set of parentheses separated by commas.\n\ndef func1():\n\nreturn(m)\n\n38",
+      "page_start": 38,
+      "page_end": 39
+    },
+    {
+      "id": "sec-5.2",
+      "number": "5.2",
+      "title": "Passing Data to and From Functions",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-5",
+      "char_count": 979,
+      "text": "5.2. Passing Data to and From Functions\n\nData passed to a function when called is referred to as an argument, and the \nvariable that receives an argument is called a parameter. Consider the following \nexample:\n\ndef func1(word):\n\nm=word[0]\n\nreturn (m)\n\nfunc1(name)\n\nIn this example, the name is data passed to func1() and is an argument, and the \nword receives this argument and is called a parameter. In this example, func1() \nextracts and returns the first symbol of the argument word.\n\nIn the following example, func1() has two parameters as indicated in its header, \nit will append them together and display the result. When we call this function we \nneed to list two parameters, otherwise it would be a compile error.\n\ndef func1(fname,lname):\n\nprint(fname+\" \"+lname)\n\nfunc1(“Steven\",\"Jobs\")\n\nIn the following example, func1(), we use a loop to print all elements of a given \nlist.\n\ndir=[\"West\",\"East\",\"North\",\"South\"]\n\ndef func1(dir):\n\nfor d in dir:\n\nprint(d)\n\nfunc1(dir)\n\n39",
+      "page_start": 39,
+      "page_end": 40
+    },
+    {
+      "id": "sec-5.3",
+      "number": "5.3",
+      "title": "Mathematical Built-in Functions",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-5",
+      "char_count": 1433,
+      "text": "5.3. Mathematical Built-in Functions\n\nIn addition to writing your defined functions, Python has built-in mathematical \nfunctions that you can use. And, like using random numbers, you need to import \na standard library into your Python program. Some built-in functions and \nvariables in Python that you can incorporate into your program are as follows:\n\n• sqrt(x): to display the square root of a number.\n\nimport math\n\nprint(math.sqrt(64))\n\n• floor(x): to round down the number to the nearest integer.\n\nimport math\n\nx=123.45\n\nprint(math.floor(x))\n\n• ceil(x): to round up the number to the nearest integer.\n\nimport math\n\nx=123.45\n\nprint(math.ceil(x))\n\n• exp(x): to return E raised to the power of x.E is the base of the natural\n\nsystem of logarithms or the Euler’s number (2.71).\n\nimport math\n\nx=2\n\nprint(math.exp(x))\n\n• math.e: to return E, the base of the natural system of logarithms or the\n\nEuler’s number.\n\nimport math\n\nprint(math.e)\n\n40\n\n• math.pi: to return the value of PI (3.14149).\n\nimport math\n\nprint(math.pi)\n\n• sin(x): to return the sine of the x, which should be in radians.\n\nimport math\n\nx=90\n\nprint(math.sin(x))\n\n• cos(x): to return the cosine of the x, which should be in radians.\n\nimport math\n\nx=0\n\nprint(math.cos(x))\n\n• tan(x): to return the tangent of the x, which should be in radians.\n\nimport math\n\nx=90\n\nprint(math.tan(x))\n\n• log(x): to return the logarithm base 2 of x.\n\nimport math\n\nx=2\n\nprint(math.log(x))\n\n41",
+      "page_start": 40,
+      "page_end": 42
+    },
+    {
+      "id": "sec-5.4",
+      "number": "5.4",
+      "title": "Practice Questions",
+      "level": 3,
+      "type": "practice",
+      "parent_id": "sec-5",
+      "char_count": 1434,
+      "text": "5.4. Practice Questions\n\n1. Write a Python program to generate a random number between zero and five,\n\nthen simulate a magic ball. You may select your message from these options: \nwithout a doubt, better not tell you now, my sources say no, ask again later, \noutlook hazy.\n\n2. Write a Python program to get a word from a user through the keyboard and\n\nthen display the first character of that word.\n\n3. Write a Python program to get a word from a user through the keyboard and\n\nthen display the first character of that word. Extracting the character should \nbe done in a function, but displaying the character should be done in the main \nprogram.\n\n4. Write a Python program to get two numbers as input and calculate their\n\naverage.\n\n5. Write a Python program to get a degree in Fahrenheit and convert it to\n\nCelsius.\n\n6. Write a Python program to get an input (integer) and calculate its factorial,\n\nwhere the factorial of a number is denoted by n! and is the product of all \npositive integers less than or equal to n. For example: \n.\n\n7. Write a Python program to generate the first ten Fibonacci numbers, where\n\neach is the sum of the two preceding ones. These are numbers in the \nFibonacci series: \n.\n\n8. Write a Python program to get a word from a user through the keyboard and\n\nthen reverse the word through the use of a function.\n\nGo to 5.4 Practice Question Solutions.\n\n5! = 5⁢ ×⁢ 4⁢ ×⁢ 3⁢ ×⁢ 2⁢ ×⁢ 1\n\n1, 1, 2, 3, 5, 8, ...\n\n42",
+      "page_start": 42,
+      "page_end": 43
+    },
+    {
+      "id": "sec-6",
+      "number": "6",
+      "title": "Recursion",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1877,
+      "text": "6. Recursion\n\nWhen a function calls itself, it is called a recursive function. Making a function call \nitself is a way to break down complicated problems into more straightforward \nproblems that are identical in structure to the original problem. In recursive \nprogramming, there is always one base case, which does not require recursion \nand stops the chain of recursive calls.\n\nAny problem that can be solved recursively can be solved by using loops. \nRepetitive problems are more easily solved using recursion.\n\nExample 1: a recursive program to calculate the summation of the first ten \npositive integers.\n\nn=10\n\ndef Sum (n):\n\nif (n==0):\n\nreturn 0\n\nelse:\n\nreturn Sum(n-1)+n\n\nprint (Sum(n))\n\nTo calculate the summation of the first ten positive integers, we need summation \nof the first nine positive integers and then add ten to that summation; however, \nto calculate the summation of the first nine positive integers, we need \nsummation of the first eight positive integers and then add nine to that, and \ninductively for each new summation you need the previous summation. The base \ncase here is the summation of numbers from zero to zero, which is zero.\n\n43\n\nExample 2: a recursive program to calculate the factorial of five, where the \nfactorial of a non-negative integer n is a product of all positive integers less than \nor equal to n.\n\nn=5\n\ndef Fact(n):\n\nif (n==1):\n\nreturn 1\n\nelse:\n\nreturn n*Fact(n-1)\n\nprint (Fact(n))\n\nThe n factorial also equals the product of n with the next smaller factorial.\n\nExample 3: a recursive program to generate the first ten elements of the \nFibonacci sequence. The Fibonacci sequence is a sequence in which each number \nis the sum of the two preceding ones. The sequence starts with two ones.\n\ndef Fib (n):\n\nif ((n==1) or (n==0)):\n\nreturn 1\n\nelse:\n\nreturn Fib(n-1) +Fib(n-2)\n\nfor i in range (0,10):\n\nprint (Fib(i), \" \", end= \"\").\n\n44",
+      "page_start": 43,
+      "page_end": 45
+    },
+    {
+      "id": "sec-7",
+      "number": "7",
+      "title": "File Access",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1995,
+      "text": "7. File Access\n\nA file is a series of bytes used to store data; this data is organized in a specific \nformat; some are easy to read by a human, like text files. However, all files are \nthen translated into binary for processing by the computer. Every time that you \nuse Word processing programs or image editors, you work with files.\n\nFor every program that we wrote, that required the user to enter data, as the \ninput data was not retained at a permanent memory location, we needed to re-\nenter the data for each run of the program. To save the data between the runs, \none way is to save the data on a file, which means saving the data on the \ncomputer’s disk, one form of permanent memory.\n\nYou can read and write all types of files; in this chapter, we only work with text \nfiles. In a text file, data is encoded as a text using ASCII or Unicode formatting, \ntherefore even numerical values are stored as a series of characters. A text file \ncan be opened and viewed by any text editor.\n\nThere are two different ways to access data in a file, sequential access and \nrandom access.\n\nIn sequential access, you must access data from the beginning of the file to the \nend of the file; you can not skip any piece of data; you have to read all the data \nthat comes before the desired data. On the other hand, in random access, direct \naccess to any piece of data in the file is possible. This is like accessing different \ntracks on a CD or DVD.\n\nIn a text file, each line of the text is ended with the new line character (‘\\n’). You \ncan open a file, read from it, or write on it; if the file does not exist, it will be \ncreated; you can also append data to a file if it already exists.\n\nRemember that at the end of a Python program, you should permanently close \nevery open file, freeing up the memory space used by the opened files. When a \nfile is closed, the connection between the file and the program is removed, and \nshould you need to access the same file, you need to reopen the file.\n\n45",
+      "page_start": 45,
+      "page_end": 46
+    },
+    {
+      "id": "sec-7.1",
+      "number": "7.1",
+      "title": "Read From a File",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-7",
+      "char_count": 781,
+      "text": "7.1. Read From a File\n\nRetrieving data from a file is known as reading from a file. Suppose you need to \naccess a text file to read it; the following statement reads the first line of the file \nand copies it into a string line.\n\nline=open('filefortest.txt',‘r’)\n\nIf the text file is not in the current subdirectory, then you must specify the entire \npath to your file.\n\nline=open('c:/users/Agah/desktop/filefortest.txt',‘r’)\n\n• You can use readline(), which reads a line from a file and returns it as a\n\nstring.\n\n• You can use read(), which reads the entire file.\n\n• You can use read(n), which reads n bytes of a file.\n\n• ‘\\n’ is considered two bytes. It marks the location where a new line begins\n\nin a file.\n\n• When strings are printed, ‘\\n’ causes an extra blank line to appear.",
+      "page_start": 46,
+      "page_end": 46
+    },
+    {
+      "id": "sec-7.2",
+      "number": "7.2",
+      "title": "Write to a File",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-7",
+      "char_count": 500,
+      "text": "7.2. Write to a File\n\nEvery file has a name and a type; the type of a file is a series of three \ncharacters, which appear after the filename followed by a dot. The .txt indicates \nthat the file is a text file.\n\nTo write on a file in Python, first, you need to open the file for writing. To write on \na file, you can use the same print () function we used previously. When you are \ndone accessing a file, you must close the file.\n\nTo convert a numerical value to a string, use the str () function.\n\n46",
+      "page_start": 46,
+      "page_end": 47
+    },
+    {
+      "id": "sec-7.2.1",
+      "number": "7.2.1",
+      "title": "New File",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-7.2",
+      "char_count": 621,
+      "text": "7.2.1. New File\n\nTo create a new file, you can use the following statements:\n\nfile=open('filefortest.txt','w' )\n\nfile.write( “WCU \\n” )\n\nfile.write(f‘{“abc”}\\n’)\n\nfile.close()\n\nHere ‘w’ indicates that the file is being accessed for writing, and a new file will be \ncreated. If the file already exists, it will be overwritten, and the data on the \noriginal file is not retrievable anymore. The statement open(), opens the file for \nwriting, and write(), writes data on the file; every time that you write on a file, it \nis in the form of a string; you can either use string literals or use F-formatting to \nwrite the data.",
+      "page_start": 47,
+      "page_end": 47
+    },
+    {
+      "id": "sec-7.2.2",
+      "number": "7.2.2",
+      "title": "An Existing File",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-7.2",
+      "char_count": 332,
+      "text": "7.2.2. An Existing File\n\nIf the file already exists and you wish to append data to the end of the existing \nfile, then use the following statements:\n\nfile=open(‘filefortest.txt','a' )\n\nfile.write( “WCU \\n” )\n\nfile.write(f‘{“abc”}\\n’)\n\nfile.close()\n\nHere, ‘a’ indicates that the data will be appended to the end of the existing file.",
+      "page_start": 47,
+      "page_end": 47
+    },
+    {
+      "id": "sec-7.3",
+      "number": "7.3",
+      "title": "Notable Built-in Functions",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-7",
+      "char_count": 884,
+      "text": "7.3. Notable Built-in Functions\n\nWhen a file is opened for reading for the first time, a read pointer is positioned at \nthe beginning of the file, after the first read, it is maintained to mark the location \nof the next item that will be accessed from the file.\n\nAs discussed in section 7.1, ‘\\n’ separates items in a file, and it causes an extra \nblank line to appear in a file. If you need to remove the extra line, you can utilize \na built-in function called rstrip(). This function strips a specific character from the \nend of a given string. For example, name.rstrip(‘\\n’), removes the trailing ‘\\n’ \nfrom the end of the string name.\n\n47\n\nEach time that you open a file for writing, data is written on the file as strings. \nPython has a built-in function str(), which converts a value into a string, which \nyou can use to directly write numerical values as strings on a file.\n\n48",
+      "page_start": 47,
+      "page_end": 49
+    },
+    {
+      "id": "sec-7.4",
+      "number": "7.4",
+      "title": "Practice Questions",
+      "level": 3,
+      "type": "practice",
+      "parent_id": "sec-7",
+      "char_count": 947,
+      "text": "7.4. Practice Questions\n\n1. Write a Python program to read a file and print every line of the file on the\n\nscreen by using a for loop.\n\n2. Write a Python program to read a file and print every line of the file on the\n\nscreen by using a while loop.\n\n3. Write a Python program to read a file and print the total number of lines in the\n\nfile.\n\n4. Write a Python program to read a file and print every word in the file that\n\nbegins with ‘A’.\n\n5. Write a Python program to get an input from the keyboard and then add it to\n\nan existing file.\n\n6. Write a program in Python to generate five random numbers and write them in\n\na file.\n\n7. Write a program in Python to read a file and check if it contains a specific\n\nword.\n\n8. Write a program in Python to read a file and count the total number of e’s in\n\nthe file.\n\n9. Write a program in Python to write five numbers on a file and then display\n\ntheir summation.\n\nGo to 7.4 Practice Question Solutions.\n\n49",
+      "page_start": 49,
+      "page_end": 50
+    },
+    {
+      "id": "sec-8",
+      "number": "8",
+      "title": "Lists",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 4389,
+      "text": "8. Lists\n\nA list is an entity that contains multiple data items. Use square brackets to \nindicate the start and end of the list and separate items in a list with commas. [] \nis the empty list. You can change items that are in a list, which means a list is \nmutable, a programmer may add or remove items from a list. We use lists to \nstore multiple items in a single variable. A list of items enables a programmer to \nkeep related data values together.\n\nThe Indexing and slicing that we used as built-in functions over strings can be \nutilized on lists too. Each item of a list is called an element of the list. Here is a \nlist of four integers:\n\nnum=[1,2,3,4]\n\nA list may contain elements that have different types. For example:\n\nnum=[1,`east’,`west’,2.5]\n\nis a list that contains four different elements of three different types. You can use \nthe print() function to print entire elements of a list.\n\nSimilar to strings, num[0] is the first element of the list num, and also num[:3] \nreturns the first three elements of the list, which is one slice of a list, the same \nconcept that we had with strings. Negative indexing means to start from the end, \ntherefore -1 refers to the last element of the list.\n\nYou can use the “+” operator to add one list to the end of another list. And use \nthe ‘*’ operator to repeat a list. For example [‘*’]*13, displays thirteen ‘*’.\n\nIn Python you can use the following built-in functions on a list:\n\n• index(a): to return the index of the first occurrence of a in the list;\n\nconsequently the output of the following program is 1.\n\nnum=[1,2,3,4,5]\n\nprint(num.index(2))\n\n50\n\n• len: to return the total number of elements in a list; consequently the\n\noutput of the following program is 5.\n\nnum=[1,2,3,4,15]\n\nprint(len(num))\n\n• max: to return the largest elements in a list; consequently the output of\n\nthe following program is 5.\n\nnum=[1,2,3,4,5]\n\nprint(max(num))\n\n• min: to return the smallest element in a list; consequently the output of\n\nthe following program is 1.\n\nnum=[1,2,3,4,5]\n\nprint(min(num))\n\n• remove (a): to remove the first occurrence of the element a from the list;\n\nconsequently the output of the following program is [1, 2, 4, 5].\n\nnum=[1,2,3,4,5]\n\nnum.remove(num[2])\n\nprint(num)\n\n• sort: to sort elements in a list in ascending order; consequently the output\n\nof the following program is [-5, -2, 1, 4, 31].\n\nnum=[1,-2,31,4,-5]\n\nnum.sort()\n\nprint(num)\n\n• sum: to return the sum of the elements in a list; consequently the output\n\nof the following program is 1.\n\nnum=[1,-2,3,4,-5]\n\nprint(sum(num))\n\n• append: to add an element to the end of an existing list.\n\n51\n\n• clear: to remove all elements from a list.\n\n• copy: to return a copy of the list.\n\n• count: total number of elements.\n\n• reverse: to reverse the order of items in a list.\n\nHere is a Python program that utilizes the above five functions:\n\nnum=[1,2,3,4,5]\n\nnum.append(7)\n\nnum.append(num[0])\n\nnum.append(num[-2])\n\nprint(num)\n\nnum=[1,2,3,4,5]\n\nnum.clear()\n\nprint(num)\n\nnum=[1,2,3,4,5,4,4]\n\nprint(num.count(4))\n\nnum=[1,2,3,4,5]\n\nnum.reverse()\n\nprint(num)\n\n52\n\nYou can copy a list into a file. The following example creates a file for writing and \nby use of a for loop, it copies all elements of a list onto a file.\n\nnum=[1,-2,3,4,-5]\n\nmyfile=open(\"data.txt\",\"w\")\n\nfor n in num:\n\nmyfile.write(str(n))\n\nmyfile.write(\"\\n\")\n\nmyfile.close()\n\nYou can copy a file into a list. The following example reads a file and copies all \nlines of the file into a list.\n\nmyfile=open(\"data.txt\",\"r\")\n\nnewlist=myfile.readlines()\n\nmyfile.close()\n\nprint(newlist)\n\nThe following example checks to see if an item is an element of a given list.\n\nmylist=[\"West\",\"East\",\"North\",\"South\"]\n\nif \"West\" in  mylist:\n\nprint(\"Yes, West is in the list\")\n\nelse:\n\nprint(\"No it is not in the list”)\n\nThe following example inserts a new element into an existing list.\n\nmylist=[“West\",\"East\",\"North\",\"South\"]\n\nmylist.insert(2,”Ocean”)\n\nAs a result, the new list contains five elements and the third element is Ocean.\n\n53\n\nThe following example appends an item as the last element to a given list.\n\nmylist=[“West\",\"East\",\"North\",\"South\"]\n\nmylist.append(”Ocean”)\n\nAs a result, the new list contains five elements and the fifth element is Ocean.\n\nThe following example appends an entire list to the end of another list.\n\nmylist=[\"West\",\"East\",\"North\",\"South\"]\n\nnewlist=[\"Ocean\",\"Sea\",\"Creek\"]\n\nmylist.extend(newlist)\n\n54",
+      "page_start": 50,
+      "page_end": 55
+    },
+    {
+      "id": "sec-8.1",
+      "number": "8.1",
+      "title": "Practice Questions",
+      "level": 2,
+      "type": "practice",
+      "parent_id": "sec-8",
+      "char_count": 499,
+      "text": "8.1. Practice Questions\n\n1. Write a Python program to replace every element of a list with its square.\n\n2. Write a Python program to find the smallest and the second smallest elements\n\nin a list.\n\n3. Write a Python program to remove the first and last elements of a list and\n\nredisplay the new list.\n\n4. Write a Python program to calculate the average of the elements in a list.\n\n5. Write a Python program to replace every even element of a list with “*”.\n\nGo to 8.1 Practice Question Solutions.\n\n55",
+      "page_start": 55,
+      "page_end": 56
+    },
+    {
+      "id": "sec-9",
+      "number": "9",
+      "title": "Arrays",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1287,
+      "text": "9. Arrays\n\nAs mentioned in chapter eight, Numpy is a library in Python that can generate \nlists, matrices, linear algebra, and so on. Using Numpy, you can generate arrays. \nArrays are used to keep the related data at the same location in the memory. \nAnd since arrays are stored at one continuous location in memory, it is quicker to \naccess elements of an array than elements of a list. Therefore by using arrays, \nprogrammers store multiple values as one variable. And by using each element’s \nindex we can quickly retrieve a particular element of an array. Consider the \nfollowing Python program:\n\nimport numpy\n\nMyArray=numpy.array([-1,0,1])\n\nprint(MyArray)\n\nIn the above Python program, MyArray is the name of the array that contains \nthree elements: -1,0,1. The following Python program generates a two-\ndimensional array. An array can have any number of dimensions.\n\nimport numpy\n\nB=numpy.array([[-1,0,1],[-2,0,2]])\n\nprint(B)\n\nTo access each element of an array, you need to refer to its index, and as with \nlists, you begin from index zero. In the above program, B[0][0]=-1, is the \nelement on the first row and the first column.\n\nYou can select more than one element of an array at a time. A[m:n] means \nseveral elements from array A, from index m to (not including) index n.\n\n56",
+      "page_start": 56,
+      "page_end": 57
+    },
+    {
+      "id": "sec-9.1",
+      "number": "9.1",
+      "title": "Practice Questions",
+      "level": 2,
+      "type": "practice",
+      "parent_id": "sec-9",
+      "char_count": 576,
+      "text": "9.1 Practice Questions\n\n1. Write a Python program to generate an array and reverse it, without \nchanging the order of elements in the original array.\n\n2. Write a Python program to generate an array as input and reverse it. The \noriginal array will be reversed.\n\n3. Write a Python program to find the common elements in two arrays.\n\n4. Write a Python program to find repeated items in an array.\n\n5. Write a Python program to find the second largest value in an array.\n\n6. Write a Python program to check if an array contains a value.\n\nGo to 9.1 Practice Question Solutions.\n\n57",
+      "page_start": 57,
+      "page_end": 58
+    },
+    {
+      "id": "sec-10",
+      "number": "10",
+      "title": "Plotting Graphs",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 4228,
+      "text": "10. Plotting Graphs\n\nMatplotlib is a library in Python that you can utilize for the visualization of a \ngraph. However, it is not part of the standard Python library, and you need to \ninstall it. To do so you need to open a terminal and on a Mac type:\n\nsudo pip3 install matplotlib\n\nand if you are using a Windows system, then enter the following command:\n\npip install matplotlib\n\nSudo is a command in Unix-based operating systems that grants administrator \nprivileges to a user.\n\nPIP is a package manager for all the libraries that you may need to import into \nyour Python programs.\n\nOnce matplotlib is installed, you can import it into your Python programs.\n\nPlot(x,y) is a built-in function to draw lines in a graph, where x is the horizontal \naxis and y is the vertical axis. The plot () function creates a line that connects a \nseries of data points with straight lines.\n\nLet us consider the following Python program:\n\nimport matplotlib.pyplot as plt\n\nx=(1,2,3,4,5,6,7,8)\n\ny=(0,50,100,50,-50,0,100,-50)\n\nplt.plot(x,y,marker='s',linestyle=\":\",color=\"g\",linewidth=2.0)\n\nplt.show()\n\nHere, import matplotlib.pyplot as plt means that you can refer to that library as \nplt. When you use plot(), markers are used to emphasize each point on a graph \nwith a specified marker, line style indicates the style of the line, color indicates \nthe color of the line, and line width indicates the width of the line, all of which \nare line properties that you can use as built-in functions. Finally, to display a \ngraph on the screen, you need to use another built-in function show(), as plot() \nbuilds the graph in memory but does not display it by default. Figure 10-1 is the \noutput of the above program.\n\n58\n\nTable 10-1 indicates color choices for colors in any graph.\n\nYou can use the following built-in functions to draw graphs:\n\n• bar(): to draw bar graphs.\n\n• grid(): to add grid lines to the plot.\n\n• pie(): to draw pie charts.\n\n• subplot(m,n,p): to show multiple graphs, in m rows, n columns and the\n\ncurrent plot is the plot number p.\n\nColor\nMeaning\n\nB\nBlue\n\nG\nGreen\n\nR\nRed\n\nC\nCyan\n\nM\nMagenta\n\nY\nYellow\n\nK\nBlack\n\nW\nWhite\n\nTable 10-1\n\n59\n\nFigure 10-1\n\n• title(): to add a title to a graph.\n\n• xlabel() and ylable(): to add a title to the x and y axes.\n\n• xlim() and ylim(): to change the lower and upper limits of numbers on the\n\nx and y axes.\n\nThe output of the following Python program is depicted in Figure 10-2, here we \nhave used a subplot.\n\nimport matplotlib.pyplot as plt\n\nx=(1,2,3,4,5)\n\ny=(0,50,100,50,-50)\n\nplt.subplot(2,1,2)\n\nplt.plot(x,y,marker='s',linestyle=\":\",color=\"g\",linewidth=2.0)\n\nplt.grid()\n\nx=(1,2,3,4,5)\n\ny=(-50,0,10,100,50)\n\nplt.subplot(2,1,1)\n\nplt.plot(x,y,marker='o',linestyle=\":\",color=\"r\",linewidth=2.0)\n\n60\n\nFigure 10-2\n\nplt.grid()\n\nplt.show()\n\nThe output of the following Python program is depicted in Figure 10-3.\n\nimport matplotlib.pyplot as plt\n\nx=(1,2,3,4,5,6)\n\ny=(100,-10,10,50,20,0)\n\nplt.bar(x,y,width=0.1,color='r')\n\nplt.show()\n\nNumPy, which stands for Numerical Python is also another Python library, that \nyou can use for working with linear algebra, matrices, and so on.\n\nAssume that you need to draw a graph for Sine(x). Since the Sine function is \npart of Numerical Python, you need to import it into your program. The output of \nthe following Python program is depicted in Figure 10-4.\n\nimport matplotlib.pyplot as plt\n\nimport numpy as np\n\nx=np.arange(0,10,0.05)\n\ny=np.sin(x)\n\n61\n\nFigure 10-3\n\nplt.plot(x, y)\n\nplt.show()\n\nThe meaning of import numpy as np is that you can refer to that library as np. In \nthis Python program, we used arange(n,m,p), which means n is the start of the\n\ninterval, m is the end of the interval and p is the spacing between the values.\n\nThe output of the following Python program is depicted in Figure 10-5. Sine and \nCosine functions are part of Numerical Python.\n\nimport matplotlib.pyplot as plt\n\nimport numpy as np\n\nz=np.arange(0,360,10)\n\nx=np.cos(z)\n\ny=np.sin(z)\n\nplt.plot(x,y)\n\nplt.show()\n\n62\n\nFigure 10-4\n\nThe output of the following Python program is a pie chart, which is depicted in \nFigure 10-6.\n\nimport matplotlib.pyplot as plt\n\nx=(10,20,30,90)\n\nlab=(\"west\",\"east\",\"south\",\"north\")\n\n63\n\nFigure 10-6\n\nFigure 10-5\n\nplt.pie(x,labels=lab)\n\nplt.show()\n\n64",
+      "page_start": 58,
+      "page_end": 65
+    },
+    {
+      "id": "sec-11",
+      "number": "11",
+      "title": "Object Oriented Programming",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1382,
+      "text": "11. Object Oriented Programming\n\nPython is an object-oriented programming language. This model of programming \nis based on objects. An object is an entity that has predefined attributes and \nbehavior. The Python program makes objects interact with other objects. Class is \nthe template for an object, and an object is an instance of a class.\n\nA smartphone is an object. Examples of attributes are traits such as screen size, \ncamera, weight, or number of external ports. Examples of behavior are taking a \npicture, recording a movie, or connecting to Wi-Fi.\n\nClass is a blueprint of the object. Every cell phone that is released by a particular \nmanufacturer will come with certain predefined attributes and behavior, such as \nthe examples above. The class provides all the common elements.\n\nThe statement\n\nclass Vehicle:\n\ncreates one class, which is named Vehicle. The statement\n\nv1=Vehicle()\n\ncreates one instance of the class vehicle, which is called v1.\n\nIn programming, we refer to behavior as methods or functions. The following \nPython program consists of a class car. Every car has a model and a year \nassociated with it. C1 and c2 are two objects and are instances of the class car.\n\nClass Car:\n\ndef __init__(self,model,year):\n\nself.model=model\n\nself.year=year\n\nc1=Car(“TESLA”,2024)\n\nc2=Car(“FERRARI”,2023)\n\nprint(c1.model,”***”,c1.year)\n\nprint(c2.model,”****”,c2.year)\n\n65",
+      "page_start": 65,
+      "page_end": 66
+    },
+    {
+      "id": "sec-11.1",
+      "number": "11.1",
+      "title": "Constructor",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-11",
+      "char_count": 1444,
+      "text": "11.1 Constructor\n\nA constructor is a method for initializing objects of a class. All classes have a \nconstructor, which is executed when the class is being initiated. In Python, a \nconstructor’s name is always init and it must have a prefix and suffix of double \nunderscores. Since it is a method, you must include def before its name. As with \nany other method, a constructor may or may not accept any arguments. A \ndefault constructor does not accept any arguments. A parametrized constructor \naccepts arguments, and in this case, you can pass data during object creation, \nwhich is used to initialize the instance members.\n\nObjects can also have methods. The following Python program depicts one class \ncalled vehicle, v1 is one instance of the class, and Driver is one method that \nbelongs to the object. Every object has three attributes, model, year, and \nnumber of drivers.\n\nclass Vehicle:\n\ndef __init__(self,Model,year,NoD):\n\nself.model=model\n\nself.year=year\n\nself.NoD=NoD\n\ndef Driver(self):\n\nprint(\"Number of Driver\" + self.NoD)\n\nv1=Vehicle(“TESLA\",2024,0)\n\nv1.driver()\n\nSelf represents the instance of the class; it is a reference to the current instance \nof the class. Use self to create an attribute that belongs to an object that self is \nreferencing. This is called an instance of an object.\n\nAn object cannot be created without a constructor, if you do not declare a \nconstructor in your program, Python generates one by default.",
+      "page_start": 66,
+      "page_end": 66
+    },
+    {
+      "id": "sec-11.2",
+      "number": "11.2",
+      "title": "Inheritance",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-11",
+      "char_count": 1157,
+      "text": "11.2 Inheritance\n\nInheritance allows one class to inherit attributes and methods from another. \nParent class or base class is the class being inherited from, and child class is the\n\n66\n\nclass that is inherited from a parent class. The child class is a derived class from \nthe base class; the child class creates an instance of the class. Child class may \noverride the methods of its parent class. Overriding means that a child class has \nan implementation of a method that is already defined in the parent class.\n\nIn the flowing Python program shown below, the class vehicle is the parent class, \nand the car is the child class. Therefore, the class car has the same properties \nand methods as the vehicle class.\n\nclass vehicle:\n\ndef __init__(self,model,year):\n\nself.model=model\n\nself.year=year\n\ndef printcar(self):\n\nprint(self.model,self.year)\n\nclass car(vehicle):\n\ndef __init__(self,model,year):\n\nv1=vehicle(“Toyota\",2000)\n\nv1.printcar()\n\nv1=car(\"Honda\",2020)\n\nv1.printcar()\n\nWhen you include the following in the child’s class:\n\ndef __init__(self,model,year):\n\nthen it no longer inherits this method and instead uses its own, which is called \noverriding.",
+      "page_start": 66,
+      "page_end": 67
+    },
+    {
+      "id": "sec-11.3",
+      "number": "11.3",
+      "title": "Polymorphism",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-11",
+      "char_count": 714,
+      "text": "11.3 Polymorphism\n\nClass polymorphism is when multiple classes have the same method name. For \nexample, a class shape() by itself does not have any definition of area. However, \nif you consider class triangle, circle, or hexagon, they all have the concept of \narea in common, and you could have a separate method named area() for each\n\n67\n\none of them, which calculates the area of that particular shape. This is depicted \nin the following Python program.\n\nclass Shape:\n\ndef area(self):\n\nprint(\"Needs more specifications\")\n\nclass Circle(Shape):\n\ndef area(self):\n\nprint(\"3.14*r*r\")\n\nclass Triangle(Shape):\n\ndef area(self):\n\nprint(\"h*b/2\")\n\ns1=Shape()\n\nc1=Circle()\n\nt1=Triangle()\n\ns1.area()\n\nc1.area()\n\nt1.area()\n\n68",
+      "page_start": 67,
+      "page_end": 69
+    },
+    {
+      "id": "sec-12",
+      "number": "12",
+      "title": "Using Python Packages",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 2510,
+      "text": "12. Using Python Packages\n\nPython has several libraries that make analyzing data very easy. It also contains \nhighly powerful machine-learning libraries. The libraries that we will utilize are for \ndata analysis, visualization, machine learning, and data mining.\n\nTo get ready to work in a Python environment, you need to install some \npackages. A package is an archived file that we download from the internet and \ninstall on your computer. To be able to run the programs that are provided in this \nbook, you need to be sure that you are using the latest version of each released \npackage.\n\nAt the time of writing this book, the latest edition of pip is 23.3.1, and the latest \nedition of numpy is 1.26.3. Follow these directions to install these packages:\n\nTo install a given package, you need to run this command:\n\npip install name of the package.\n\nIn a Python shell type-in the following commands:\n\nPip install -U NumPy\n\nPip install --upgrade pip\n\nPip install network\n\nPip install matplotlib\n\nPip install fpgrowth_py\n\n• Pip is a management system written in Python, which you can use to\n\ninstall other packages. Pip connects to an online repository of packages.\n\n• Networkx is used for the creation and studying the structure of networks\n\nand graphs. It is free software, which means users can run the software, \nchange it, and distribute it. The term “free” means users have the freedom \nto use the software in any way that they choose, but the source of the \nsoftware is not openly available.\n\n• Matplotlib is a plotting library used for static and interactive visualizations\n\nin Python. It is designed to be like MATLAB, can use Python, is available for \nfree, and is an open-source software. Open-source software is freely\n\n69\n\navailable and can be modified and redistributed, by encouraging open \ncollaborations.\n\n• Numpy is a library for Python programming, where the type and size of\n\ndata, arrays, and mathematical functions are supported. Numpy is the \nfundamental package for scientific computing with Python and is an open-\nsource software.\n\n• fpgrowth_py is a Python package used for frequent pattern mining and\n\nassociations in data sets.\n\n• “-U” or “—upgrade” means upgrade the current edition to the latest\n\nversion.\n\nNow that you have installed the above packages, you can import them into your \nPython programs. If the Python interpreter generates errors, it means one or \nmore packages have not been installed correctly. All Python packages are \navailable at the Python Package index.\n\n70",
+      "page_start": 69,
+      "page_end": 71
+    },
+    {
+      "id": "sec-13",
+      "number": "13",
+      "title": "Python and Graph Theory",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 2407,
+      "text": "13. Python and Graph Theory\n\nA graph is a structure, which contains vertices (nodes) and edges. Graphs can be \nused to represent acquaintances between people such as friendship relationships \non Facebook, followers on X (Twitter), and so on. In each graph, each edge \nconnects two vertices, and each of the vertices is called an endpoint. If there is \nan edge between two vertices, those two vertices are called adjacent nodes.\n\nA simple graph is a graph where no two edges connect the same pair of vertices. \nA railway system between two cities represents a simple graph. A graph with \nmultiple edges connecting the same vertices is called a multigraph. For example, \nimagine a graph where vertices are cities in a country and edges are direct flights \nbetween two cities.\n\nA graph may be directed or undirected; if it is needed to assign a direction to an \nedge between two vertices, then the graph is directed. For example, being a \nfollower of a person on an online social network makes a graph a directed graph. \nIn some online social networks, certain people can influence others. Therefore, a \ndirected graph can be used to represent when one node influences another node; \nthere is a direction assigned to the edge between the two vertices. A directed \nmultigraph can be utilized to represent text messages sent and received between \ntwo phone numbers.\n\nThe degree of a vertex in an undirected graph is the total number of edges that it \ntouches. In a directed graph the total number of edges that are incoming to a \nnode is called its in-degree, and the number of edges that are outgoing from a \nnode is called its out-degree.\n\nA path is a sequence of edges that begin at one node of a graph and traverses \nfrom one node to another node along the edges of the graph. For example, two \npeople on an online social network are linked where there is a path between the \ntwo. This path could represent influence, such as being a follower of a person or \nretweeting messages in a network.\n\nIn a graph, the shortest path is a path between two nodes such that it contains a \nminimized number of edges. Also, the closeness centrality of a node is the \naverage length of the shortest path between the node and all other nodes in that \ngraph. Therefore, a node’s centrality indicates the number of shortest paths that \nit is part of. The higher the number of centralities, the more important the node \nis.\n\n71",
+      "page_start": 71,
+      "page_end": 72
+    },
+    {
+      "id": "sec-13.1",
+      "number": "13.1",
+      "title": "Networkx",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-13",
+      "char_count": 2965,
+      "text": "13.1 Networkx\n\nNetworkx is a Python package for the creation and analysis of networks. A \nnetwork could be an online social network, or a graph that represents \nfriendships, sending the receiving messages such as tweets, and so on. You can \nuse Networkx over large data sets; you can use it to design a new algorithm or \nbuild network models. To create a graph with no edges and no nodes, you can \nexecute the following Python program:\n\nimport networkx as nx\n\nG = nx.Graph()\n\nUsing the kite_graph data set (a data set is any collection of data), which is part \nof the Networkx package, the output of the following Python program is depicted \nin Figure 13-1, where we have 10 vertices and 18 edges. In Networkx, you can \nuse graph objects to generate graphs. A directed graph is specified by the class \nDiGraph() and a multigraph is specified by the class MultiGraph().\n\nimport networkx as nx\n\nimport matplotlib.pyplot as plt\n\nG = nx.krackhardt_kite_graph()\n\nnx.draw_networkx(G)\n\nplt.show()\n\n72\n\nFigure 13-1\n\nIn the above program, we can examine the degree of each node; for example, \nprint(G.degree(3)) will display five as it is the degree of node number three. Or \nprint(G.adj[3]) will generate the following output, which is the list of all of the \nadjacent nodes to node number three.\n\n{0: {}, 1: {}, 2: {}, 4: {}, 5: {}, 6: {}}\n\nThe output of the following Python program is depicted in Figure 13-2. Since G is \na directed graph, add.edge(m,n) adds an edge from node m to node n.\n\nimport networkx as nx\n\nimport matplotlib.pyplot as plt\n\nG = nx.DiGraph()\n\nG.add_edge(1,2)\n\nG.add_edge(1,3)\n\nG.add_edge(2,1)\n\nG.add_edge(2,4)\n\nnx.draw_networkx(G)\n\nplt.show()\n\n73\n\nFigure 13-2\n\nThe following Python program prints the node centrality of each node in a kite \ngraph, as given in Figure 13-1.\n\nimport networkx as nx\n\nimport matplotlib.pyplot as plt\n\nG = nx.krackhardt_kite_graph()\n\nprint(nx.betweenness_centrality(G))\n\nAnd as you can see the node with the highest centrality is node number seven.\n\n{0: 0.023148148148148143, \n1: 0.023148148148148143, \n2: 0.0, \n3: 0.10185185185185183, \n4: 0.0, \n5: 0.23148148148148148, \n6: 0.23148148148148148, \n7: 0.38888888888888884, \n8: 0.2222222222222222, \n9: 0.0}\n\nThe following Python program displays the degree centrality of each node in a \nkite graph, given in Figure 13-1.\n\nimport networkx as nx\n\nimport matplotlib.pyplot as plt\n\nG = nx.krackhardt_kite_graph()\n\nprint(nx.degree_centrality(G))\n\nAnd as you can see the node with the highest node centrality is node number \nthree.\n\n{0: 0.4444444444444444, \n1: 0.4444444444444444, \n2: 0.3333333333333333, \n3: 0.6666666666666666, \n4: 0.3333333333333333, \n5: 0.5555555555555556, \n6: 0.5555555555555556, \n7: 0.3333333333333333, \n8: 0.2222222222222222, \n9: 0.1111111111111111}\n\n74\n\nG.number_of_nodes()\n\nand\n\nG.number_of_edges()\n\nrespectively, display the total number of nodes and the total number of edges in \na graph.\n\nG.remove_edge(m,n)\n\nremoves the edge between node m and node n.",
+      "page_start": 72,
+      "page_end": 75
+    },
+    {
+      "id": "sec-13.2",
+      "number": "13.2",
+      "title": "Matplotlib",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-13",
+      "char_count": 595,
+      "text": "13.2 Matplotlib\n\nMany utilities that you can use in Matplotlib are imported under the plt alias. Use \nthe following command to use the package as plt in your Python programs:\n\nimport matplotlib.pyplot as plt.\n\n• Plot() is used to draw a line between two points.\n\n• Use marker() to mark each point on a line with a specified marker and use\n\nms to set the size of the marker.\n\n75\n\nFigure 13-3\n\nThe following program draws a line graph, as depicted in Figure 13-3:\n\nimport matplotlib.pyplot as plt\n\nimport numpy as np\n\ny=np.array([-1,1,-0,-4])\n\nplt.plot(y,marker='*',c=\"red\" ,ms=15)\n\nplt.show()\n\n76",
+      "page_start": 75,
+      "page_end": 77
+    },
+    {
+      "id": "sec-14",
+      "number": "14",
+      "title": "Python and Machine Learning",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 2168,
+      "text": "14. Python and Machine Learning\n\nWhen you improve your performance based on your observations of past events, \nlearning occurs. Learning is needed because you cannot anticipate all possible \nsituations that can occur in the future.\n\nMachine Learning is the study of statistical algorithms that can learn from data; \nIt is the process of analyzing data and predicting the possible outcomes. Perhaps \nclassification is the most basic form of analyzing data. An example of this is an \nincoming email being marked as spam or not spam, and this marking classifies \nemails into two classes.\n\nThere are three different types of data: numerical, categorical, and ordinal. \nNumerical data can be counted, such as the total number of emails that one \nreceives, or it can be measured data, such as the size of an attachment to an \nemail. Categorical data are not measured in numbers; for example, a person’s \ngender cannot be measured numerically. Ordinal numbers are non-numerical but \nwith an implied order, such as a rating that you provide for an item listed on \nAmazon. There are different techniques that you may apply to data based on its \ntype.\n\nThere are three types of learning: supervised learning, unsupervised learning, \nand reinforcement learning.\n\n• In supervised learning through a computer program, a computer learns\n\nfrom the inputs to generate the desired output.  A computer observes \npairs of input-outputs and the correlation between them. The input could \nbe an image, and the output be a traffic light. Therefore, when someone \nacts as a teacher, it is thus called supervised learning.\n\n• In unsupervised learning, a computer must find patterns within the data.\n\nThere is no learning process; a spam-detecting system may use \nunsupervised learning to classify different emails into several possible \nspam categories, each with a different probability of being spam. Then, \neach category uses supervised learning to learn how many of those emails \nwere a spam message.\n\n• In reinforcement learning, an agent must interact with the environment\n\ndynamically; interactions come in the form of rewards and punishments. \nThe goal is to maximize the rewards.\n\n77",
+      "page_start": 77,
+      "page_end": 78
+    },
+    {
+      "id": "sec-14.1",
+      "number": "14.1",
+      "title": "Supervised Learning",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-14",
+      "char_count": 583,
+      "text": "14.1 Supervised Learning\n\nClassification is one type of classification, where a program is trained on a \ndataset to predict the category of new data. Classification is either binary or \nmulti-class. For example, consider if an incoming message is either a text or a \npicture. An incoming email may be spam or not. We can train the email system \nthat if an email contains certain words, then with a high probability, it is a spam \nmessage. We can use linear classifiers to create a linear decision; this \nclassification is based on a linear combination of characteristics of the data.",
+      "page_start": 78,
+      "page_end": 78
+    },
+    {
+      "id": "sec-14.1.2",
+      "number": "14.1.2",
+      "title": "Regression",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-14.1",
+      "char_count": 1026,
+      "text": "14.1.2 Regression\n\nPrediction is like classification; you predict a numerical value of a variable. Data \nmining is examining data where the classification will occur in the future. One \napproach for supervised learning is regression. Regression is predicting the \nbehavior of one variable based on the behavior of another variable. The variable \nthat is being predicted is the response variable. For example, if an influencer in \nan online social network purchases an item or gives a high approval to an object, \nseveral of their followers will purchase the same object. What makes a person an \ninfluencer depends on many factors, such as fame, degree centrality, \nbetweenness, and so on. If you have a business, then you would like to recognize \nthese influencers as they can influence others to buy your product, which in \nreturn could boost your business. Therefore, you need to be able to predict the \nfuture behavior of people many times and make business decisions accordingly, \nwhich means you need to apply regression.",
+      "page_start": 78,
+      "page_end": 78
+    },
+    {
+      "id": "sec-14.1.3",
+      "number": "14.1.3",
+      "title": "Linear Functions",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-14.1",
+      "char_count": 1005,
+      "text": "14.1.3 Linear Functions\n\nIn the equation, \n, you can calculate the value of y if the value of x is\n\ngiven. The relationship between x and y is linear. Regardless of the values of a \nand b, the graph representing this equation is always a straight line. The variable \na is called slope as it defines the slope of the line and variable b is called the \nintercept. The intercept is the value where the plotted line intersects the y-axis. \nSlope and intercept are key values of linear regression.\n\nThe output of the following program as depicted in Figure 14-1 is a linear \nregression between two variables, and the straight line is used to predict the \nfuture values of the two variables.\n\ny = a*x + b\n\n78\n\nimport matplotlib.pyplot as plt\n\nfrom scipy import stats\n\nx=[1,2,3,-2,-5,20,-10,100,2]\n\ny=[100,-2,20,-10,200,5,20,100,-11]\n\nslope,intercept,r,p,std_err=stats.linregress(x, y)\n\ndef fun(x):\n\nreturn (x*slope-0.5)\n\npred=list(map(fun,x))\n\nplt.scatter(x,y,c=\"red\")\n\nplt.plot(x,pred)\n\nplt.show()\n\nFigure 14-1",
+      "page_start": 78,
+      "page_end": 79
+    },
+    {
+      "id": "sec-14.1.4",
+      "number": "14.1.4",
+      "title": "Polynomial Functions",
+      "level": 3,
+      "type": "content",
+      "parent_id": "sec-14.1",
+      "char_count": 860,
+      "text": "14.1.4 Polynomial Functions\n\nThe following Python program depicts a polynomial regression as depicted in \nFigure 14-2. Linear regression works on continuous data and when data are \ncorrelated. However, if the correlation is not linear, we can use polynomial \nregression that instead of a best-fit line will have a best-fit polynomial line. \nPolynomials fit a wide range of curvature.\n\n79\n\nimport numpy\n\nimport matplotlib.pyplot as plt\n\nx=[1,2,3,4,5,6,7,8,9,10]\n\ny=[10,-2,3,4,5,-200,11,90,0,200]\n\npred=numpy.poly1d(numpy.polyfit(x,y,5))\n\nline=numpy.linspace(1,10,100)\n\nplt.scatter(x,y)\n\nplt.plot(line,pred(line))\n\nplt.show()\n\nA linear regression model can determine the relationship between a variable and \nthe response variable, where other variables are fixed. In polynomial regression, \na nonlinear relationship between variables is modeled.\n\n80\n\nFigure 14-2",
+      "page_start": 79,
+      "page_end": 81
+    },
+    {
+      "id": "sec-14.2",
+      "number": "14.2",
+      "title": "Unsupervised Learning",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-14",
+      "char_count": 2658,
+      "text": "14.2. Unsupervised Learning\n\nIn unsupervised learning, input data variables are given with no corresponding \noutput variables. Here the goal is to find patterns in the data. The machine must \ngroup information according to patterns and similarities but without any prior \ninformation.\n\n• Clustering is one approach to unsupervised learning. This is where data is\n\ndivided into several groups, and data with similarities will be placed in the \nsame cluster. For example, emails that contain a set of specific words will \nbe classified as spam. First, each data point is assigned to one cluster, \nthen we calculate the center point of each cluster, reassign each data to \nthe cluster with the closest centroid, and repeat until no other cluster \nassignment is possible.\n\nThe following Python program puts the data into two clusters, Figure 14–3 \ndepicts the data:\n\nimport numpy as np\n\nimport matplotlib.pyplot as plt\n\nfrom sklearn.cluster import AgglomerativeClustering\n\nx=[1,-1,2,-2,3,-3,4,-4,5,-5]\n\ny=[10,20,30,-10,-20,30,50,100,90,1]\n\nclust=list(zip(x,y))\n\nhierarchical_cluster=AgglomerativeClustering(n_clusters=2)\n\nlabels=hierarchical_cluster.fit_predict(clust)\n\nplt.scatter(x,y,c=labels)\n\nplt.show()\n\n81\n\nAnd the following Python program puts the same data into four clusters. Figure \n14-4 depicts the results.\n\nimport numpy as np\n\nimport matplotlib.pyplot as plt\n\nfrom sklearn.cluster import AgglomerativeClustering\n\nx=[1,-1,2,-2,3,-3,4,-4,5,-5]\n\ny=[10,20,30,-10,-20,30,50,100,90,1]\n\nclust=list(zip(x,y))\n\nhierarchical_cluster=AgglomerativeClustering(n_clusters=2)\n\nlabels=hierarchical_cluster.fit_predict(clust)\n\nplt.scatter(x,y,c=labels)\n\nplt.show()\n\n82\n\nFigure 14-3\n\n• Association is another approach to unsupervised learning, where you find\n\nrules that express your data. For example, people who are followers of \nperson x will be followers of person y, based on the list of people whom \nthey have followed in the past. Or, based on your past tweets, your future \ntweets will contain certain words.\n\nThe following Python program uses a frequent pattern growth algorithm for \nfinding associations, which is a data-mining technique. Here it finds the frequent \nitems in a dataset, where the minimum support is 0.8, and the minimum \nconfidence for generating association rule is 0.5.\n\nfrom fpgrowth_py import fpgrowth\n\ncar= [['Ferrari','Tesla','Ford'],['Ford','Tesla','Toyota']]\n\nfreqItemSet,rules=fpgrowth(car,minSupRatio=0.8, minConf=0.5)\n\nprint(freqItemSet)\n\nThe output is depicted below, as out of six data items, there are two “Ford” and \ntwo “Tesla”; here the minimum support is 0.8:\n\n[{‘Tesla’}, {‘Ford’}] \n[{‘Tesla’}, {‘Ford’}]\n\n83\n\nFigure 14-4",
+      "page_start": 81,
+      "page_end": 84
+    },
+    {
+      "id": "sec-15",
+      "number": "15",
+      "title": "Python and Statistics",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 1726,
+      "text": "15. Python and Statistics\n\nStatistics is the science of collecting, organizing, and analyzing data. In statistics, \nwe frequently use these values:\n\n• Mean: The average value of a data set is calculated by adding all numbers\n\nin the data set and then dividing it by the number of values in the set.\n\n✦You can import Numpy and use numpy.mean()\n\n• Median: The mid-point value is calculated by sorting all the data and\n\npicking the one in the middle.\n\n✦Data should be sorted and then use numpy.median()\n\n• Mode: The most common value is the number that occurs the highest\n\nnumber of times.\n\n✦Use stats.mode(), which returns mode and how many times the mode\n\nappeared.\n\n• Standard deviation: This term refers to how much the data deviates from\n\nthe typical values.\n\n✦Returns the standard deviation of data, where a low number is an\n\nindication that most numbers are close to the mean. Use numpy.std().\n\n• Variance: This term refers to how the values are spread out, and it shows\n\nhow data points differ from the mean.\n\n✦Returns the variance of data. Use numpy.var().\n\n• Quantiles: This term is used to divide a population according to a\n\ndistribution.\n\n✦Divides the data into intervals with equal probability. Use\n\nnumpy.quantiles().\n\n84\n\nThe following Python program utilizes all the above functions.\n\nimport numpy\n\nfrom scipy import stats\n\nA=[10,2,3,4,5,6,7,8,9,10]\n\nx=numpy.mean(A)\n\nprint(\"mean\",x)\n\nx=numpy.median(A)\n\nprint(\"median\",x)\n\nx=stats.mode(A)\n\nprint(\"mode\",x)\n\nx=numpy.std(A)\n\nprint(\"std\",x)\n\nx=numpy.var(A)\n\nprint(\"var\",x)\n\nx=numpy.quantile(A,0.75)\n\nprint(“75%\",x)\n\nAnd the output is as following:\n\nmean 6.4 \nmedian 6.5 \nmode ModeResult(mode=10, count=2) \nstd 2.727636339397171 \nvar 7.4399999999999995 \n75% 8.75\n\n85",
+      "page_start": 84,
+      "page_end": 86
+    },
+    {
+      "id": "sec-15.1",
+      "number": "15.1",
+      "title": "Standardizing Data by Scaling",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-15",
+      "char_count": 1268,
+      "text": "15.1 Standardizing Data by Scaling\n\nSometimes, your data has different numerical values and may even be in \ndifferent units of measurement, so it is hard to compare them. Imagine the \nnumber of retweets and the number of followers of someone; both are numerical \nvalues but in different scales. You can scale data, which means data is \nstandardized by scaling data to fit a normal distribution with a mean of zero and \na standard deviation of one. If a is the original value, m is the mean and s is the\n\nstandard deviation, a new standard value of a can be calculated as \n. In\n\nPython, you can use StandardScaler() to do so.\n\nThe following Python program converts an array of old numbers into a scaled \narray of new numbers.\n\nfrom numpy import asarray\n\nfrom sklearn.preprocessing import StandardScaler\n\nold=asarray([[1,0.1],[2, 0.05],[10, 0.2],[5, 0.1],[-1, 0.01]])\n\nprint(old)\n\nprint(\"the new scaled data\")\n\nscaler=StandardScaler()\n\nnew=scaler.fit_transform(old)\n\nprint(new)\n\nAnd the output is as the following:\n\n[[ 1.    0.1 ] \n [ 2.    0.05] \n [10.    0.2 ] \n [ 5.    0.1 ] \n [-1.    0.01]] \nthe new scaled data \n[[-0.62725005  0.12561486] \n [-0.36589586 -0.65947801] \n [ 1.72493763  1.69580059] \n [ 0.4181667   0.12561486] \n [-1.14995842 -1.2875523 ]]\n\na −m\n\ns\n\n86",
+      "page_start": 86,
+      "page_end": 87
+    },
+    {
+      "id": "sec-15.2",
+      "number": "15.2",
+      "title": "T-Test",
+      "level": 2,
+      "type": "content",
+      "parent_id": "sec-15",
+      "char_count": 1629,
+      "text": "15.2 T-Test\n\nMany times, in statistics, we need to compare several samples to conclude the \ngiven data. A t-test is used to see if there is a significant difference between two \ngroups of data. A t-test checks to see if the two groups of data are significantly \ndifferent or if the difference is just due to random variation of data, and, hence, \nthey are representing the same fact.\n\nAssumption means that the data in each group follows the normal distribution \nand that the observation of data in the two groups is independent of each other.\n\nIn a t-test, we compare two means while considering a signification level, which \nis a predefined threshold used to decide whether to accept or reject results to be \nstatistically significant. The degree of freedom gives us the number of \nindependent variables used to calculate the estimate between two sample \ngroups. In the following Python program, the significance level is 5%, and the \ndegree of freedom is five, which depends on the size of the sample and how \nmany are independent of each other.\n\nalpha=0.05\n\nstats.t.ppf(1-alpha,5)\n\nStats contains a large number of probability distributions, statistical tests, and \nestimations, which you can import into your Python program, with a command \nsuch as the following:\n\nimport scipy.stats as stats.from scipy import stats\n\nimport numpy as np\n\nA=np.array([1,2,3,4])\n\nB=np.array([-12,100,8])\n\nts,pv=stats.ttest_ind(A,B)\n\nalpha=0.05\n\ndf=len(A)+len(B)\n\nct=stats.t.ppf(1-alpha/4,df)\n\nprint(ts,\"****\",pv,\"*****\",ct)\n\nprint(“With T-value”)\n\n87\n\nif (ts>ct):\n\nprint(\"significant difference\")\n\nelse:\n\nprint(\"No significant difference”)\n\n88",
+      "page_start": 87,
+      "page_end": 89
+    },
+    {
+      "id": "sec-f56",
+      "number": null,
+      "title": "References",
+      "level": 1,
+      "type": "reference",
+      "parent_id": null,
+      "char_count": 1431,
+      "text": "References\n\n1. David Amos, Dan Bader, Joanna Jablonski, and Fletcher Heisler. A practical\n\nintroduction to Python 3, ISBN: 9781775093336 (electronic).\n\n2. Brian Heinold and John Prexy. A Practical Introduction to Python Programming,\n\nISBN: 979-8848271577.\n\n3. https://docs.python.org/3/ Python 3.12 documentation\n\n4. https://www.python.org\n\n5. https://en.wikipedia.org/wiki/Python_Software_Foundation\n\n6. Tony Gaddis. Starting out with Python, 5th edition. Pearson, ISBN:\n\n978-0-13-592903-2.\n\n7. Douglas B. West. Introduction to Graph Theory, 2nd edition. Pearson,\n\nISBN:978-0-13-1437371.\n\n8. https://en.wikipedia.org/wiki/List_of_Unicode_characters\n\n9. https://beginnersbook.com/2018/03/python-tutorial-learn-programming/\n\n10.https://www.w3resource.com/python/python-tutorial.php\n\n11.Wes McKinney. Python for Data Analysis, O’Reilly, ISBN: 978-1-449-31979-3.\n\n12.Alberto Boschetti and Luca Massaron. Python Data Science Essentials, Packt\n\nPublishing Ltd., ISBN: 978-1-78953-786-4.\n\n13.Samir Madhavan. Mastering Python for Data Science, Packt Publishing Ltd.,\n\nISBN: 978-1-78439-015-0.\n\n14.Andreas C. Müller and Sarah Guido. Introduction to Machine Learning with\n\nPython, A Guide for Data Scientists, O’Reilly, ISBN: 978-1-449-36941-5.\n\n15.Frank Kane. Hands-On Data Science and Python Machine Learning, Packt\n\nPublishing Ltd., ISBN: 978-1-78728-074-8.\n\n16.Joel Grus.Data Science from Scratch, O'Reilly, ISBN:978-1-492-04113-9.\n\n89",
+      "page_start": 89,
+      "page_end": 90
+    },
+    {
+      "id": "sec-f57",
+      "number": null,
+      "title": "Appendix",
+      "level": 1,
+      "type": "content",
+      "parent_id": null,
+      "char_count": 8,
+      "text": "Appendix",
+      "page_start": 90,
+      "page_end": 90
+    },
+    {
+      "id": "sec-f58",
+      "number": null,
+      "title": "Solutions for Practice Questions (2.4)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 1884,
+      "text": "Solutions for Practice Questions (2.4)\n\n1. Write a Python program to get a number, then calculate its squared and cubed\n\nvalue.\n\nnumber = int (input(\"Enter a number\"))\n\nprint (number *number, \"***\", number*number*number)\n\n2. Write a Python program to get a number such as n as input and then calculate\n\n.\n\nnumber= int (input(\"Enter a number\"))\n\nprint (number ** number)\n\n3. Write a Python program to get a number that contains three digits and then\n\ndisplay each digit on a single line.\n\nnumber=int (input(\"Enter a number\"))\n\nd1 = number // 100\n\nd2 = (number // 10) % 10\n\nd3 = (number % 100) % 10\n\nprint (d1,\"***\", d2,\"***\", d3)\n\n4. Write a Python program to get a circle's radius and calculate its area.\n\nR= float (input(\"Enter a radius\"))\n\nArea=3.14*R*R\n\nprint (\"The area is \", Area)\n\nnn\n\n90\n\n5. Write a Python program to find the roots of a quadratic equation.\n\na = float (input (“Enter a\"))\n\nb = float (input (\"Enter b\"))\n\nc = float (input (\"Enter c\"))\n\nd = (b**2) - (4*a*c)\n\nd1 = d**0.5\n\nsol1 = ((-1*b) - d1)/(2*a)\n\nsol2 = ((-1*b) + d1)/(2*a)\n\nprint (sol1,\"***\",sol2 )\n\n6. Write a Python program to get a name as input and display it five times.\n\nname= input (\"Enter a name\")\n\nprint (name*5)\n\n7. Write a Python program to get today’s date as three integers and display it as\n\nm/day/year.\n\nmonth= int(input(\"Enter a month\"))\n\nday= int(input(\"Enter a day\"))\n\nyear= int(input(\"Enter a year\"))\n\nprint(month,'/', day, '/', year)\n\n8. Write a Python program to simulate the roll of a die.\n\nimport random\n\ndice=random.randint(1,6)\n\nprint (dice)\n\n91\n\n9. Write a Python program to simulate the roll of a pair of dice.\n\nimport random\n\ndice1=random.randint(1,6)\n\ndice2=random.randint(1,6)\n\nprint (dice1,\"****\",dice2)\n\n10.Write a Python program to generate an even random number between one\n\nand one hundred.\n\nimport random\n\nm=random.randint(1,50)\n\nm=2*m\n\nprint (m)\n\nReturn to Section 2.4\n\n92",
+      "page_start": 90,
+      "page_end": 93
+    },
+    {
+      "id": "sec-f59",
+      "number": null,
+      "title": "Solutions for Practice Questions (3.2)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 4437,
+      "text": "Solutions for Practice Questions (3.2)\n\n1. Write a Python program to get a number and verify if it is divisible by five.\n\nnumber= int(input(\"Enter a number\"))\n\nif (number %5==0):\n\nprint(\"It is divisible by 5\")\n\nelse:\n\nprint(\"It is not divisible by 5\")\n\n2. Write a Python program to get a number and verify if it is divisible by five or\n\nby three.\n\nnumber= int(input( \"Enter a number\"))\n\nif (number %5==0 or number %3==0):\n\nprint (\"It is divisible either by 3 or by 3\")\n\nelse:\n\nprint (\"It is not divisible by 3 and 5\")\n\n3. Write a Python program to get a year and verify whether it is a leap or a\n\ncommon year. A year is a leap year if it is divisible by four, except those years \ndivisible by a hundred are not leap years unless they are also divisible by four \nhundred.\n\nyear= int (input ( \"Enter a year\" ))\n\nif ((year%4==0 and year%100!=0)or(year %400==0)):\n\nprint (\"It is a leap year\")\n\nelse:\n\nprint (\"It is a common year\")\n\n93\n\n4. Write a Python program to get a date and check if it is a magic date. A date is\n\nmagical when you multiply month by day and get the year. For example, \nFebruary 12th of 2024 is a magical date as 2*12=24.\n\nmonth= int(input(\"Enter a month\"))\n\nday= int(input(\"Enter a day\"))\n\nyear= int(input(\"The last two digits of a year?”))\n\nif (month*day ==year):\n\nprint (\"It is a magic date\")\n\nelse:\n\nprint (\"It is NOT a magic date\")\n\n5. Write a Python program to get a number between one and five and convert it\n\nto a Roman numeral.\n\nnumber= int(input (\"Enter a number\"))\n\nif (number==1):\n\nprint (\"I\")\n\nelif (number==2):\n\nprint (\"II\")\n\nelif (number==3):\n\nprint (\"III\")\n\nelif (number==4):\n\nprint (\"IV\")\n\nelif (number==5):\n\nprint (\"V\")\n\nelse:\n\nprint (\"Invalid input\")\n\n94\n\n6. Write a Python program to check if a given input is odd or even without using\n\nremainder (%).\n\nnumber=int (input(\"Enter a number\"))\n\nif ((number//2)*2==number):\n\nprint (\"Even\")\n\nelse:\n\nprint (\"Odd\")\n\n7. Write a Python program to get a word that contains three symbols and display\n\nit in reverse order.\n\nname= input (\"Enter a name\")\n\nprint (name[2], name[1], name[0])\n\n8. Write a Python program to get a word with a length of four as input and then\n\ndisplay each string element on one line.\n\nname= input (\"Enter a name\")\n\nprint(name[3],\"\\n\",name[2],\"\\n\",name[1],\"\\n\",name[0],end=\"\")\n\n9. Write a Python program to get a word with a length of four as input, then\n\nswitch the first and last elements and redisplay the new word.\n\nname= input (\"Enter a name\")\n\nprint (name[3], name[1],name[2],name[0],end= \"\" )\n\n10.Write a Python program to get a word with a length of four as input and verify\n\nif it is a palindrome.\n\nname= input (\"Enter a name\")\n\nif (name[3]==name[0] and name[2]==name[1]):\n\nprint (\"It is a palindrome\")\n\nelse:\n\nprint (\"It is not a palindrome\")\n\n95\n\n11.Write a Python program to get a word with a length of four as input and then\n\nreverse it.\n\nname= input ( \"Enter a name\" )\n\nprint (name[3],name[2],name[1],name[0], sep= \"\" )\n\n12.Write a Python program to get a word with a length of four as input, and if it\n\nstarts with ‘a’, replace ‘a’ with ‘A’ and redisplay the name; otherwise, display \nthe last two elements of the name.\n\nname= input (\"Enter a name\")\n\nif (name[0]== 'a' ):\n\nprint ('A' ,name[1],name[2],name[3], sep=\"\" )\n\nelse:\n\nprint (name[2],name[3], sep=\"\" )\n\n13.Write a Python program to get a word, and if the length of the word is even,\n\nextract the first element and display it; otherwise, display the last element of \nthe string.\n\nword = input (\"Enter a name\")\n\nif (len (word) %2 ==0):\n\nprint (word[0])\n\nelse:\n\nprint (word[ len ( word) -1] )\n\n96\n\n14.Write a Python program to get a word with a length of four as input and count\n\nthe total number of times it contains ‘e’ or ‘E.’\n\nword= input (\"Enter a word\")\n\ntotal=0\n\nif (word[0]== 'e' or word[0]== 'E' ):\n\ntotal=total+1\n\nif (word[1]== 'e' or word[1]== 'E' ):\n\ntotal=total+1\n\nif (word[2]== 'e' or word[2]== 'E' ):\n\ntotal=total+1\n\nif (word[3]== 'e' or word[3]== 'E' ):\n\ntotal=total+1\n\nprint (\"The total number of E's \" ,total)\n\n97\n\n15.Write a Python program to get a word with a length of four as input and then\n\nreplace every ‘e’ with ‘X.’\n\nname= input (\"Enter a name\")\n\nif (name[0]== 'e' ):\n\ntemp1= 'x'\n\nelse :\n\ntemp1=name[0]\n\nif (name[1]== 'e' ):\n\ntemp2= 'x'\n\nelse :\n\ntemp2=name[1]\n\nif (name[2]== 'e' ):\n\ntemp3= 'x'\n\nelse :\n\ntemp3=name[2]\n\nif (name[3]== 'e' ):\n\ntemp4= 'x'\n\nelse :\n\ntemp4=name[3]\n\nprint (temp1,temp2,temp3,temp4,sep= “\")\n\nReturn to Section 3.2\n\n98",
+      "page_start": 93,
+      "page_end": 99
+    },
+    {
+      "id": "sec-f60",
+      "number": null,
+      "title": "Solutions for Practice Questions (4.3)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 2352,
+      "text": "Solutions for Practice Questions (4.3)\n\n1. Write a Python program to display numbers between one and five.\n\nn=1\n\nwhile (n<6):\n\nprint (n)\n\nn=n+1\n\n2. Write a Python program to display numbers between five and one.\n\nn=5\n\nwhile (n>0):\n\nprint (n)\n\nn=n-1\n\n3. Write a Python program to show at which temperature Fahrenheit and\n\nCentigrade have the same reading.\n\nF=-100\n\nC=-99\n\nwhile (F!=C):\n\nprint (F, C)\n\nC=(F-32)*5//9\n\nF=F+1\n\n4. Write a Python program to calculate the following sum: \n.\n\nn=1\n\ntotal=0\n\nwhile (n<=10):\n\ntotal=total+n\n\nn=n+1\n\nprint (total)\n\n1 + 2 + 3 + ... + 10\n\n99\n\n5. Write a program to calculate the following sum: \n.\n\nn=1\n\ntotal=0\n\nwhile (n<=10):\n\ntotal=total+(1/n)\n\nn=n+1\n\nprint (total)\n\n6. Write a program to display numbers between one and five using a for loop.\n\nfor n in [1,2,3,4,5]:\n\nprint (n)\n\n7. Write a program to display numbers between five and one using a for loop.\n\nfor n in [5,4,3,2,1]:\n\nprint (n)\n\n8. Write a program to simulate rolling a pair of dice and show how many tries it\n\ntakes to get a pair.\n\nimport random\n\ntotal=0\n\nflag= True\n\nwhile (flag):\n\ndice1=random.randint(1,6)\n\ndice2=random.randint(1,6)\n\ntotal=total+1\n\nprint (total, \"***\",dice1, \"****\",dice2)\n\nif (dice1 ==dice2):\n\nflag= False\n\n1\n1 + 1\n\n2 + 1\n\n3 + ... + 1\n\n10\n\n100\n\n9. Write a program to get five numbers as input and calculate their average.\n\ntotal=0\n\nfor n in range (1,6):\n\nnumber=float (input (\"Please enter a number\"))\n\ntotal=total+number\n\nprint (total/5)\n\n10.Write a program to get inputs from the keyboard, where “-1” indicates the\n\nend of inputs, and then calculate their average.\n\ntotal=0\n\ncounter=0\n\nflag= True\n\nwhile (flag):\n\nnumber=float(input(\"Enter a number,-1 to exit\"))\n\nif (number !=-1):\n\ntotal=total+number\n\ncounter=counter+1\n\nelse :\n\nflag= False\n\nprint (total/counter)\n\n101\n\n11.Write a program to check whether a given word is a palindrome.\n\nflag= True\n\nword= input (\"please input a word\")\n\nfor n in range (0, len (word)):\n\nif (word[n] !=word[ len (word)-1-n]):\n\nflag= False\n\nif (flag== True):\n\nprint (\"It is a palindrome\")\n\nelse:\n\nprint (\"It is NOT a palindrome\")\n\n12.Write a program to get a word as input and replace every string character\n\nwith its first character; for example,“abcd” would change to “aaaa”.\n\nword= input (\"please input a word\")\n\nfor n in range (0, len(word)):\n\nprint (word[0],end= \"\" )\n\nReturn to Section 4.3\n\n102",
+      "page_start": 99,
+      "page_end": 103
+    },
+    {
+      "id": "sec-f61",
+      "number": null,
+      "title": "Solutions for Practice Questions (4.5)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 1875,
+      "text": "Solutions for Practice Questions (4.5)\n\n1. Write a Python program to display the pattern in Figure 4-2.\n\nfor i in range (1,5):\n\nfor j in range (1,i+1):\n\nprint ( \"*\", end=\" \" )\n\nprint ( \"\\n\" )\n\n2. Write a Python program to display the pattern in Figure 4-3.\n\nfor i in range (1,5):\n\nfor j in range (1,i+1):\n\nprint (i, end= \" \")\n\nprint (\"\\n\")\n\n3. Write a Python program to display the pattern in Figure 4-4.\n\nfor i in range (1,5):\n\nfor j in range (1,i+1):\n\nprint (j, end= \" \")\n\nprint(“\\n\")\n\n4. Write a Python program to display the pattern in Figure 4-5.\n\nfor i in range (5,1,-1):\n\nfor j in range (1, i):\n\nprint (j, end= \" \")\n\nprint (“\\n”)\n\n103\n\n5. Write a Python program to display the pattern in Figure 4-6.\n\nfor i in range (1,5):\n\nfor j in range (5, i,-1):\n\nprint (\" \" , end= \" \")\n\nfor k in range (1,j):\n\nprint (k, end= \" \")\n\nprint (\"\\n\" ,end= \"\" )\n\n6. Write a Python program to display the pattern in Figure 4-7.\n\nfor n in range (0,5):\n\nfor m in range (n, 4):\n\nprint (\" \" , end= \"\")\n\nfor m in range (n + 1):\n\nprint (\"* \" , end=\"\")\n\nprint ()\n\n7. Write a Python program to display the pattern as depicted in Figure 4-8.\n\nfor n in range (0,5):\n\nfor m in range (n, 4):\n\nprint (\" \", end= \"\")\n\nfor m in range (n + 1):\n\nprint (n, end=\"\")\n\nprint()\n\n104\n\n8. Write a Python program to display the pattern as depicted in Figure 4-9.\n\nfor n in range (0,5):\n\nfor m in range (n, 4):\n\nprint (\" \", end= \"\")\n\nfor m in range (n + 1):\n\nprint (n, end=\" \")\n\nprint ()\n\n9. Write a Python program to display the pattern depicted in Figure 4-10.\n\nfor n in range (0,5):\n\nfor m in range (n, 4):\n\nprint (\" \", end= \"\")\n\nfor m in range (n + 1):\n\nprint (m, end=\" \")\n\nprint ()\n\n10.Write a Python program to display the pattern depicted in Figure 4-11.\n\nfor n in range (0,5):\n\nfor m in range (n, 4):\n\nprint (\" \", end= \"\")\n\nfor m in range (n+1,0,-1):\n\nprint (m, end=\" \")\n\nprint ()\n\nReturn to Section 4.5\n\n105",
+      "page_start": 103,
+      "page_end": 106
+    },
+    {
+      "id": "sec-f62",
+      "number": null,
+      "title": "Solutions for Practice Questions (5.4)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 2745,
+      "text": "Solutions for Practice Questions (5.4)\n\n1. Write a Python program to generate a random number between zero and five,\n\nthen simulate a magic ball. You may select your message from these options: \nwithout a doubt, better not tell you now, my sources say no, ask again later, \noutlook hazy.\n\nimport random\n\ndef magic(rand1):\n\nif (rand1==1):\n\nprint (“ Reply Hazy\")\n\nif (rand1==2):\n\nprint (\" Without a doubt\")\n\nif (rand1==3):\n\nprint (\" Better not tell you now\")\n\nif (rand1==4):\n\nprint (\" My sources say no\")\n\nif (rand1==5):\n\nprint (\" Ask again later\")\n\nrand1=random.randint(1,5)\n\nmagic(rand1)\n\n2. Write a Python program to get a word from a user through the keyboard and\n\nthen display the first character of that word.\n\nword= input(\"Please enter a word:\")\n\ndef Extract(word):\n\nprint(word[0])\n\nExtract(word)\n\n106\n\n3. Write a Python program to get a word from a user through the keyboard and\n\nthen display the first character of that word. Extracting the character should \nbe done in a function, but displaying the character should be done in the main \nprogram.\n\nword= input (\"Please enter a word:\")\n\ndef Extract(word):\n\nreturn(word[0])\n\nprint (Extract(word))\n\n4. Write a Python program to get two numbers as input and calculate their\n\naverage.\n\nval1= float(input(\"1st number?\"))\n\nval2= float(input(\"2nd number?\"))\n\ndef Avg (num1,num2):\n\nreturn ((num1+num2)/2)\n\nprint (Avg(val1,val2))\n\n5. Write a Python program to get a degree in Fahrenheit and convert it to\n\nCelsius.\n\nF= float (input(\"Please input a degree in F:\"))\n\ndef FtoC(F):\n\nC=(F-32)*5/9\n\nreturn C\n\nprint (FtoC(F))\n\n107\n\n6. Write a Python program to get an input (integer) and calculate its factorial,\n\nwhere the factorial of a number is denoted by n! and is the product of all \npositive integers less than or equal to n. For example, \n.\n\nnumber=int (input(\"Input a value:\"))\n\ndef Fact (m):\n\nfact=1\n\nfor i in range (1,m+1):\n\nfact=fact*i\n\nprint (m, \"!=\" ,fact)\n\nFact(number)\n\n7. Write a Python program to generate the first ten Fibonacci numbers, where\n\neach is the sum of the two preceding ones. These are numbers in the \nFibonacci series:\n\nnumber= int(input(\"How many elements of Fibonacci should I display?\"))\n\ndef Fib (m):\n\ni=0\n\nfib1=1\n\nfib2=1\n\ntotal=0\n\nprint(\"Fibonacci series: \",fib1,\",\",fib2,end= \"\")\n\nfor i in range (1,m+1):\n\ntotal=fib1+fib2\n\nprint (\",\", total,end= \"\" )\n\nfib1=fib2\n\nfib2=total\n\nFib(number)\n\n5! = 5⁢ ×⁢ 4⁢ ×⁢ 3⁢ ×⁢ 2⁢ ×⁢ 1\n\n1, 1, 2, 3, 5, 8, ...\n\n108\n\n8. Write a Python program to get a word from a user through the keyboard and\n\nthen reverse the word through the use of a function.\n\nword= input (\"Please enter a word:\")\n\ndef Rev(word):\n\nnewname=“”\n\nfor i in range (0, len(word)):\n\nnewname=word[m]+newname\n\nreturn(new name)\n\nprint (Rev(word))\n\nReturn to Section 5.4\n\n109",
+      "page_start": 106,
+      "page_end": 110
+    },
+    {
+      "id": "sec-f63",
+      "number": null,
+      "title": "Solutions for Practice Questions (7.4)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 2439,
+      "text": "Solutions for Practice Questions (7.4)\n\n1. Write a Python program to read a file and print every line of the file on the\n\nscreen by using a for loop.\n\nmyfile=open(\"output11.txt\",'r')\n\nfor n in myfile:\n\nstr1=int(n)\n\nprint(str1)\n\nmyfile.close()\n\n2. Write a Python program to read a file and print every line of the file on the\n\nscreen by using a while loop.\n\nmyfile=open(\"output11.txt\",'r')\n\nstr1=myfile.readline()\n\nwhile str1 !='':\n\nstr1=myfile.readline()\n\nprint(str1)\n\nmyfile.close()\n\n3. Write a Python program to read a file and print the total number of lines in the\n\nfile.\n\nmyfile=open(\"output11.txt\",'r')\n\nstr1=myfile.readline()\n\nm=0\n\nwhile str1 !='' :\n\nprint(str1.rstrip( '\\n' ))\n\nm=m+1\n\nstr1=myfile.readline()\n\nmyfile.close()\n\nprint(\"The total number of lines is :\",m)\n\n110\n\n4. Write a Python program to read a file and print every word in the file that\n\nbegins with ‘A’.\n\nmyfile=open(\"output2.txt\",'r')\n\nline=myfile.readline()\n\nwhile(line !=''):\n\nif(line[0] ==\"A\"):\n\nprint(line)\n\nline=myfile.readline()\n\nmyfile.close()\n\n5. Write a Python program to get an input from the keyboard and then add it to\n\nan existing file.\n\nmyfile=open(\"output2.txt\",'a')\n\nline=input(\"please input the word to be added to file\")\n\nmyfile.write(line)\n\nmyfile.close()\n\n6. Write a Python program to generate five random numbers and write them in a\n\nfile.\n\nimport random\n\nrandfile=open( \"output2.txt\",'w')\n\nfor n in range(1,6):\n\nrand1=random.randint(-10,10)\n\nrandfile.write(f'{rand1} \\n')\n\nrandfile.close()\n\n111\n\n7. Write a Python program to read a file and check if it contains a specific word.\n\nmyfile=open(\"input00.txt\",'r')\n\nflag=True\n\nwhile(flag or line !='' ):\n\nline=myfile.readline()\n\nif line.find('Chester') != -1:\n\nflag=False\n\nif(line =='' ):\n\nbreak\n\nmyfile.close()\n\nif(flag==False):\n\nprint(\"Found\")\n\nelse:\n\nprint(\"Not Found\")\n\n112\n\n8. Write a Python program to read a file and count the total number of e’s in the\n\nfile.\n\nmyfile=open(\"input00.txt\",'r')\n\ncounter=0\n\nline=\"...\"\n\nwhile(line !='' ):\n\nline=myfile.readline()\n\nfor n in range(0,len(line)):\n\nif(line[n] ==\"e\"):\n\ncounter=counter+1\n\nmyfile.close()\n\nprint(counter)\n\n9. Write a Python program to write five numbers on a file and then display their\n\nsummation.\n\nmyfile=open(\"data.txt\",\"w\")\n\nfor n in range(1,6):\n\nmyfile.write(str(n))\n\nmyfile.write(\"\\n\")\n\nmyfile.close()\n\nmyfile=open(\"data.txt\",\"r\")\n\nsum=0\n\nfor n in myfile:\n\nsum=sum+int(n)\n\nprint(sum)\n\nmyfile.close()\n\nReturn to Section 7.4\n\n113",
+      "page_start": 110,
+      "page_end": 114
+    },
+    {
+      "id": "sec-f64",
+      "number": null,
+      "title": "Solutions for Practice Questions (8.1)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 842,
+      "text": "Solutions for Practice Questions (8.1)\n\n1. Write a Python program to replace every element of a list with its square.\n\nfor i in range(len(num)):\n\nnum[i]=num[i]**2\n\n2. Write a Python program to find the smallest and the second smallest elements\n\nin a list.\n\nnum=[12,-3,100,-67]\n\nnum.sort()\n\nprint(num[0],num[1])\n\n3. Write a Python program to remove the first and last elements of a list and\n\nredisplay the new list.\n\nnum=[12,-3,100,-67,200,5]\n\nm=len(num)\n\nnum.remove(num[0])\n\nnum.remove(num[len(num)-1])\n\nprint(num)\n\n4. Write a Python program to calculate the average of the elements in a list.\n\nnum=[-5,4,5,1,-4]\n\nprint(sum(num)/len(num))\n\n5. Write a Python program to replace every even element of a list with “*”.\n\nnum=[12,-6,3,200,11,21,0]\n\nfor n in range(0,len(num)):\n\nif(num[n] %2==0):\n\nnum[n]=\"*\"\n\nprint(num)\n\nReturn to Section 8.1\n\n114",
+      "page_start": 114,
+      "page_end": 115
+    },
+    {
+      "id": "sec-f65",
+      "number": null,
+      "title": "Solutions for Practice Questions (9.1)",
+      "level": 2,
+      "type": "solution",
+      "parent_id": null,
+      "char_count": 1497,
+      "text": "Solutions for Practice Questions (9.1)\n\n1. Write a Python program to generate an array and reverse it, without changing\n\nthe order of elements in the original array.\n\ndef rev(A):\n\nNewA=A[::-1]\n\nprint(\"Reversed Array is: \",end=\" \")\n\nfor i in NewA:\n\nprint(i, end=\" \")\n\nA=[1,2,3,4,5]\n\nrev(A)\n\n2. Write a Python program to generate an array as input and reverse it. The\n\noriginal array will be reversed.\n\nA=[1,2,3,4,5,6]\n\nprint(A)\n\ndef rev(A,start,end):\n\nwhile start < end:\n\nA[start],A[end]=A[end],A[start]\n\nstart=start+1\n\nend=end-1\n\nrev(A,0,5)\n\nprint(\"Reversed array is: \")\n\nprint(A)\n\n115\n\n3. Write a Python program to find the common elements in two arrays.\n\nA=[1,-1,0,100,2]\n\nB=[100,12,-1]\n\ndef com(A,B):\n\ncom=[i for i in A if i in B]\n\nreturn com\n\nprint(com(A,B))\n\n4. Write a Python program to find repeated items in an array.\n\nA=[1,-1,0,1,2,200,1,0]\n\ndef Repeat(A):\n\nsize=len(A)\n\nrep=[]\n\nfor i in range(size):\n\nk=i+1\n\nfor j in range(k,size):\n\nif (A[i]==A[j] and A[i] not in rep):\n\nrep.append(A[i])\n\nreturn rep\n\nprint(Repeat(A))\n\n116\n\n5. Write a Python program to find the second largest value in an array.\n\nA=[1,0,4,-1,100]\n\nn=len(A)\n\ndef Max(A,size):\n\nA.sort(reverse=True)\n\nfor i in range(1,size):\n\nif (A[i] != A[0]):\n\nprint(\"The 2nd largest \",A[i])\n\nreturn\n\nMax(A,n)\n\n6. Write a Python program to check if an array contains a value.\n\nA=[1,-1,100,2,-100]\n\nflag=False\n\nfor i in A:\n\nif(i==100):\n\nflag=True\n\nbreak\n\nif( flag==True):\n\nprint(\"Found\")\n\nelse:\n\nprint(\"!Found\")\n\nReturn to Section 9.1\n\n117",
+      "page_start": 115,
+      "page_end": 117
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-p13-0",
+      "page": 13,
+      "section_id": "sec-2.1.1",
+      "markdown": "|P|Q|P AND Q|P OR Q|\n|---|---|---|---|\n|TRUE TRUE TRUE TRUE||||\n|TRUE|FALSE|FALSE|TRUE|\n|FALSE TRUE FALSE TRUE||||\n|FALSE|FALSE|FALSE|FALSE|\n\n"
+    },
+    {
+      "id": "tbl-p16-0",
+      "page": 16,
+      "section_id": "sec-2.3",
+      "markdown": "|DEC.|HEX.|Symbol|Symbol Description|\n|---|---|---|---|\n|0 00h NULL (Null character)||||\n|1|01h|SOH|(Start of Header)|\n|2 02h STX (Start of Text)||||\n|3|03h|ETX|(End of Text)|\n|4 04h EOT (End of Transmission)||||\n|5|05h|ENQ|(Enquiry)|\n|6 06h ACK (Acknowledgement)||||\n|7|07h|BEL|(Bell)|\n|8 08h BS (Backspace)||||\n|9|09h|HT|(Horizontal Tab)|\n|10 0Ah LF (Line feed)||||\n|11|0Bh|VT|(Vertical Tab)|\n|12 0Ch FF (Form feed)||||\n|13|0Dh|CR|(Carriage return)|\n|14 0Eh SO (Shift Out)||||\n|15|0Fh|SI|(Shift In)|\n|16 10h DLE (Data link escape)||||\n|17|11h|DC1|(Device control 1)|\n\n"
+    },
+    {
+      "id": "tbl-p17-0",
+      "page": 17,
+      "section_id": "sec-2.3",
+      "markdown": "|DEC.|HEX.|Symbol|Symbol Description|\n|---|---|---|---|\n|19|13h|DC3|(Device control 3)|\n|20 14h DC4 (Device control 4)||||\n|21|15h|NAK|(Negative acknowledgement)|\n|22 16h SYN (Synchronous idle)||||\n|23|17h|ETB|(End of transmission block)|\n|24 18h CAN (Cancel)||||\n|25|19h|EM|(End of medium)|\n|26 1Ah SUB (Substitute)||||\n|27|1Bh|ESC|(Escape)|\n|28 1Ch FS (File separator)||||\n|29|1Dh|GS|(Group separator)|\n|30 1Eh RS (Record separator)||||\n|31|1Fh|US|(Unit separator)|\n|32 20h (Space)||||\n|33|21h|!|(Exclamation mark)|\n|34 22h &quot; (Quotation mark; quotes)||||\n|35|23h|#|(Number sign)|\n|36 24h $ (Dollar sign)||||\n|37|25h|%|(Percent sign)|\n|38 26h &amp; (Ampersand)||||\n|39|27h|&#x27;|(Apostrophe)|\n|40 28h ( (round brackets or parentheses)||||\n|41|29h|)|(round brackets or parentheses)|\n|42 2Ah * (Asterisk)||||\n|43|2Bh|+|(Plus sign)|\n|44 2Ch , (Comma)||||\n|45|2Dh|&amp;#45;|(Hyphen)|\n|46 2Eh . (Dot, full stop)||||\n|47|2Fh|/|(Slash)|\n|48 30h 0 (number zero)||||\n|49|31h|1|(number one)|\n|50 32h 2 (number two)||||\n|51|33h|3|(number three)|\n\n"
+    },
+    {
+      "id": "tbl-p18-0",
+      "page": 18,
+      "section_id": "sec-2.3",
+      "markdown": "|DEC.|HEX.|Symbol|Symbol Description|\n|---|---|---|---|\n|53|35h|5|(number five)|\n|54 36h 6 (number six)||||\n|55|37h|7|(number seven)|\n|56 38h 8 (number eight)||||\n|57|39h|9|(number nine)|\n|58 3Ah : (Colon)||||\n|59|3Bh|;|(Semicolon)|\n|60 3Ch &lt; (Less&amp;#45;than sign)||||\n|61|3Dh|=|(Equals sign)|\n|62 3Eh &gt; (Greater&amp;#45;than sign; Inequality)||||\n|63|3Fh|?|(Question mark)|\n|64 40H @ (At sign)||||\n|65|41h|A|(Capital A)|\n|66 42h B (Capital B)||||\n|67|43h|C|(Capital C)|\n|68 44h D (Capital D)||||\n|69|45h|E|(Capital E)|\n|70 46h F (Capital F)||||\n|71|47h|G|(Capital G)|\n|72 48h H (Capital H)||||\n|73|49h|I|(Capital I)|\n|74 4Ah J (Capital J)||||\n|75|4Bh|K|(Capital K)|\n|76 4Ch L (Capital L)||||\n|77|4Dh|M|(Capital M)|\n|78 4Eh N (Capital N)||||\n|79|4Fh|O|(Capital O)|\n|80 50h P (Capital P)||||\n|81|51h|Q|(Capital Q)|\n|82 52h R (Capital R)||||\n|83|53h|S|(Capital S)|\n|84 54h T (Capital T)||||\n|85|55h|U|(Capital U)|\n\n"
+    },
+    {
+      "id": "tbl-p19-0",
+      "page": 19,
+      "section_id": "sec-2.3",
+      "markdown": "|DEC.|HEX.|Symbol|Symbol Description|\n|---|---|---|---|\n|87|57h|W|(Capital W)|\n|88 58h X (Capital X)||||\n|89|59h|Y|(Capital Y)|\n|90 5Ah Z (Capital Z)||||\n|91|5Bh|[|(square brackets or box brackets)|\n|92 5Ch \\ (Backslash)||||\n|93|5Dh|]|(square brackets or box brackets)|\n|94 5Eh ^ (Caret or circumflex accent)||||\n|95|5Fh|_|(underscore, understrike, underbar or low line)|\n|96 60h ` (Grave accent)||||\n|97|61h|a|(Lowercase a)|\n|98 62h b (Lowercase b)||||\n|99|63h|c|(Lowercase c)|\n|100 64h d (Lowercase d)||||\n|101|65h|e|(Lowercase e)|\n|102 66h f (Lowercase f)||||\n|103|67h|g|(Lowercase g)|\n|104 68h h (Lowercase h)||||\n|105|69h|i|(Lowercase i)|\n|106 6Ah j (Lowercase j)||||\n|107|6Bh|k|(Lowercase k)|\n|108 6Ch l (Lowercase l)||||\n|109|6Dh|m|(Lowercase m)|\n|110 6Eh n (Lowercase n)||||\n|111|6Fh|o|(Lowercase o)|\n|112 70h p (Lowercase p)||||\n|113|71h|q|(Lowercase q)|\n|114 72h r (Lowercase r)||||\n|115|73h|s|(Lowercase s)|\n|116 74h t (Lowercase t)||||\n|117|75h|u|(Lowercase u)|\n|118 76h v (Lowercase v)||||\n|119|77h|w|(Lowercase w)|\n\n"
+    },
+    {
+      "id": "tbl-p20-0",
+      "page": 20,
+      "section_id": "sec-2.3",
+      "markdown": "|DEC.|HEX.|Symbol|Symbol Description|\n|---|---|---|---|\n|121|79h|y|(Lowercase y)|\n|122 7Ah z (Lowercase z)||||\n|123|7Bh|{|(curly brackets or braces)|\n|124 7Ch | (vertical&amp;#45;bar, vbar, vertical line or vertical slash)||||\n|125|7Dh|}|(curly brackets or braces)|\n|126 7Eh ~ (Tilde; swung dash)||||\n|127|20h|DEL|(Delete)|\n\n"
+    },
+    {
+      "id": "tbl-p20-1",
+      "page": 20,
+      "section_id": "sec-2.3",
+      "markdown": "|Code|Output|\n|---|---|\n|print(ord(&#x27;A&#x27;)) An Integer representing character A is 65||\n|print(ord(&#x27;a&#x27;))|An Integer representing character a is 97|\n|print(chr(65)) A character representing unicode 65 is A||\n|print(&quot;\\u221a&quot;)|√ (The symbol of square root)|\n|print(&quot;\\u270E&quot;) ✎ (A symbol of a pen pointing at right)||\n|print(“\\u2709&quot;)|✉ (A symbol of an envelope)|\n\n"
+    },
+    {
+      "id": "tbl-p23-0",
+      "page": 23,
+      "section_id": "sec-3",
+      "markdown": "|Operation|Meaning|\n|---|---|\n|&lt; Less than||\n|&lt;=|Less or Equal|\n|&gt; Greater||\n|&gt;=|Greater or Equal|\n|!= Not Equal||\n|= =|Equal|\n\n"
+    },
+    {
+      "id": "tbl-p59-0",
+      "page": 59,
+      "section_id": "sec-10",
+      "markdown": "|Color|Meaning|\n|---|---|\n|B Blue||\n|G|Green|\n|R Red||\n|C|Cyan|\n|M Magenta||\n|Y|Yellow|\n|K Black||\n|W|White|\n\n"
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig-p1-0",
+      "page": 1,
+      "section_id": null,
+      "bbox": [
+        0.0,
+        0.0,
+        1365.1,
+        1023.8
+      ],
+      "caption": null,
+      "image_path": "outputs\\figures\\Data_Science_p1_0.jpeg",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p1-1",
+      "page": 1,
+      "section_id": null,
+      "bbox": [
+        54.0,
+        902.3,
+        121.5,
+        969.8
+      ],
+      "caption": null,
+      "image_path": "outputs\\figures\\Data_Science_p1_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p2-0",
+      "page": 2,
+      "section_id": null,
+      "bbox": [
+        53.0,
+        561.1,
+        160.8,
+        598.8
+      ],
+      "caption": null,
+      "image_path": "outputs\\figures\\Data_Science_p2_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p2-1",
+      "page": 2,
+      "section_id": null,
+      "bbox": [
+        54.0,
+        562.1,
+        159.8,
+        597.8
+      ],
+      "caption": null,
+      "image_path": "outputs\\figures\\Data_Science_p2_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p8-0",
+      "page": 8,
+      "section_id": "sec-1",
+      "bbox": [
+        54.0,
+        364.8,
+        714.2,
+        631.8
+      ],
+      "caption": "Figure 1-1 Python Interpreter",
+      "image_path": "outputs\\figures\\Data_Science_p8_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p8-1",
+      "page": 8,
+      "section_id": "sec-1",
+      "bbox": [
+        54.0,
+        755.6,
+        714.2,
+        906.7
+      ],
+      "caption": "Figure 1-2 Screenshot of Python shell",
+      "image_path": "outputs\\figures\\Data_Science_p8_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p33-0",
+      "page": 33,
+      "section_id": "sec-4.4",
+      "bbox": [
+        314.4,
+        504.8,
+        477.3,
+        635.1
+      ],
+      "caption": "Figure 4-1",
+      "image_path": "outputs\\figures\\Data_Science_p33_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p34-0",
+      "page": 34,
+      "section_id": "sec-4.5",
+      "bbox": [
+        340.0,
+        142.6,
+        467.3,
+        312.8
+      ],
+      "caption": "Figure 4-2",
+      "image_path": "outputs\\figures\\Data_Science_p34_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p34-1",
+      "page": 34,
+      "section_id": "sec-4.5",
+      "bbox": [
+        338.4,
+        413.3,
+        461.8,
+        578.2
+      ],
+      "caption": "Figure 4-3",
+      "image_path": "outputs\\figures\\Data_Science_p34_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p34-2",
+      "page": 34,
+      "section_id": "sec-4.5",
+      "bbox": [
+        341.6,
+        678.8,
+        465.0,
+        843.6
+      ],
+      "caption": "Figure 4-4",
+      "image_path": "outputs\\figures\\Data_Science_p34_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p35-0",
+      "page": 35,
+      "section_id": "sec-4.5",
+      "bbox": [
+        346.9,
+        97.9,
+        456.7,
+        244.6
+      ],
+      "caption": "Figure 4-5",
+      "image_path": "outputs\\figures\\Data_Science_p35_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p35-1",
+      "page": 35,
+      "section_id": "sec-4.5",
+      "bbox": [
+        251.0,
+        334.1,
+        550.1,
+        423.6
+      ],
+      "caption": "Figure 4-6",
+      "image_path": "outputs\\figures\\Data_Science_p35_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p35-2",
+      "page": 35,
+      "section_id": "sec-4.5",
+      "bbox": [
+        329.5,
+        520.8,
+        459.7,
+        638.3
+      ],
+      "caption": "Figure 4-7",
+      "image_path": "outputs\\figures\\Data_Science_p35_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p35-3",
+      "page": 35,
+      "section_id": "sec-4.5",
+      "bbox": [
+        343.1,
+        716.0,
+        452.4,
+        848.6
+      ],
+      "caption": "Figure 4-8",
+      "image_path": "outputs\\figures\\Data_Science_p35_3.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p36-0",
+      "page": 36,
+      "section_id": "sec-4.5",
+      "bbox": [
+        326.7,
+        121.5,
+        471.7,
+        235.8
+      ],
+      "caption": "Figure 4-9",
+      "image_path": "outputs\\figures\\Data_Science_p36_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p36-1",
+      "page": 36,
+      "section_id": "sec-4.5",
+      "bbox": [
+        317.0,
+        333.4,
+        460.3,
+        449.0
+      ],
+      "caption": "Figure 4-10",
+      "image_path": "outputs\\figures\\Data_Science_p36_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p36-2",
+      "page": 36,
+      "section_id": "sec-4.5",
+      "bbox": [
+        321.4,
+        540.7,
+        462.1,
+        669.6
+      ],
+      "caption": "Figure 4-11",
+      "image_path": "outputs\\figures\\Data_Science_p36_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p59-0",
+      "page": 59,
+      "section_id": "sec-10",
+      "bbox": [
+        186.2,
+        66.2,
+        582.1,
+        369.1
+      ],
+      "caption": "Figure 10-1",
+      "image_path": "outputs\\figures\\Data_Science_p59_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p60-0",
+      "page": 60,
+      "section_id": "sec-10",
+      "bbox": [
+        192.9,
+        205.1,
+        575.4,
+        497.7
+      ],
+      "caption": "Figure 10-2",
+      "image_path": "outputs\\figures\\Data_Science_p60_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p61-0",
+      "page": 61,
+      "section_id": "sec-10",
+      "bbox": [
+        189.6,
+        343.9,
+        578.6,
+        641.5
+      ],
+      "caption": "Figure 10-3",
+      "image_path": "outputs\\figures\\Data_Science_p61_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p62-0",
+      "page": 62,
+      "section_id": "sec-10",
+      "bbox": [
+        179.8,
+        189.0,
+        588.4,
+        501.6
+      ],
+      "caption": "Figure 10-4",
+      "image_path": "outputs\\figures\\Data_Science_p62_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p63-0",
+      "page": 63,
+      "section_id": "sec-10",
+      "bbox": [
+        234.3,
+        511.9,
+        533.9,
+        807.4
+      ],
+      "caption": "Figure 10-6",
+      "image_path": "outputs\\figures\\Data_Science_p63_0.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p63-2",
+      "page": 63,
+      "section_id": "sec-10",
+      "bbox": [
+        178.9,
+        79.9,
+        589.4,
+        394.0
+      ],
+      "caption": "Figure 10-5",
+      "image_path": "outputs\\figures\\Data_Science_p63_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p63-3",
+      "page": 63,
+      "section_id": "sec-10",
+      "bbox": [
+        179.9,
+        80.9,
+        588.4,
+        393.0
+      ],
+      "caption": "Figure 10-5",
+      "image_path": "outputs\\figures\\Data_Science_p63_3.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p72-1",
+      "page": 72,
+      "section_id": "sec-13.1",
+      "bbox": [
+        212.0,
+        646.9,
+        556.3,
+        908.1
+      ],
+      "caption": "Figure 13-1",
+      "image_path": "outputs\\figures\\Data_Science_p72_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p72-2",
+      "page": 72,
+      "section_id": "sec-13.1",
+      "bbox": [
+        213.0,
+        647.9,
+        555.3,
+        907.1
+      ],
+      "caption": "Figure 13-1",
+      "image_path": "outputs\\figures\\Data_Science_p72_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p73-1",
+      "page": 73,
+      "section_id": "sec-13.1",
+      "bbox": [
+        174.3,
+        588.6,
+        594.0,
+        898.8
+      ],
+      "caption": "Figure 13-2",
+      "image_path": "outputs\\figures\\Data_Science_p73_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p73-2",
+      "page": 73,
+      "section_id": "sec-13.1",
+      "bbox": [
+        175.3,
+        589.6,
+        593.0,
+        897.8
+      ],
+      "caption": "Figure 13-2",
+      "image_path": "outputs\\figures\\Data_Science_p73_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p75-1",
+      "page": 75,
+      "section_id": "sec-13.2",
+      "bbox": [
+        156.2,
+        549.9,
+        612.0,
+        901.8
+      ],
+      "caption": "Figure 13-3",
+      "image_path": "outputs\\figures\\Data_Science_p75_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p75-2",
+      "page": 75,
+      "section_id": "sec-13.2",
+      "bbox": [
+        157.2,
+        550.9,
+        611.0,
+        900.8
+      ],
+      "caption": "Figure 13-3",
+      "image_path": "outputs\\figures\\Data_Science_p75_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p79-1",
+      "page": 79,
+      "section_id": "sec-14.1.3",
+      "bbox": [
+        169.0,
+        435.8,
+        599.2,
+        775.1
+      ],
+      "caption": "Figure 14-1",
+      "image_path": "outputs\\figures\\Data_Science_p79_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p79-2",
+      "page": 79,
+      "section_id": "sec-14.1.3",
+      "bbox": [
+        170.0,
+        436.8,
+        598.2,
+        774.1
+      ],
+      "caption": "Figure 14-1",
+      "image_path": "outputs\\figures\\Data_Science_p79_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p80-1",
+      "page": 80,
+      "section_id": "sec-14.1.4",
+      "bbox": [
+        145.9,
+        364.6,
+        622.4,
+        740.4
+      ],
+      "caption": "Figure 14-2",
+      "image_path": "outputs\\figures\\Data_Science_p80_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p80-2",
+      "page": 80,
+      "section_id": "sec-14.1.4",
+      "bbox": [
+        146.9,
+        365.6,
+        621.4,
+        739.4
+      ],
+      "caption": "Figure 14-2",
+      "image_path": "outputs\\figures\\Data_Science_p80_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p82-1",
+      "page": 82,
+      "section_id": "sec-14.2",
+      "bbox": [
+        171.0,
+        53.0,
+        597.2,
+        389.0
+      ],
+      "caption": "Figure 14-3",
+      "image_path": "outputs\\figures\\Data_Science_p82_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p82-2",
+      "page": 82,
+      "section_id": "sec-14.2",
+      "bbox": [
+        172.0,
+        54.0,
+        596.2,
+        388.0
+      ],
+      "caption": "Figure 14-3",
+      "image_path": "outputs\\figures\\Data_Science_p82_2.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p83-1",
+      "page": 83,
+      "section_id": "sec-14.2",
+      "bbox": [
+        171.0,
+        53.0,
+        597.2,
+        389.1
+      ],
+      "caption": "Figure 14-4",
+      "image_path": "outputs\\figures\\Data_Science_p83_1.png",
+      "vision_description": null
+    },
+    {
+      "id": "fig-p83-2",
+      "page": 83,
+      "section_id": "sec-14.2",
+      "bbox": [
+        172.0,
+        54.0,
+        596.2,
+        388.1
+      ],
+      "caption": "Figure 14-4",
+      "image_path": "outputs\\figures\\Data_Science_p83_2.png",
+      "vision_description": null
+    }
+  ]
+}

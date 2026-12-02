@@ -1,0 +1,6 @@
+{
+  "doc_id": "Data_Science",
+  "model": "BAAI/bge-base-en-v1.5",
+  "dim": 768,
+  "n_chunks": 88
+}

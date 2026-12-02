@@ -1,0 +1,688 @@
+{
+  "file": "data\\raw\\Data_Science.pdf",
+  "num_pages": 117,
+  "has_outline_toc": true,
+  "toc": [
+    [
+      1,
+      "About PA-ADOPT",
+      3
+    ],
+    [
+      1,
+      "Preface",
+      4
+    ],
+    [
+      1,
+      "About OER",
+      5
+    ],
+    [
+      1,
+      "Table of Contents",
+      6
+    ],
+    [
+      1,
+      "1. Installing Python",
+      8
+    ],
+    [
+      1,
+      "2. Introduction to Programming",
+      10
+    ],
+    [
+      2,
+      "2.1. Variables",
+      11
+    ],
+    [
+      3,
+      "2.1.1. Boolean Variables",
+      13
+    ],
+    [
+      3,
+      "2.1.2. Random Variables",
+      15
+    ],
+    [
+      2,
+      "2.2. Strings",
+      15
+    ],
+    [
+      2,
+      "2.3. ASCII Code",
+      16
+    ],
+    [
+      3,
+      "2.4. Practice Questions",
+      21
+    ],
+    [
+      1,
+      "3. Decision Structures",
+      22
+    ],
+    [
+      2,
+      "3.1. Nested Decision Structures",
+      23
+    ],
+    [
+      3,
+      "3.2. Practice Questions",
+      25
+    ],
+    [
+      1,
+      "4. Repetitions",
+      27
+    ],
+    [
+      2,
+      "4.1. While Loops",
+      27
+    ],
+    [
+      2,
+      "4.2. For Loops",
+      29
+    ],
+    [
+      3,
+      "4.3. Practice Questions",
+      32
+    ],
+    [
+      2,
+      "4.4. Nested Loops",
+      33
+    ],
+    [
+      3,
+      "4.5. Practice Questions",
+      34
+    ],
+    [
+      1,
+      "5. Functions",
+      37
+    ],
+    [
+      2,
+      "5.1. Void and Value Returning Functions",
+      38
+    ],
+    [
+      2,
+      "5.2. Passing Data to and From Functions",
+      39
+    ],
+    [
+      2,
+      "5.3. Mathematical Built-in Functions",
+      40
+    ],
+    [
+      3,
+      "5.4. Practice Questions",
+      42
+    ],
+    [
+      1,
+      "6. Recursion",
+      43
+    ],
+    [
+      1,
+      "7. File Access",
+      45
+    ],
+    [
+      2,
+      "7.1. Read From a File",
+      46
+    ],
+    [
+      2,
+      "7.2. Write to a File",
+      46
+    ],
+    [
+      3,
+      "7.2.1. New File",
+      47
+    ],
+    [
+      3,
+      "7.2.2. An Existing File",
+      47
+    ],
+    [
+      2,
+      "7.3. Notable Built-in Functions",
+      47
+    ],
+    [
+      3,
+      "7.4. Practice Questions",
+      49
+    ],
+    [
+      1,
+      "8. Lists",
+      50
+    ],
+    [
+      2,
+      "8.1. Practice Questions",
+      55
+    ],
+    [
+      1,
+      "9. Arrays",
+      56
+    ],
+    [
+      2,
+      "9.1 Practice Questions",
+      57
+    ],
+    [
+      1,
+      "10. Plotting Graphs",
+      58
+    ],
+    [
+      1,
+      "11. Object Oriented Programming",
+      65
+    ],
+    [
+      2,
+      "11.1 Constructor",
+      66
+    ],
+    [
+      2,
+      "11.2 Inheritance",
+      66
+    ],
+    [
+      2,
+      "11.3 Polymorphism",
+      67
+    ],
+    [
+      1,
+      "12. Using Python Packages",
+      69
+    ],
+    [
+      1,
+      "13. Python and Graph Theory",
+      71
+    ],
+    [
+      2,
+      "13.1 Networkx",
+      72
+    ],
+    [
+      2,
+      "13.2 Matplotlib",
+      75
+    ],
+    [
+      1,
+      "14. Python and Machine Learning",
+      77
+    ],
+    [
+      2,
+      "14.1 Supervised Learning",
+      78
+    ],
+    [
+      3,
+      "14.1.2 Regression",
+      78
+    ],
+    [
+      3,
+      "14.1.3 Linear Functions",
+      78
+    ],
+    [
+      3,
+      "14.1.4 Polynomial Functions",
+      79
+    ],
+    [
+      2,
+      "14.2. Unsupervised Learning",
+      81
+    ],
+    [
+      1,
+      "15. Python and Statistics",
+      84
+    ],
+    [
+      2,
+      "15.1 Standardizing Data by Scaling",
+      86
+    ],
+    [
+      2,
+      "15.2 T-Test",
+      87
+    ],
+    [
+      1,
+      "References",
+      89
+    ],
+    [
+      1,
+      "Appendix",
+      90
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (2.4)",
+      90
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (3.2)",
+      93
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (4.3)",
+      99
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (4.5)",
+      103
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (5.4)",
+      106
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (7.4)",
+      110
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (8.1)",
+      114
+    ],
+    [
+      2,
+      "Solutions for Practice Questions (9.1)",
+      115
+    ]
+  ],
+  "pages_without_text_layer": [],
+  "total_images": 38,
+  "images_by_page": {
+    "1": 2,
+    "2": 2,
+    "8": 2,
+    "33": 1,
+    "34": 3,
+    "35": 4,
+    "36": 3,
+    "59": 1,
+    "60": 1,
+    "61": 1,
+    "62": 1,
+    "63": 3,
+    "72": 2,
+    "73": 2,
+    "75": 2,
+    "79": 2,
+    "80": 2,
+    "82": 2,
+    "83": 2
+  },
+  "body_font_size": 14.0,
+  "larger_font_sizes": [
+    49.0,
+    26.0,
+    24.0,
+    22.0,
+    21.3,
+    19.2,
+    18.0,
+    17.0,
+    16.3,
+    16.0,
+    15.0,
+    14.4
+  ],
+  "table_count": 9,
+  "tables_by_page": {
+    "13": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "20": 2,
+    "23": 1,
+    "59": 1
+  },
+  "heading_candidates": [
+    {
+      "page": 1,
+      "size": 49.0,
+      "text": "Introduction to Data"
+    },
+    {
+      "page": 1,
+      "size": 49.0,
+      "text": "Science Using Python"
+    },
+    {
+      "page": 1,
+      "size": 24.0,
+      "text": "Afrand Agah, Ph.D."
+    },
+    {
+      "page": 3,
+      "size": 26.0,
+      "text": "About PA-ADOPT"
+    },
+    {
+      "page": 4,
+      "size": 26.0,
+      "text": "Preface"
+    },
+    {
+      "page": 5,
+      "size": 26.0,
+      "text": "About OER"
+    },
+    {
+      "page": 6,
+      "size": 26.0,
+      "text": "Table of Contents"
+    },
+    {
+      "page": 8,
+      "size": 26.0,
+      "text": "1. Installing Python"
+    },
+    {
+      "page": 9,
+      "size": 19.2,
+      "text": "•  Python Software Foundation"
+    },
+    {
+      "page": 9,
+      "size": 19.2,
+      "text": "•  Python Documentation"
+    },
+    {
+      "page": 10,
+      "size": 26.0,
+      "text": "2. Introduction to Programming"
+    },
+    {
+      "page": 11,
+      "size": 22.0,
+      "text": "2.1. Variables"
+    },
+    {
+      "page": 13,
+      "size": 18.0,
+      "text": "2.1.1. Boolean Variables"
+    },
+    {
+      "page": 15,
+      "size": 18.0,
+      "text": "2.1.2. Random Variables"
+    },
+    {
+      "page": 15,
+      "size": 22.0,
+      "text": "2.2. Strings"
+    },
+    {
+      "page": 16,
+      "size": 22.0,
+      "text": "2.3. ASCII Code"
+    },
+    {
+      "page": 21,
+      "size": 21.3,
+      "text": "2.4.   Practice Questions"
+    },
+    {
+      "page": 22,
+      "size": 26.0,
+      "text": "3. Decision Structures"
+    },
+    {
+      "page": 23,
+      "size": 22.0,
+      "text": "3.1. Nested Decision Structures"
+    },
+    {
+      "page": 25,
+      "size": 18.0,
+      "text": "3.2. Practice Questions"
+    },
+    {
+      "page": 27,
+      "size": 26.0,
+      "text": "4. Repetitions"
+    },
+    {
+      "page": 27,
+      "size": 22.0,
+      "text": "4.1. While Loops"
+    },
+    {
+      "page": 29,
+      "size": 22.0,
+      "text": "4.2. For Loops"
+    },
+    {
+      "page": 32,
+      "size": 18.0,
+      "text": "4.3. Practice Questions"
+    },
+    {
+      "page": 33,
+      "size": 22.0,
+      "text": "4.4. Nested Loops"
+    },
+    {
+      "page": 34,
+      "size": 18.0,
+      "text": "4.5. Practice Questions"
+    },
+    {
+      "page": 37,
+      "size": 26.0,
+      "text": "5. Functions"
+    },
+    {
+      "page": 38,
+      "size": 22.0,
+      "text": "5.1. Void and Value Returning Functions"
+    },
+    {
+      "page": 39,
+      "size": 22.0,
+      "text": "5.2. Passing Data to and From Functions"
+    },
+    {
+      "page": 40,
+      "size": 22.0,
+      "text": "5.3. Mathematical Built-in Functions"
+    },
+    {
+      "page": 42,
+      "size": 18.0,
+      "text": "5.4. Practice Questions"
+    },
+    {
+      "page": 43,
+      "size": 26.0,
+      "text": "6. Recursion"
+    },
+    {
+      "page": 45,
+      "size": 26.0,
+      "text": "7. File Access"
+    },
+    {
+      "page": 46,
+      "size": 22.0,
+      "text": "7.1. Read From a File"
+    },
+    {
+      "page": 46,
+      "size": 22.0,
+      "text": "7.2. Write to a File"
+    },
+    {
+      "page": 47,
+      "size": 18.0,
+      "text": "7.2.1. New File"
+    },
+    {
+      "page": 47,
+      "size": 18.0,
+      "text": "7.2.2. An Existing File"
+    },
+    {
+      "page": 47,
+      "size": 22.0,
+      "text": "7.3. Notable Built-in Functions"
+    },
+    {
+      "page": 49,
+      "size": 18.0,
+      "text": "7.4. Practice Questions"
+    },
+    {
+      "page": 50,
+      "size": 26.0,
+      "text": "8. Lists"
+    },
+    {
+      "page": 55,
+      "size": 18.0,
+      "text": "8.1. Practice Questions"
+    },
+    {
+      "page": 56,
+      "size": 26.0,
+      "text": "9. Arrays"
+    },
+    {
+      "page": 56,
+      "size": 21.3,
+      "text": "print (MyArray)"
+    },
+    {
+      "page": 56,
+      "size": 21.3,
+      "text": "print(B)"
+    },
+    {
+      "page": 57,
+      "size": 18.0,
+      "text": "9.1 Practice Questions"
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "1.   Write a Python program to generate an array and reverse it, without"
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "changing the order of elements in the original array."
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "2.   Write a Python program to generate an array as input and reverse it. The"
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "original array will be reversed."
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "3.   Write a Python program to find the common elements in two arrays."
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "4.   Write a Python program to find repeated items in an array."
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "5.   Write a Python program to find the second largest value in an array."
+    },
+    {
+      "page": 57,
+      "size": 16.3,
+      "text": "6.   Write a Python program to check if an array contains a value."
+    },
+    {
+      "page": 58,
+      "size": 26.0,
+      "text": "10. Plotting Graphs"
+    },
+    {
+      "page": 65,
+      "size": 26.0,
+      "text": "11. Object Oriented Programming"
+    },
+    {
+      "page": 66,
+      "size": 22.0,
+      "text": "11.1 Constructor"
+    },
+    {
+      "page": 66,
+      "size": 22.0,
+      "text": "11.2 Inheritance"
+    },
+    {
+      "page": 67,
+      "size": 22.0,
+      "text": "11.3 Polymorphism"
+    },
+    {
+      "page": 69,
+      "size": 26.0,
+      "text": "12. Using Python Packages"
+    },
+    {
+      "page": 71,
+      "size": 26.0,
+      "text": "13. Python and Graph Theory"
+    }
+  ]
+}

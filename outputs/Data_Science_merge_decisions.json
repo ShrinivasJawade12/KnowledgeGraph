@@ -1,0 +1,381 @@
+{
+  "concept-input-function|concept-int-function": {
+    "groups": [
+      {
+        "canonical_name": "input() Function",
+        "member_ids": [
+          "concept-input-function"
+        ],
+        "reason": "The input() function reads user input as a string, which is a distinct built-in function from type conversion functions."
+      },
+      {
+        "canonical_name": "int() Function",
+        "member_ids": [
+          "concept-int-function"
+        ],
+        "reason": "The int() function converts a number or string to an integer, which is a distinct built-in function from input handling."
+      }
+    ]
+  },
+  "concept-plot-function|concept-plt-plot-function|concept-subplot-function": {
+    "groups": [
+      {
+        "canonical_name": "plt.plot function",
+        "member_ids": [
+          "concept-plot-function",
+          "concept-plt-plot-function"
+        ],
+        "reason": "Both refer to the plotting function used to draw lines on a graph, commonly called plot() or plt.plot() in Matplotlib/Pyplot."
+      },
+      {
+        "canonical_name": "subplot() function",
+        "member_ids": [
+          "concept-subplot-function"
+        ],
+        "reason": "subplot() is a distinct function used to create a grid of multiple subplots within a single figure."
+      }
+    ]
+  },
+  "concept-iteration|concept-loop-iteration": {
+    "groups": [
+      {
+        "canonical_name": "Loop Iteration",
+        "member_ids": [
+          "concept-iteration",
+          "concept-loop-iteration"
+        ],
+        "reason": "Both terms refer to the exact same concept: a single repetition cycle or pass of executing the code body inside a loop."
+      }
+    ]
+  },
+  "concept-logical-and-operator|concept-logical-or-operator": {
+    "groups": [
+      {
+        "canonical_name": "Logical AND Operator",
+        "member_ids": [
+          "concept-logical-and-operator"
+        ],
+        "reason": "Logical AND requires both input expressions to be true, making it a distinct logical operation from Logical OR."
+      },
+      {
+        "canonical_name": "Logical OR Operator",
+        "member_ids": [
+          "concept-logical-or-operator"
+        ],
+        "reason": "Logical OR requires at least one input expression to be true, making it a distinct logical operation from Logical AND."
+      }
+    ]
+  },
+  "concept-rstrip-function|concept-str-function": {
+    "groups": [
+      {
+        "canonical_name": "rstrip() Function",
+        "member_ids": [
+          "concept-rstrip-function"
+        ],
+        "reason": "The rstrip() function removes trailing characters from a string, which is distinct from type conversion."
+      },
+      {
+        "canonical_name": "str() Function",
+        "member_ids": [
+          "concept-str-function"
+        ],
+        "reason": "The str() function converts a value into a string object, serving a completely different purpose than string trimming functions."
+      }
+    ]
+  },
+  "concept-supervised-learning|concept-unsupervised-learning": {
+    "groups": [
+      {
+        "canonical_name": "Supervised Learning",
+        "member_ids": [
+          "concept-supervised-learning"
+        ],
+        "reason": "Supervised learning is a distinct machine learning paradigm where algorithms learn from labeled data."
+      },
+      {
+        "canonical_name": "Unsupervised Learning",
+        "member_ids": [
+          "concept-unsupervised-learning"
+        ],
+        "reason": "Unsupervised learning is a distinct machine learning paradigm where algorithms discover patterns in unlabeled data."
+      }
+    ]
+  },
+  "concept-open-function|concept-pie-function": {
+    "groups": [
+      {
+        "canonical_name": "open() function",
+        "member_ids": [
+          "concept-open-function"
+        ],
+        "reason": "The open() function is used for file I/O operations, which is distinct from plotting functions."
+      },
+      {
+        "canonical_name": "pie() function",
+        "member_ids": [
+          "concept-pie-function"
+        ],
+        "reason": "The pie() function is used for creating pie charts in data visualization, which is distinct from file I/O operations."
+      }
+    ]
+  },
+  "concept-degree-of-a-vertex|concept-in-degree|concept-node-degree|concept-out-degree": {
+    "groups": [
+      {
+        "canonical_name": "Node Degree",
+        "member_ids": [
+          "concept-degree-of-a-vertex",
+          "concept-node-degree"
+        ],
+        "reason": "Both 'Degree of a Vertex' and 'Node Degree' refer to the fundamental graph theory concept of the total number of edges connected/incident to a given vertex or node."
+      },
+      {
+        "canonical_name": "In-Degree",
+        "member_ids": [
+          "concept-in-degree"
+        ],
+        "reason": "In-degree specifically measures incoming edges in a directed graph and is a distinct concept from general node degree and out-degree."
+      },
+      {
+        "canonical_name": "Out-Degree",
+        "member_ids": [
+          "concept-out-degree"
+        ],
+        "reason": "Out-degree specifically measures outgoing edges in a directed graph and is a distinct concept from general node degree and in-degree."
+      }
+    ]
+  },
+  "concept-math-cos-function|concept-math-floor-function|concept-math-log-function|concept-math-sin-function|concept-math-tan-function": {
+    "groups": [
+      {
+        "canonical_name": "math.cos Function",
+        "member_ids": [
+          "concept-math-cos-function"
+        ],
+        "reason": "math.cos computes the cosine of an angle, which is a distinct trigonometric function."
+      },
+      {
+        "canonical_name": "math.floor Function",
+        "member_ids": [
+          "concept-math-floor-function"
+        ],
+        "reason": "math.floor rounds down to the nearest integer, which is a distinct mathematical rounding function."
+      },
+      {
+        "canonical_name": "math.log Function",
+        "member_ids": [
+          "concept-math-log-function"
+        ],
+        "reason": "math.log computes logarithmic values, which is a distinct logarithmic operation."
+      },
+      {
+        "canonical_name": "math.sin Function",
+        "member_ids": [
+          "concept-math-sin-function"
+        ],
+        "reason": "math.sin computes the sine of an angle, which is a distinct trigonometric function."
+      },
+      {
+        "canonical_name": "math.tan Function",
+        "member_ids": [
+          "concept-math-tan-function"
+        ],
+        "reason": "math.tan computes the tangent of an angle, which is a distinct trigonometric function."
+      }
+    ]
+  },
+  "concept-betweenness-centrality|concept-closeness-centrality|concept-degree-centrality": {
+    "groups": [
+      {
+        "canonical_name": "Betweenness Centrality",
+        "member_ids": [
+          "concept-betweenness-centrality"
+        ],
+        "reason": "Betweenness centrality is a specific graph metric based on shortest paths passing through a node, distinct from other centrality metrics."
+      },
+      {
+        "canonical_name": "Closeness Centrality",
+        "member_ids": [
+          "concept-closeness-centrality"
+        ],
+        "reason": "Closeness centrality measures the average shortest path distance from a node to all other nodes, representing a distinct centrality metric."
+      },
+      {
+        "canonical_name": "Degree Centrality",
+        "member_ids": [
+          "concept-degree-centrality"
+        ],
+        "reason": "Degree centrality measures centrality based on the number of direct connections (degree) of a node, making it a separate centrality measure."
+      }
+    ]
+  },
+  "concept-circle-class|concept-triangle-class": {
+    "groups": [
+      {
+        "canonical_name": "Circle Class",
+        "member_ids": [
+          "concept-circle-class"
+        ],
+        "reason": "Circle Class is a specific derived class representing a circle and is distinct from sibling derived classes such as Triangle Class."
+      },
+      {
+        "canonical_name": "Triangle Class",
+        "member_ids": [
+          "concept-triangle-class"
+        ],
+        "reason": "Triangle Class is a specific derived class representing a triangle and is distinct from sibling derived classes such as Circle Class."
+      }
+    ]
+  },
+  "concept-numpy-poly1d-function|concept-numpy-polyfit-function": {
+    "groups": [
+      {
+        "canonical_name": "NumPy Poly1d Function",
+        "member_ids": [
+          "concept-numpy-poly1d-function"
+        ],
+        "reason": "np.poly1d is a class used to represent and manipulate one-dimensional polynomials, which is distinct from fitting polynomial coefficients."
+      },
+      {
+        "canonical_name": "NumPy Polyfit Function",
+        "member_ids": [
+          "concept-numpy-polyfit-function"
+        ],
+        "reason": "np.polyfit is a function used specifically to compute the least-squares polynomial fit coefficients for data, distinct from the poly1d class object."
+      }
+    ]
+  },
+  "concept-numerical-python|concept-numpy": {
+    "groups": [
+      {
+        "canonical_name": "NumPy",
+        "member_ids": [
+          "concept-numerical-python",
+          "concept-numpy"
+        ],
+        "reason": "Numerical Python is the expanded name for NumPy, referring to the exact same Python library for scientific computing and mathematical functions."
+      }
+    ]
+  },
+  "concept-read-method|concept-read-n-method": {
+    "groups": [
+      {
+        "canonical_name": "read method",
+        "member_ids": [
+          "concept-read-method"
+        ],
+        "reason": "Reads the entire content of a file, whereas read(n) reads only up to n specified bytes."
+      },
+      {
+        "canonical_name": "read(n) method",
+        "member_ids": [
+          "concept-read-n-method"
+        ],
+        "reason": "Reads a specific number of bytes n from a file, distinct from reading the entire file."
+      }
+    ]
+  },
+  "concept-child-class|concept-parent-class": {
+    "groups": [
+      {
+        "canonical_name": "Child Class",
+        "member_ids": [
+          "concept-child-class"
+        ],
+        "reason": "A child class (derived class) inherits properties from a parent class, making it distinct from the parent class itself."
+      },
+      {
+        "canonical_name": "Parent Class",
+        "member_ids": [
+          "concept-parent-class"
+        ],
+        "reason": "A parent class (base class) is the class from which attributes and methods are inherited, which is distinct from a child class."
+      }
+    ]
+  },
+  "concept-package-installer-for-python|concept-pip": {
+    "groups": [
+      {
+        "canonical_name": "Pip",
+        "member_ids": [
+          "concept-package-installer-for-python",
+          "concept-pip"
+        ],
+        "reason": "Pip stands for Package Installer for Python and refers to the exact same Python package management utility."
+      }
+    ]
+  },
+  "concept-nested-loop|concept-two-dimensions": {
+    "groups": [
+      {
+        "canonical_name": "Nested Loop",
+        "member_ids": [
+          "concept-nested-loop"
+        ],
+        "reason": "A control structure where one loop runs inside another loop."
+      },
+      {
+        "canonical_name": "Two Dimensions",
+        "member_ids": [
+          "concept-two-dimensions"
+        ],
+        "reason": "Refers to a data structure format or coordinate system with two axes (rows and columns)."
+      }
+    ]
+  },
+  "concept-for-loop|concept-while-loop": {
+    "groups": [
+      {
+        "canonical_name": "For Loop",
+        "member_ids": [
+          "concept-for-loop"
+        ],
+        "reason": "A for loop is a distinct control flow structure typically used for definite iteration, separate from a while loop."
+      },
+      {
+        "canonical_name": "While Loop",
+        "member_ids": [
+          "concept-while-loop"
+        ],
+        "reason": "A while loop is a distinct control flow structure used for indefinite iteration based on a boolean condition, separate from a for loop."
+      }
+    ]
+  },
+  "concept-appending-data-to-an-existing-file|concept-file-append-mode": {
+    "groups": [
+      {
+        "canonical_name": "Appending Data to an Existing File",
+        "member_ids": [
+          "concept-appending-data-to-an-existing-file"
+        ],
+        "reason": "This refers to the general technique or action of adding data to the end of an existing file."
+      },
+      {
+        "canonical_name": "File Append Mode",
+        "member_ids": [
+          "concept-file-append-mode"
+        ],
+        "reason": "This refers specifically to the file access mode parameter (e.g., 'a' flag) used in programming to open a file for appending."
+      }
+    ]
+  },
+  "concept-graph|concept-multigraph": {
+    "groups": [
+      {
+        "canonical_name": "Graph",
+        "member_ids": [
+          "concept-graph"
+        ],
+        "reason": "A graph is a general mathematical structure of nodes and edges, whereas a multigraph is a specific type of graph that allows multiple edges between the same pair of nodes."
+      },
+      {
+        "canonical_name": "Multigraph",
+        "member_ids": [
+          "concept-multigraph"
+        ],
+        "reason": "A multigraph is a specialized graph allowing parallel edges, making it a subtype rather than identical to a general graph."
+      }
+    ]
+  }
+}

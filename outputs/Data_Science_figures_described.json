@@ -1,0 +1,580 @@
+[
+  {
+    "id": "fig-p1-0",
+    "page": 1,
+    "section_id": null,
+    "bbox": [
+      0.0,
+      0.0,
+      1365.1,
+      1023.8
+    ],
+    "caption": null,
+    "image_path": "outputs\\figures\\Data_Science_p1_0.jpeg",
+    "vision_description": {
+      "is_informative": true,
+      "figure_type": "screenshot",
+      "summary": "A close-up photograph of a code editor showing Python web scraping code with the requests library and BeautifulSoup.",
+      "details": "The image displays a code editor running Python script for fetching and parsing web data. The code includes checking HTTP response status codes, parsing HTML content via BeautifulSoup with 'html.parser', and extracting specific 'img' HTML elements based on their alt attribute values.",
+      "visible_text": [
+        "requests.get(url)",
+        "# checking response.status_code (if you get 502, try rerunning the code)",
+        "if response.status_code != 200:",
+        "print(f\"Status: {response.status_code} - Try rerunning the code\\n\")",
+        "else:",
+        "print(f\"Status: {response.status_code}\\n\")",
+        "# using BeautifulSoup to parse the response object",
+        "soup = BeautifulSoup(response.content, \"html.parser\")",
+        "# finding Post images in the soup",
+        "images = soup.find_all(\"img\", attrs={\"alt\": \"Post image\"})",
+        "# downloading images"
+      ],
+      "concepts_hinted": [
+        "web scraping",
+        "BeautifulSoup",
+        "HTTP status code",
+        "HTML parsing",
+        "requests"
+      ]
+    }
+  },
+  {
+    "id": "fig-p1-1",
+    "page": 1,
+    "section_id": null,
+    "bbox": [
+      54.0,
+      902.3,
+      121.5,
+      969.8
+    ],
+    "caption": null,
+    "image_path": "outputs\\figures\\Data_Science_p1_1.png",
+    "vision_description": {
+      "is_informative": false,
+      "figure_type": "other",
+      "summary": "A completely blank white image.",
+      "details": "The image contains no visual elements, diagrams, text, or figures; it is entirely plain white.",
+      "visible_text": [],
+      "concepts_hinted": []
+    }
+  },
+  {
+    "id": "fig-p2-0",
+    "page": 2,
+    "section_id": null,
+    "bbox": [
+      53.0,
+      561.1,
+      160.8,
+      598.8
+    ],
+    "caption": null,
+    "image_path": "outputs\\figures\\Data_Science_p2_0.png",
+    "vision_description": {
+      "is_informative": false,
+      "figure_type": "other",
+      "summary": "Creative Commons Attribution-NonCommercial (CC BY-NC) license logo.",
+      "details": "A rectangular badge featuring the Creative Commons logo ('cc'), followed by the attribution icon (a person symbol) with the text 'BY' beneath it, and the non-commercial icon (a crossed-out dollar sign) with the text 'NC' beneath it.",
+      "visible_text": [
+        "cc",
+        "BY",
+        "NC"
+      ],
+      "concepts_hinted": [
+        "Creative Commons license",
+        "open access"
+      ]
+    }
+  },
+  {
+    "id": "fig-p2-1",
+    "page": 2,
+    "section_id": null,
+    "bbox": [
+      54.0,
+      562.1,
+      159.8,
+      597.8
+    ],
+    "caption": null,
+    "image_path": "outputs\\figures\\Data_Science_p2_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p8-0",
+    "page": 8,
+    "section_id": "sec-1",
+    "bbox": [
+      54.0,
+      364.8,
+      714.2,
+      631.8
+    ],
+    "caption": "Figure 1-1 Python Interpreter",
+    "image_path": "outputs\\figures\\Data_Science_p8_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p8-1",
+    "page": 8,
+    "section_id": "sec-1",
+    "bbox": [
+      54.0,
+      755.6,
+      714.2,
+      906.7
+    ],
+    "caption": "Figure 1-2 Screenshot of Python shell",
+    "image_path": "outputs\\figures\\Data_Science_p8_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p33-0",
+    "page": 33,
+    "section_id": "sec-4.4",
+    "bbox": [
+      314.4,
+      504.8,
+      477.3,
+      635.1
+    ],
+    "caption": "Figure 4-1",
+    "image_path": "outputs\\figures\\Data_Science_p33_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p34-0",
+    "page": 34,
+    "section_id": "sec-4.5",
+    "bbox": [
+      340.0,
+      142.6,
+      467.3,
+      312.8
+    ],
+    "caption": "Figure 4-2",
+    "image_path": "outputs\\figures\\Data_Science_p34_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p34-1",
+    "page": 34,
+    "section_id": "sec-4.5",
+    "bbox": [
+      338.4,
+      413.3,
+      461.8,
+      578.2
+    ],
+    "caption": "Figure 4-3",
+    "image_path": "outputs\\figures\\Data_Science_p34_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p34-2",
+    "page": 34,
+    "section_id": "sec-4.5",
+    "bbox": [
+      341.6,
+      678.8,
+      465.0,
+      843.6
+    ],
+    "caption": "Figure 4-4",
+    "image_path": "outputs\\figures\\Data_Science_p34_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p35-0",
+    "page": 35,
+    "section_id": "sec-4.5",
+    "bbox": [
+      346.9,
+      97.9,
+      456.7,
+      244.6
+    ],
+    "caption": "Figure 4-5",
+    "image_path": "outputs\\figures\\Data_Science_p35_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p35-1",
+    "page": 35,
+    "section_id": "sec-4.5",
+    "bbox": [
+      251.0,
+      334.1,
+      550.1,
+      423.6
+    ],
+    "caption": "Figure 4-6",
+    "image_path": "outputs\\figures\\Data_Science_p35_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p35-2",
+    "page": 35,
+    "section_id": "sec-4.5",
+    "bbox": [
+      329.5,
+      520.8,
+      459.7,
+      638.3
+    ],
+    "caption": "Figure 4-7",
+    "image_path": "outputs\\figures\\Data_Science_p35_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p35-3",
+    "page": 35,
+    "section_id": "sec-4.5",
+    "bbox": [
+      343.1,
+      716.0,
+      452.4,
+      848.6
+    ],
+    "caption": "Figure 4-8",
+    "image_path": "outputs\\figures\\Data_Science_p35_3.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p36-0",
+    "page": 36,
+    "section_id": "sec-4.5",
+    "bbox": [
+      326.7,
+      121.5,
+      471.7,
+      235.8
+    ],
+    "caption": "Figure 4-9",
+    "image_path": "outputs\\figures\\Data_Science_p36_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p36-1",
+    "page": 36,
+    "section_id": "sec-4.5",
+    "bbox": [
+      317.0,
+      333.4,
+      460.3,
+      449.0
+    ],
+    "caption": "Figure 4-10",
+    "image_path": "outputs\\figures\\Data_Science_p36_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p36-2",
+    "page": 36,
+    "section_id": "sec-4.5",
+    "bbox": [
+      321.4,
+      540.7,
+      462.1,
+      669.6
+    ],
+    "caption": "Figure 4-11",
+    "image_path": "outputs\\figures\\Data_Science_p36_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p59-0",
+    "page": 59,
+    "section_id": "sec-10",
+    "bbox": [
+      186.2,
+      66.2,
+      582.1,
+      369.1
+    ],
+    "caption": "Figure 10-1",
+    "image_path": "outputs\\figures\\Data_Science_p59_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p60-0",
+    "page": 60,
+    "section_id": "sec-10",
+    "bbox": [
+      192.9,
+      205.1,
+      575.4,
+      497.7
+    ],
+    "caption": "Figure 10-2",
+    "image_path": "outputs\\figures\\Data_Science_p60_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p61-0",
+    "page": 61,
+    "section_id": "sec-10",
+    "bbox": [
+      189.6,
+      343.9,
+      578.6,
+      641.5
+    ],
+    "caption": "Figure 10-3",
+    "image_path": "outputs\\figures\\Data_Science_p61_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p62-0",
+    "page": 62,
+    "section_id": "sec-10",
+    "bbox": [
+      179.8,
+      189.0,
+      588.4,
+      501.6
+    ],
+    "caption": "Figure 10-4",
+    "image_path": "outputs\\figures\\Data_Science_p62_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p63-0",
+    "page": 63,
+    "section_id": "sec-10",
+    "bbox": [
+      234.3,
+      511.9,
+      533.9,
+      807.4
+    ],
+    "caption": "Figure 10-6",
+    "image_path": "outputs\\figures\\Data_Science_p63_0.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p63-2",
+    "page": 63,
+    "section_id": "sec-10",
+    "bbox": [
+      178.9,
+      79.9,
+      589.4,
+      394.0
+    ],
+    "caption": "Figure 10-5",
+    "image_path": "outputs\\figures\\Data_Science_p63_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p63-3",
+    "page": 63,
+    "section_id": "sec-10",
+    "bbox": [
+      179.9,
+      80.9,
+      588.4,
+      393.0
+    ],
+    "caption": "Figure 10-5",
+    "image_path": "outputs\\figures\\Data_Science_p63_3.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p72-1",
+    "page": 72,
+    "section_id": "sec-13.1",
+    "bbox": [
+      212.0,
+      646.9,
+      556.3,
+      908.1
+    ],
+    "caption": "Figure 13-1",
+    "image_path": "outputs\\figures\\Data_Science_p72_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p72-2",
+    "page": 72,
+    "section_id": "sec-13.1",
+    "bbox": [
+      213.0,
+      647.9,
+      555.3,
+      907.1
+    ],
+    "caption": "Figure 13-1",
+    "image_path": "outputs\\figures\\Data_Science_p72_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p73-1",
+    "page": 73,
+    "section_id": "sec-13.1",
+    "bbox": [
+      174.3,
+      588.6,
+      594.0,
+      898.8
+    ],
+    "caption": "Figure 13-2",
+    "image_path": "outputs\\figures\\Data_Science_p73_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p73-2",
+    "page": 73,
+    "section_id": "sec-13.1",
+    "bbox": [
+      175.3,
+      589.6,
+      593.0,
+      897.8
+    ],
+    "caption": "Figure 13-2",
+    "image_path": "outputs\\figures\\Data_Science_p73_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p75-1",
+    "page": 75,
+    "section_id": "sec-13.2",
+    "bbox": [
+      156.2,
+      549.9,
+      612.0,
+      901.8
+    ],
+    "caption": "Figure 13-3",
+    "image_path": "outputs\\figures\\Data_Science_p75_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p75-2",
+    "page": 75,
+    "section_id": "sec-13.2",
+    "bbox": [
+      157.2,
+      550.9,
+      611.0,
+      900.8
+    ],
+    "caption": "Figure 13-3",
+    "image_path": "outputs\\figures\\Data_Science_p75_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p79-1",
+    "page": 79,
+    "section_id": "sec-14.1.3",
+    "bbox": [
+      169.0,
+      435.8,
+      599.2,
+      775.1
+    ],
+    "caption": "Figure 14-1",
+    "image_path": "outputs\\figures\\Data_Science_p79_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p79-2",
+    "page": 79,
+    "section_id": "sec-14.1.3",
+    "bbox": [
+      170.0,
+      436.8,
+      598.2,
+      774.1
+    ],
+    "caption": "Figure 14-1",
+    "image_path": "outputs\\figures\\Data_Science_p79_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p80-1",
+    "page": 80,
+    "section_id": "sec-14.1.4",
+    "bbox": [
+      145.9,
+      364.6,
+      622.4,
+      740.4
+    ],
+    "caption": "Figure 14-2",
+    "image_path": "outputs\\figures\\Data_Science_p80_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p80-2",
+    "page": 80,
+    "section_id": "sec-14.1.4",
+    "bbox": [
+      146.9,
+      365.6,
+      621.4,
+      739.4
+    ],
+    "caption": "Figure 14-2",
+    "image_path": "outputs\\figures\\Data_Science_p80_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p82-1",
+    "page": 82,
+    "section_id": "sec-14.2",
+    "bbox": [
+      171.0,
+      53.0,
+      597.2,
+      389.0
+    ],
+    "caption": "Figure 14-3",
+    "image_path": "outputs\\figures\\Data_Science_p82_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p82-2",
+    "page": 82,
+    "section_id": "sec-14.2",
+    "bbox": [
+      172.0,
+      54.0,
+      596.2,
+      388.0
+    ],
+    "caption": "Figure 14-3",
+    "image_path": "outputs\\figures\\Data_Science_p82_2.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p83-1",
+    "page": 83,
+    "section_id": "sec-14.2",
+    "bbox": [
+      171.0,
+      53.0,
+      597.2,
+      389.1
+    ],
+    "caption": "Figure 14-4",
+    "image_path": "outputs\\figures\\Data_Science_p83_1.png",
+    "vision_description": null
+  },
+  {
+    "id": "fig-p83-2",
+    "page": 83,
+    "section_id": "sec-14.2",
+    "bbox": [
+      172.0,
+      54.0,
+      596.2,
+      388.1
+    ],
+    "caption": "Figure 14-4",
+    "image_path": "outputs\\figures\\Data_Science_p83_2.png",
+    "vision_description": null
+  }
+]
