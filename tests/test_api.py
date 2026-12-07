@@ -112,3 +112,17 @@ def test_subject_name_from_registry_in_prompt(client, monkeypatch):
 
 def test_subject_lookup_by_stored_subject_id(client):
     assert client.get("/subjects/subject1_data_science/graph").status_code == 200
+
+
+def test_missing_database_gives_clear_503(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+    from studygraph import ladybug_store
+    from studygraph.api import main
+    from studygraph.config import settings
+
+    monkeypatch.setattr(settings, "ladybug_db_path", tmp_path / "missing.lbdb")
+    ladybug_store._database.cache_clear()
+    with TestClient(main.app) as c:
+        r = c.get("/subjects")
+    assert r.status_code == 503
+    assert "missing.lbdb" in r.json()["detail"] and "m7b_load_ladybug" in r.json()["detail"]

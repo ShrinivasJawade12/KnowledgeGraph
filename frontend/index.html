@@ -1784,7 +1784,10 @@ const API = window.STUDYGRAPH_API_URL;
 
 async function getSubjects() {
     const r = await fetch(`${API}/subjects`);
-    if (!r.ok) throw new Error(`subjects failed: ${r.status}`);
+    if (!r.ok) {
+        const body = await r.json().catch(() => ({}));
+        throw new Error(body.detail || `subjects failed: ${r.status}`);
+    }
     return r.json();
 }
 async function getGraph(sid, params = {}) {

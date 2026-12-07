@@ -9,7 +9,7 @@ SUBJECT = "subject1_data_science"   # maps to API subject id "data_science"
 SAMPLE_GRAPH = {
     "nodes": [
         {"id": "ds-a", "name": "Alpha", "type": "concept", "short_description": "about alpha",
-         "aliases": ["A"], "centrality": 0.5, "chapters": ["1 Intro"], "pages": [3, 4]},
+         "aliases": ["A"], "centrality": "central", "chapters": ["1 Intro"], "pages": [3, 4]},
         {"id": "ds-b", "name": "Beta", "type": "technique", "short_description": "about beta",
          "chapters": ["2 Stats"], "pages": [10]},
         {"id": "ds-c", "name": "Gamma", "type": "concept", "short_description": "about gamma",

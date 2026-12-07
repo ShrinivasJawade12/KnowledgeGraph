@@ -15,7 +15,7 @@ RELATION_TYPES = [
 CONCEPT_DDL = (
     "CREATE NODE TABLE IF NOT EXISTS Concept("
     "id STRING, subject_id STRING, name STRING, type STRING, aliases STRING[], "
-    "description STRING, centrality DOUBLE, chapters STRING[], pages INT64[], "
+    "description STRING, centrality STRING, chapters STRING[], pages INT64[], "
     "PRIMARY KEY(id))"
 )
 

@@ -21,10 +21,11 @@ if __package__ in (None, ""):   # run as a plain script: make `studygraph` impor
 import uvicorn  # noqa: E402
 from fastapi import FastAPI, HTTPException  # noqa: E402
 from fastapi.middleware.cors import CORSMiddleware  # noqa: E402
-from fastapi.responses import FileResponse  # noqa: E402
+from fastapi.responses import FileResponse, JSONResponse  # noqa: E402
 
 from studygraph.api.routes import graph, study  # noqa: E402
 from studygraph.config import settings  # noqa: E402
+from studygraph.ladybug_store import DatabaseMissing  # noqa: E402
 
 app = FastAPI(title="StudyGraph API")
 app.add_middleware(
@@ -35,6 +36,13 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(graph.router)
+
+
+@app.exception_handler(DatabaseMissing)
+def database_missing(_request, exc):
+    return JSONResponse(status_code=503, content={"detail": str(exc)})
+
+
 app.include_router(study.router)
 
 

@@ -23,12 +23,18 @@ _dll_handle = _add_windows_dll_dir()
 import ladybug as lb  # noqa: E402  (must come after the DLL path is set)
 
 
+class DatabaseMissing(RuntimeError):
+    """The LadybugDB file isn't there (the API turns this into a 503 with this message)."""
+
+
 @lru_cache(maxsize=1)
 def _database():
     """One shared read-only database, opened on first use (not at import)."""
     path = settings.ladybug_db_path
     if not path.exists():
-        raise RuntimeError(f"LadybugDB file not found: {path} (set LADYBUG_DB_PATH)")
+        raise DatabaseMissing(
+            f"Graph database not found at {path}. Build it with "
+            f"'python -m studygraph.pipeline.m7b_load_ladybug <DOC_ID>' or set LADYBUG_DB_PATH.")
     return lb.Database(str(path), read_only=True)
 
 
