@@ -1,4 +1,6 @@
 """LadybugDB read queries used by the routes."""
+import polars as pl
+
 from studygraph.ladybug_store import get_connection
 from studygraph.schema import RELATION_TYPES
 
@@ -6,7 +8,14 @@ from studygraph.schema import RELATION_TYPES
 def query_rows(conn, query, params=None):
     """Execute a LadybugDB query and return rows as dictionaries."""
     result = conn.execute(query, params or {})
-    return result.get_as_pl().to_dicts()
+    try:
+        # Build the frame from plain rows: LadybugDB's Arrow export (get_as_pl) can crash
+        # the process with an access violation under repeated use.
+        frame = pl.DataFrame(result.get_all(), schema=result.get_column_names(),
+                             orient="row", infer_schema_length=None)
+    finally:
+        result.close()
+    return frame.to_dicts()
 
 
 def get_concept(conn, cid):
