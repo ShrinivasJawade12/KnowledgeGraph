@@ -99,7 +99,6 @@ class EmbeddingModel:
     """Amazon Titan V2 embeddings through AWS Bedrock."""
 
     def __init__(self):
-        import numpy as np
         from langchain_aws import BedrockEmbeddings
 
         self.model_name = os.getenv(

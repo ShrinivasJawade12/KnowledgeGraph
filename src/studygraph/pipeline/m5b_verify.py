@@ -1,12 +1,12 @@
-import sys, re, json, time
+import sys, json, time
 from collections import defaultdict, deque
-from pathlib import Path
 from typing import List
 from pydantic import BaseModel, Field
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import LLMClient
 from studygraph.config import OUTPUTS_DIR
+from studygraph.pipeline.common import slug
 
 
 class MergeGroup(BaseModel):
@@ -35,18 +35,6 @@ Rules:
 CONCEPTS:
 {concepts}
 """
-
-
-def norm(s):
-    return re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", (s or "").lower())).strip()
-
-
-def slug(s, used):
-    base = re.sub(r"[^a-z0-9]+", "-", (s or "concept").lower()).strip("-") or "concept"
-    cid, n = f"concept-{base}", 1
-    while cid in used:
-        n += 1; cid = f"concept-{base}-{n}"
-    used.add(cid); return cid
 
 
 def merge_cluster(members, name_hint, used):

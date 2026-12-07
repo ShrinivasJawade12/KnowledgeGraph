@@ -6,7 +6,6 @@ persistent Chroma vector store. Does NOT re-run the pipeline or re-embed anythin
     python src/studygraph/m3d_chroma.py query "linear regression"
 """
 import sys, json
-from pathlib import Path
 import numpy as np
 import chromadb
 from studygraph.config import OUTPUTS_DIR

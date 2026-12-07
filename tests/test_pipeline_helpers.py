@@ -1,6 +1,6 @@
 import pytest
 
-from studygraph.pipeline import m3a_chunk, m5a_dedup
+from studygraph.pipeline import common, m3a_chunk
 
 
 def test_pack_short_text_single_chunk():
@@ -28,10 +28,10 @@ def test_ancestry():
 
 
 def test_norm_and_slug_dedup():
-    assert m5a_dedup.norm("  Hello,   World! ") == "hello world"
+    assert common.norm("  Hello,   World! ") == "hello world"
     used = set()
-    assert m5a_dedup.slug("Data Mining", used) == "concept-data-mining"
-    assert m5a_dedup.slug("Data Mining", used) == "concept-data-mining-2"
+    assert common.slug("Data Mining", used) == "concept-data-mining"
+    assert common.slug("Data Mining", used) == "concept-data-mining-2"
 
 
 def test_m2_section_helpers():

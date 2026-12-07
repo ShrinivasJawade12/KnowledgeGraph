@@ -1,0 +1,8 @@
+venv/
+.git/
+.env
+__pycache__/
+outputs/
+data/
+tests/
+frontend/

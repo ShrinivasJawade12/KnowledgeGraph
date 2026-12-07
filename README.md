@@ -5,14 +5,23 @@ PDF → concept knowledge graph (LadybugDB) → study app (React) with FastAPI b
 ## Layout
 ```
 src/studygraph/
-  config.py        settings, paths (ROOT/DATA/OUTPUTS), env vars
-  ladybug_store.py read-only LadybugDB connection (LADYBUG_DB_PATH)
-  llm_clients.py   LLM / vision / embedding wrappers
-  api/main.py      FastAPI backend
-  pipeline/        m1..m7a offline build steps (PDF -> graph JSON)
-frontend/index.html single-file UI (React via CDN, no build step)
-data/raw/          source PDFs
-outputs/           pipeline artifacts
+  config.py          settings + paths (ROOT/DATA/OUTPUTS), env vars
+  schema.py          LadybugDB schema + relation types (shared by API and loader)
+  ladybug_store.py   read-only LadybugDB connection
+  llm_clients.py     LLM / vision / embedding wrappers
+  api/
+    main.py          FastAPI app, CORS, router wiring
+    routes/graph.py  /subjects, /subjects/{id}/graph, /concepts/{id}
+    routes/study.py  /study-guide, /study-guide/route
+    repository.py    graph queries      subjects.py  subject registry
+    schemas.py       request/response models
+    guide_prompts.py prompt building + objective guardrail
+    llm.py           shared LLM client
+  pipeline/          offline build: m1..m7a (PDF -> graph JSON), m7b_load_ladybug, common.py
+frontend/index.html  single-file UI (React via CDN, no build step)
+tests/               pytest suite
+data/raw/            source PDFs
+outputs/             pipeline artifacts
 ```
 
 ## Run backend
@@ -53,3 +62,8 @@ pip install -r requirements-dev.txt
 pytest
 ```
 Tests build a temporary LadybugDB file, so no external services or API keys are needed (the LLM is faked). On Windows, LadybugDB needs the PostgreSQL DLLs; set `PG_BIN` if PostgreSQL isn't under `C:\Program Files\PostgreSQL`.
+
+## Data stores
+- LadybugDB: concept graph (`knowledge_graph.lbdb`)
+- ChromaDB: chunk embeddings (`outputs/chroma`, built by `pipeline/m3d_chroma.py`)
+- SQLite: used internally by ChromaDB; the codebase has no other database.

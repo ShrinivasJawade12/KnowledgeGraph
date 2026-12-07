@@ -1,4 +1,4 @@
-import sys, json, statistics
+import sys, json
 from collections import Counter
 from pathlib import Path
 import fitz  # PyMuPDF

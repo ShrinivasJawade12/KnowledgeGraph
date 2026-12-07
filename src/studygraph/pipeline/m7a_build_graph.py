@@ -1,6 +1,5 @@
 import sys, json
-from collections import Counter, defaultdict
-from pathlib import Path
+from collections import Counter
 import networkx as nx
 from studygraph.config import OUTPUTS_DIR
 

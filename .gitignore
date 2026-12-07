@@ -42,4 +42,7 @@ src/studygraph/llm_clients_backup.py
 *.lbdb
 
 # Local databases and migration files
+*.lbdb.pytest_cache/
+.coverage
 *.lbdb
+*.lbdb.wal

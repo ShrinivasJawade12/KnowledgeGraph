@@ -1,7 +1,6 @@
 import sys, re, json, time
 from enum import Enum
 from collections import defaultdict
-from pathlib import Path
 from typing import List
 from pydantic import BaseModel, Field
 
@@ -77,7 +76,6 @@ def main():
     for c in canon:
         for s in c["sources"]:
             sec2c[s["section_id"]][c["canonical_id"]] = c
-    sec_text = {s["id"]: s for s in model["sections"]}
 
     rels_path = OUTPUTS_DIR / f"{doc_id}_relationships_raw.json"
     done_path = OUTPUTS_DIR / f"{doc_id}_rel_done.json"
