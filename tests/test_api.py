@@ -96,3 +96,19 @@ def test_route_guide(client, monkeypatch):
     assert r.status_code == 200
     assert fake.prompts[-1].index("Alpha") < fake.prompts[-1].index("Beta")
     assert client.post("/study-guide/route", json={"concept_ids": ["missing"]}).status_code == 404
+
+
+def test_ui_served_at_root(client):
+    r = client.get("/")
+    assert r.status_code == 200 and "<div id=\"root\">" in r.text
+
+
+def test_subject_name_from_registry_in_prompt(client, monkeypatch):
+    fake = FakeLLM()
+    monkeypatch.setattr(llm, "get_llm", lambda: fake)
+    client.post("/study-guide", json={"concept_id": "ds-a", "scope": "this"})
+    assert "from a Data Science textbook" in fake.prompts[-1]
+
+
+def test_subject_lookup_by_stored_subject_id(client):
+    assert client.get("/subjects/subject1_data_science/graph").status_code == 200

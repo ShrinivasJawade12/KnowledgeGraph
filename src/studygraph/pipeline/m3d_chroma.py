@@ -8,7 +8,7 @@ persistent Chroma vector store. Does NOT re-run the pipeline or re-embed anythin
 import sys, json
 import numpy as np
 import chromadb
-from studygraph.config import OUTPUTS_DIR
+from studygraph.config import OUTPUTS_DIR, settings
 
 CHROMA_PATH = str(OUTPUTS_DIR / "chroma")
 
@@ -61,7 +61,7 @@ def query(doc_id, text, k=5):
 
 
 def main():
-    doc_id = "Data_Science"
+    doc_id = settings.default_doc_id
     if len(sys.argv) >= 2 and sys.argv[1] == "query":
         query(doc_id, " ".join(sys.argv[2:]))
     else:

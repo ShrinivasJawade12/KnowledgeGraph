@@ -50,3 +50,25 @@ def test_other_subject_untouched_on_reload(tmp_path):
     load_graph(conn, SAMPLE_GRAPH, SUBJECT)
     load_graph(conn, SAMPLE_GRAPH, SUBJECT)
     assert rows(conn, "MATCH (c:Concept {subject_id:'other_subject'}) RETURN count(c) AS n")[0]["n"] == 1
+
+
+def test_unregistered_subject_is_discovered_by_api(tmp_path, monkeypatch):
+    import gc
+    from fastapi.testclient import TestClient
+    from studygraph import ladybug_store
+    from studygraph.api import main
+    from studygraph.config import settings
+
+    path = tmp_path / "x.lbdb"
+    db = lb.Database(str(path)); conn = lb.Connection(db)
+    load_graph(conn, SAMPLE_GRAPH, "subject9_cloud_computing")
+    conn.close(); del conn, db; gc.collect()
+
+    monkeypatch.setattr(settings, "ladybug_db_path", path)
+    ladybug_store._database.cache_clear()
+    with TestClient(main.app) as c:
+        subs = {s["id"]: s for s in c.get("/subjects").json()}
+        assert subs["subject9_cloud_computing"]["name"] == "Cloud Computing"
+        assert subs["subject9_cloud_computing"]["concept_count"] == 3
+        assert len(c.get("/subjects/subject9_cloud_computing/graph").json()["nodes"]) == 3
+    ladybug_store._database.cache_clear(); gc.collect()

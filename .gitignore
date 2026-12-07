@@ -46,3 +46,4 @@ src/studygraph/llm_clients_backup.py
 .coverage
 *.lbdb
 *.lbdb.wal
+!.env.example

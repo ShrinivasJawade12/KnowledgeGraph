@@ -7,7 +7,7 @@ import time
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import LLMClient
-from studygraph.config import OUTPUTS_DIR
+from studygraph.config import OUTPUTS_DIR, settings
 
 
 class ConceptType(str, Enum):
@@ -78,7 +78,7 @@ def evidence_verified(evidence, section_text):
 
 def main():
     args = sys.argv[1:]
-    model_path = Path(args[0]) if args else OUTPUTS_DIR / "Data_Science_m2_model.json"
+    model_path = Path(args[0]) if args else OUTPUTS_DIR / f"{settings.default_doc_id}_m2_model.json"
     only = args[args.index("--section") + 1] if "--section" in args else None
     limit = int(args[args.index("--limit") + 1]) if "--limit" in args else None
     sleep = float(args[args.index("--sleep") + 1]) if "--sleep" in args else 4.0

@@ -57,8 +57,8 @@ def main():
     elif len(sys.argv) >= 4 and sys.argv[1] == "query":
         query(sys.argv[2], " ".join(sys.argv[3:]))
     else:
-        print('Usage:\n  m3c_embed.py build outputs/Data_Science_chunks.json\n'
-              '  m3c_embed.py query Data_Science "linear regression"')
+        print('Usage:\n  m3c_embed.py build outputs/<DOC_ID>_chunks.json\n'
+              '  m3c_embed.py query <DOC_ID> "linear regression"')
 
 
 if __name__ == "__main__":

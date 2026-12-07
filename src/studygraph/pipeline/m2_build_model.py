@@ -1,10 +1,10 @@
 import sys, re, json
 from pathlib import Path
 import fitz  # PyMuPDF
+from studygraph import subjects
 from studygraph.config import OUTPUTS_DIR
 sys.stdout.reconfigure(encoding="utf-8")
 
-SUBJECT_ID = "subject1_data_science"
 
 FRONTMATTER = {"About PA-ADOPT", "Preface", "About OER", "Table of Contents"}
 
@@ -83,7 +83,7 @@ def in_span(pno, y, s_pg, s_y, e_pg, e_y):
     return True
 
 
-def build(pdf_path: Path):
+def build(pdf_path: Path, subject_id: str = None):
     doc = fitz.open(pdf_path)
     doc_id = pdf_path.stem
     toc = doc.get_toc()  # [level, title, page(1-based)]
@@ -187,7 +187,7 @@ def build(pdf_path: Path):
 
     model = {
         "meta": {
-            "subject_id": SUBJECT_ID, "doc_id": doc_id,
+            "subject_id": subject_id or subjects.for_doc(doc_id)["subject_id"], "doc_id": doc_id,
             "num_pages": doc.page_count,
             "num_sections": len(secs),
             "num_content_sections": sum(s["type"] == "content" for s in secs),
@@ -208,10 +208,12 @@ def build(pdf_path: Path):
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python m2_build_model.py <path-to-pdf>")
+        print("Usage: python m2_build_model.py <path-to-pdf> [--subject-id ID]")
         sys.exit(1)
     pdf_path = Path(sys.argv[1])
-    model = build(pdf_path)
+    subject_id = (sys.argv[sys.argv.index("--subject-id") + 1]
+                  if "--subject-id" in sys.argv else None)
+    model = build(pdf_path, subject_id)
 
     out = OUTPUTS_DIR / f"{pdf_path.stem}_m2_model.json"
     out.write_text(json.dumps(model, indent=2, ensure_ascii=False), encoding="utf-8")

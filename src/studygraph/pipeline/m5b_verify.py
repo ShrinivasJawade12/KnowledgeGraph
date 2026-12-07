@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import LLMClient
-from studygraph.config import OUTPUTS_DIR
+from studygraph.config import OUTPUTS_DIR, settings
 from studygraph.pipeline.common import slug
 
 
@@ -62,7 +62,7 @@ def merge_cluster(members, name_hint, used):
 
 
 def main():
-    doc_id = sys.argv[1] if len(sys.argv) > 1 else "Data_Science"
+    doc_id = sys.argv[1] if len(sys.argv) > 1 else settings.default_doc_id
     sleep = float(sys.argv[sys.argv.index("--sleep") + 1]) if "--sleep" in sys.argv else 4.0
     canon = json.loads((OUTPUTS_DIR / f"{doc_id}_concepts_canonical_stage5a.json")
                        .read_text(encoding="utf-8"))

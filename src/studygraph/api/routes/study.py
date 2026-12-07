@@ -8,6 +8,7 @@ from studygraph.api.repository import get_concept, get_neighbors
 from studygraph.api.schemas import RouteGuideRequest, StudyGuideRequest, StudyGuideResult
 from studygraph.ladybug_store import get_connection
 from studygraph.schema import RELATION_TYPES
+from studygraph.subjects import name_for_subject_id
 
 router = APIRouter()
 
@@ -107,8 +108,8 @@ def study_guide_route(req: RouteGuideRequest):
         for i, c in enumerate(concepts))
 
     parts = [
-        f"Write a study guide (Markdown) that teaches this LEARNING PATH from a Data Science "
-        f"textbook, for a {req.level} learner. Teach the concepts IN THE GIVEN ORDER, since each "
+        f"Write a study guide (Markdown) that teaches this LEARNING PATH from a "
+        f"{name_for_subject_id(concepts[0].get('subject_id'))} textbook, for a {req.level} learner. Teach the concepts IN THE GIVEN ORDER, since each "
         f"step builds toward the next. Explicitly connect each step back to the previous one.",
         f"\nLearning path (in order):\n{listing}",
         f"\nFor each concept include: {inc}.",

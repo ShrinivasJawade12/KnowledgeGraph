@@ -5,8 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KnowledgeGraph</title>
 
-<!-- Backend URL. Change this (or set it before this file is served) when you host the API. -->
-<script>window.STUDYGRAPH_API_URL = window.STUDYGRAPH_API_URL || "http://localhost:8000";</script>
+<!-- Backend URL, resolved at runtime (first match wins):
+     1. ?api=<url> in the address bar (remembered in this browser; ?api=auto forgets it)
+     2. window.STUDYGRAPH_API_URL, if a host page sets it before this script
+     3. this page's own origin, when the page is served over http(s) (the API serves it at "/")
+     4. http://localhost:8000 when the file is opened from disk -->
+<script>
+(function () {
+    var q = new URLSearchParams(location.search).get("api");
+    if (q === "auto") { localStorage.removeItem("studygraph_api"); q = null; }
+    if (q) localStorage.setItem("studygraph_api", q);
+    var url = q || localStorage.getItem("studygraph_api") || window.STUDYGRAPH_API_URL ||
+        (location.protocol.indexOf("http") === 0 ? location.origin : "http://localhost:8000");
+    window.STUDYGRAPH_API_URL = url.replace(/\/+$/, "");
+})();
+</script>
 
 <script type="importmap">
 {
@@ -1648,6 +1661,7 @@ h3 {
     color: var(--primary);
     font-size: 18px;
 }
+.gate { padding: 48px; font-size: 15px; color: #475569; }
 </style>
 </head>
 <body>
@@ -1770,6 +1784,7 @@ const API = window.STUDYGRAPH_API_URL;
 
 async function getSubjects() {
     const r = await fetch(`${API}/subjects`);
+    if (!r.ok) throw new Error(`subjects failed: ${r.status}`);
     return r.json();
 }
 async function getGraph(sid, params = {}) {
@@ -1801,18 +1816,19 @@ async function generateRouteGuide(body) {
 }
 
 // ===== context/AppContext.jsx =====
-const SUBJECT = { id: "data_science", name: "Data Science" };
 const Ctx = createContext(null);
 const useApp = () => useContext(Ctx);
 
-function AppProvider({ children }) {
+function AppProvider({ children, subject }) {
+    // per-subject browser storage; Data Science keeps its original keys so saved progress survives
+    const key = (name) => `${name}_${subject.id === "data_science" ? "ds" : subject.id}`;
     const [graph, setGraph] = useState({ nodes: [], edges: [] });
     const [graphLoaded, setGraphLoaded] = useState(false);
 
-    const [learned, setLearned] = useState(() => new Set(load("learned_ds", [])));
-    const [guides, setGuides] = useState(() => load("guides_ds", []));
-    const [quizResults, setQuizResults] = useState(() => load("quiz_ds", []));
-    const [notes, setNotes] = useState(() => load("notes_ds", {}));
+    const [learned, setLearned] = useState(() => new Set(load(key("learned"), [])));
+    const [guides, setGuides] = useState(() => load(key("guides"), []));
+    const [quizResults, setQuizResults] = useState(() => load(key("quiz"), []));
+    const [notes, setNotes] = useState(() => load(key("notes"), {}));
 
     // cross-screen selection
     const [studyConcept, setStudyConcept] = useState(null); // { id, name }
@@ -1820,16 +1836,16 @@ function AppProvider({ children }) {
     const [activeGuide, setActiveGuide] = useState(null);
 
     useEffect(() => {
-        getGraph(SUBJECT.id, { include_inferred: true })
+        getGraph(subject.id, { include_inferred: true })
             .then((d) => { setGraph(d); setGraphLoaded(true); })
             .catch(() => setGraphLoaded(true));
-    }, []);
+    }, [subject.id]);
 
     const toggleLearned = useCallback((id) => {
         setLearned((prev) => {
             const s = new Set(prev);
             s.has(id) ? s.delete(id) : s.add(id);
-            save("learned_ds", [...s]);
+            save(key("learned"), [...s]);
             return s;
         });
     }, []);
@@ -1837,7 +1853,7 @@ function AppProvider({ children }) {
     const addGuide = useCallback((g) => {
         setGuides((prev) => {
             const list = [g, ...prev].slice(0, 50);
-            save("guides_ds", list);
+            save(key("guides"), list);
             return list;
         });
     }, []);
@@ -1845,7 +1861,7 @@ function AppProvider({ children }) {
     const deleteGuide = useCallback((id) => {
         setGuides((prev) => {
             const list = prev.filter((x) => x.id !== id);
-            save("guides_ds", list);
+            save(key("guides"), list);
             return list;
         });
     }, []);
@@ -1853,7 +1869,7 @@ function AppProvider({ children }) {
     const addQuizResult = useCallback((r) => {
         setQuizResults((prev) => {
             const list = [r, ...prev].slice(0, 300);
-            save("quiz_ds", list);
+            save(key("quiz"), list);
             return list;
         });
     }, []);
@@ -1861,14 +1877,14 @@ function AppProvider({ children }) {
     const setNote = useCallback((cid, text) => {
         setNotes((prev) => {
             const n = { ...prev, [cid]: text };
-            save("notes_ds", n);
+            save(key("notes"), n);
             return n;
         });
     }, []);
 
     return (
         <Ctx.Provider value={{
-            subject: SUBJECT, graph, graphLoaded,
+            subject, graph, graphLoaded,
             learned, toggleLearned,
             guides, addGuide, deleteGuide,
             quizResults, addQuizResult,
@@ -2180,7 +2196,7 @@ function Quiz({ quiz, onComplete }) {
 // ===== screens/HomeScreen.jsx =====
 function HomeScreen() {
     const nav = useNavigate();
-    const { graph, graphLoaded, learned, guides, setActiveGuide } = useApp();
+    const { subject, graph, graphLoaded, learned, guides, setActiveGuide } = useApp();
 
     const recent = guides.slice(0, 4);
     const last = guides[0];
@@ -2201,7 +2217,7 @@ function HomeScreen() {
                 <div className="hero2-inner">
                     <div className="badge">✦ YOUR LEARNING SPACE</div>
                     <h1>Understand concepts.<br />Discover <span>connections.</span></h1>
-                    <p>Explore the knowledge graph and see how different ideas connect within Data Science.</p>
+                    <p>Explore the knowledge graph and see how different ideas connect within {subject.name}.</p>
                     <button className="cta" onClick={() => nav("/map")}>Explore Knowledge Map →</button>
                     {graphLoaded &&
                         <div className="hero2-stats">
@@ -3079,13 +3095,45 @@ function App() {
 }
 
 
+// ===== subject selection =====
+// Subject comes from ?subject=<id>, else the last one used, else the first subject with data.
+function SubjectGate() {
+    const [subjects, setSubjects] = useState(null);
+    const [error, setError] = useState(null);
+
+    useEffect(() => {
+        getSubjects().then(setSubjects).catch((e) => { setError(String(e)); setSubjects([]); });
+    }, []);
+
+    if (!subjects) return <div className="gate">Loading…</div>;
+
+    const wanted = new URLSearchParams(location.search).get("subject")
+        || localStorage.getItem("studygraph_subject");
+    const pick = subjects.find((s) => s.id === wanted)
+        || subjects.find((s) => s.active) || subjects[0];
+
+    if (!pick) {
+        return (
+            <div className="gate">
+                Could not load subjects from the API at <code>{API}</code>.{" "}
+                {error ? `(${error})` : ""} Open this page with <code>?api=&lt;API URL&gt;</code> to point it elsewhere.
+            </div>
+        );
+    }
+    localStorage.setItem("studygraph_subject", pick.id);
+    return (
+        <AppProvider subject={pick} key={pick.id}>
+            <App />
+        </AppProvider>
+    );
+}
+
+
 // ===== mount =====
 ReactDOM.createRoot(document.getElementById("root")).render(
     <React.StrictMode>
         <HashRouter>
-            <AppProvider>
-                <App />
-            </AppProvider>
+            <SubjectGate />
         </HashRouter>
     </React.StrictMode>
 );

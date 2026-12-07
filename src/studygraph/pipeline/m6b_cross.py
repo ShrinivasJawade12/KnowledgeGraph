@@ -7,7 +7,8 @@ from pydantic import BaseModel
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import LLMClient, EmbeddingModel
-from studygraph.config import OUTPUTS_DIR
+from studygraph import subjects
+from studygraph.config import OUTPUTS_DIR, settings
 
 TH = 0.50          # min cosine to consider a cross-component pair
 MAX_CAND = 80      # cap candidates (controls LLM cost)
@@ -35,7 +36,7 @@ class CrossRelList(BaseModel):
     results: List[CrossRel]
 
 
-PROMPT = """These are candidate pairs of concepts from DIFFERENT parts of a Data Science
+PROMPT = """These are candidate pairs of concepts from DIFFERENT parts of a {subject}
 textbook. They did NOT appear together in one section, so judge only from each concept's
 description whether a MEANINGFUL, specific relationship exists.
 
@@ -51,7 +52,7 @@ PAIRS:
 
 
 def main():
-    doc_id = sys.argv[1] if len(sys.argv) > 1 else "Data_Science"
+    doc_id = sys.argv[1] if len(sys.argv) > 1 else settings.default_doc_id
     sleep = float(sys.argv[sys.argv.index("--sleep") + 1]) if "--sleep" in sys.argv else 4.0
     graph = json.loads((OUTPUTS_DIR / f"{doc_id}_graph.json").read_text(encoding="utf-8"))
     nodes, edges = graph["nodes"], graph["edges"]
@@ -104,7 +105,7 @@ def main():
         res = None
         for attempt in range(5):
             try:
-                res = client.complete(PROMPT.format(pairs=listing), CrossRelList)
+                res = client.complete(PROMPT.format(pairs=listing, subject=subjects.for_doc(doc_id)["name"]), CrossRelList)
                 break
             except Exception as e:
                 m = str(e)

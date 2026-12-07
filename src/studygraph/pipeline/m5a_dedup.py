@@ -4,7 +4,7 @@ from rapidfuzz import fuzz
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import EmbeddingModel
-from studygraph.config import OUTPUTS_DIR
+from studygraph.config import OUTPUTS_DIR, settings
 from studygraph.pipeline.common import norm, slug
 
 COSINE_TH = 0.85   # embedding-similarity flag threshold (tunable)
@@ -12,7 +12,7 @@ FUZZY_TH = 88      # string-similarity flag threshold
 
 
 def main():
-    doc_id = sys.argv[1] if len(sys.argv) > 1 else "Data_Science"
+    doc_id = sys.argv[1] if len(sys.argv) > 1 else settings.default_doc_id
     raw = json.loads((OUTPUTS_DIR / f"{doc_id}_concepts_raw.json").read_text(encoding="utf-8"))
 
     # 1) exact-match clustering on normalized canonical_name

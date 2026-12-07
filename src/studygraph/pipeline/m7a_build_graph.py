@@ -1,13 +1,13 @@
 import sys, json
 from collections import Counter
 import networkx as nx
-from studygraph.config import OUTPUTS_DIR
+from studygraph.config import OUTPUTS_DIR, settings
 
 sys.stdout.reconfigure(encoding="utf-8")
 
 
 def main():
-    doc_id = sys.argv[1] if len(sys.argv) > 1 else "Data_Science"
+    doc_id = sys.argv[1] if len(sys.argv) > 1 else settings.default_doc_id
     canon = json.loads((OUTPUTS_DIR / f"{doc_id}_concepts_canonical.json").read_text(encoding="utf-8"))
     rels = json.loads((OUTPUTS_DIR / f"{doc_id}_relationships_raw.json").read_text(encoding="utf-8"))
     cross_path = OUTPUTS_DIR / f"{doc_id}_relationships_cross.json"

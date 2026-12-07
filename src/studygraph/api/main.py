@@ -3,20 +3,28 @@ StudyGraph backend API (FastAPI).
 
 Run from the repo root (any one of these):
 
+    python src/studygraph/api/main.py                              # simplest
     python -m studygraph.api.main                                  # needs PYTHONPATH=src
     PYTHONPATH=src uvicorn studygraph.api.main:app --reload --port 8000
     $env:PYTHONPATH="src"; uvicorn studygraph.api.main:app --reload --port 8000   # PowerShell
 
 Host/port can be set with API_HOST / API_PORT (defaults 0.0.0.0 / 8000).
+The UI is served at http://localhost:<API_PORT>/ (from FRONTEND_DIR).
 """
 import os
+import sys
+from pathlib import Path
 
-import uvicorn
-from fastapi import FastAPI
-from fastapi.middleware.cors import CORSMiddleware
+if __package__ in (None, ""):   # run as a plain script: make `studygraph` importable
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from studygraph.api.routes import graph, study
-from studygraph.config import settings
+import uvicorn  # noqa: E402
+from fastapi import FastAPI, HTTPException  # noqa: E402
+from fastapi.middleware.cors import CORSMiddleware  # noqa: E402
+from fastapi.responses import FileResponse  # noqa: E402
+
+from studygraph.api.routes import graph, study  # noqa: E402
+from studygraph.config import settings  # noqa: E402
 
 app = FastAPI(title="StudyGraph API")
 app.add_middleware(
@@ -28,6 +36,15 @@ app.add_middleware(
 )
 app.include_router(graph.router)
 app.include_router(study.router)
+
+
+@app.get("/", include_in_schema=False)
+def ui():
+    """Serve the single-file frontend, so one server hosts both UI and API."""
+    page = settings.frontend_dir / "index.html"
+    if not page.exists():
+        raise HTTPException(404, f"frontend not found at {page} (set FRONTEND_DIR)")
+    return FileResponse(page)
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import LLMClient
-from studygraph.config import OUTPUTS_DIR
+from studygraph.config import OUTPUTS_DIR, settings
 
 
 class RelType(str, Enum):
@@ -66,7 +66,7 @@ def ev_ok(ev, text):
 
 
 def main():
-    doc_id = sys.argv[1] if len(sys.argv) > 1 else "Data_Science"
+    doc_id = sys.argv[1] if len(sys.argv) > 1 else settings.default_doc_id
     sleep = float(sys.argv[sys.argv.index("--sleep") + 1]) if "--sleep" in sys.argv else 4.0
 
     model = json.loads((OUTPUTS_DIR / f"{doc_id}_m2_model.json").read_text(encoding="utf-8"))

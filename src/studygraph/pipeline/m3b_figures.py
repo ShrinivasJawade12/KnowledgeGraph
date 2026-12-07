@@ -5,7 +5,8 @@ from pydantic import BaseModel, Field
 
 sys.stdout.reconfigure(encoding="utf-8")
 from studygraph.llm_clients import VisionClient
-from studygraph.config import OUTPUTS_DIR
+from studygraph import subjects
+from studygraph.config import OUTPUTS_DIR, settings
 
 
 class FigureDescription(BaseModel):
@@ -18,7 +19,7 @@ class FigureDescription(BaseModel):
 
 
 PROMPT = (
-    "You are analyzing ONE figure extracted from a Data Science textbook. "
+    "You are analyzing ONE figure extracted from a {subject} textbook. "
     "Describe ONLY what is visibly present. Never infer facts not shown in the image. "
     "If it is decorative (logo, icon, cover art), set is_informative=false and keep "
     "other fields brief. figure_type must be one of: plot, diagram, screenshot, "
@@ -29,13 +30,14 @@ PROMPT = (
 
 
 def main():
-    model_path = Path(sys.argv[1]) if len(sys.argv) > 1 else OUTPUTS_DIR / "Data_Science_m2_model.json"
+    model_path = Path(sys.argv[1]) if len(sys.argv) > 1 else OUTPUTS_DIR / f"{settings.default_doc_id}_m2_model.json"
     limit = None
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
 
     model = json.loads(model_path.read_text(encoding="utf-8"))
     figures = model["figures"]
+    subject_name = subjects.name_for_subject_id(model["meta"].get("subject_id", ""))
     client = VisionClient()
 
     todo = [f for f in figures if f.get("image_path")]
@@ -46,7 +48,7 @@ def main():
     for i, fig in enumerate(todo, 1):
         try:
             desc: FigureDescription = client.describe(
-                fig["image_path"], PROMPT, FigureDescription)
+                fig["image_path"], PROMPT.replace("{subject}", subject_name), FigureDescription)
             fig["vision_description"] = desc.model_dump()
             tag = "info" if desc.is_informative else "decor"
             print(f"[{i}/{len(todo)}] {fig['id']} p{fig['page']} "

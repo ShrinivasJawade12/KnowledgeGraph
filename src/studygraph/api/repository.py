@@ -92,3 +92,9 @@ def node_count(nsid: str) -> int:
             {"sid": nsid},
         )
     return int(rows[0]["n"]) if rows else 0
+
+
+def subject_ids_in_db() -> list:
+    with get_connection() as conn:
+        rows = query_rows(conn, "MATCH (c:Concept) RETURN DISTINCT c.subject_id AS sid")
+    return [r["sid"] for r in rows if r["sid"]]

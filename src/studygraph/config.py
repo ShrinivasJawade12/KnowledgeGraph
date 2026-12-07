@@ -28,6 +28,13 @@ class Settings:
     ladybug_db_path: Path = Path(
         os.getenv("LADYBUG_DB_PATH", str(ROOT_DIR / "knowledge_graph.lbdb")))
 
+    # Subject registry (JSON list) and the document the pipeline uses when none is given
+    subjects_file: Path = Path(os.getenv("SUBJECTS_FILE", str(ROOT_DIR / "config" / "subjects.json")))
+    default_doc_id: str = os.getenv("DOC_ID", "Data_Science")
+
+    # Folder holding the single-file UI; the API serves its index.html at "/"
+    frontend_dir: Path = Path(os.getenv("FRONTEND_DIR", str(ROOT_DIR / "frontend")))
+
     # Comma-separated browser origins allowed to call the API
     cors_origins: tuple = tuple(
         o.strip() for o in os.getenv(

@@ -57,7 +57,7 @@ def load_graph(conn, graph: dict, subject_id: str):
 def main():
     from studygraph.ladybug_store import lb
     sys.stdout.reconfigure(encoding="utf-8")
-    doc_id = sys.argv[1] if len(sys.argv) > 1 else "Data_Science"
+    doc_id = sys.argv[1] if len(sys.argv) > 1 else settings.default_doc_id
     graph = json.loads((OUTPUTS_DIR / f"{doc_id}_graph.json").read_text(encoding="utf-8"))
     model = json.loads((OUTPUTS_DIR / f"{doc_id}_m2_model.json").read_text(encoding="utf-8"))
     subject_id = model["meta"]["subject_id"]

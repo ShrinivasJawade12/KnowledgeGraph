@@ -1,5 +1,6 @@
 """Prompt building and the learning-objective guardrail for study guides."""
 from studygraph.api import llm
+from studygraph.subjects import name_for_subject_id
 from studygraph.api.schemas import ObjectiveCheck, StudyGuideRequest
 
 
@@ -47,7 +48,8 @@ def build_prompt(c, neigh, two_hop, req: StudyGuideRequest) -> str:
 
     parts = [
         f"Write a personalized study guide (Markdown) for the concept '{c['name']}' "
-        f"({c.get('type')}) from a Data Science textbook, for a {req.level} learner.",
+        f"({c.get('type')}) from a {name_for_subject_id(c.get('subject_id'))} textbook, "
+        f"for a {req.level} learner.",
         f"Concept description (from the textbook): {c.get('description')}",
         f"\nRelated concepts and how they connect:\n{nlist}{extra}",
         f"\nFor the main concept, include: {inc}.",

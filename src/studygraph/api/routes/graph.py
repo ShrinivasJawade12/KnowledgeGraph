@@ -3,8 +3,9 @@ from typing import Optional
 
 from fastapi import APIRouter, HTTPException
 
-from studygraph.api.repository import get_concept, get_neighbors, node_count, query_rows
-from studygraph.api.subjects import BY_ID, SUBJECTS
+from studygraph import subjects as subject_registry
+from studygraph.api.repository import (get_concept, get_neighbors, node_count, query_rows,
+                                        subject_ids_in_db)
 from studygraph.ladybug_store import get_connection
 from studygraph.schema import RELATION_TYPES
 
@@ -13,21 +14,28 @@ router = APIRouter()
 
 @router.get("/subjects")
 def subjects():
+    """Registry subjects (config/subjects.json) plus any other subject found in the DB."""
     out = []
+    listed = set()
 
-    for subject in SUBJECTS:
-        n = node_count(subject["subject_id"])
+    for subject in subject_registry.registry():
+        listed.add(subject["subject_id"])
+        out.append(_summary(subject))
 
-        out.append({
-            **{
-                k: subject[k]
-                for k in ("id", "name", "icon", "description")
-            },
-            "active": n > 0,
-            "concept_count": n,
-        })
+    for sid in subject_ids_in_db():
+        if sid not in listed:
+            out.append(_summary(subject_registry.discovered(sid)))
 
     return out
+
+
+def _summary(subject: dict) -> dict:
+    n = node_count(subject["subject_id"])
+    return {
+        **{k: subject.get(k, "") for k in ("id", "name", "icon", "description")},
+        "active": n > 0,
+        "concept_count": n,
+    }
 
 
 @router.get("/subjects/{sid}/graph")
@@ -38,7 +46,7 @@ def graph(
     rel_type: Optional[str] = None,
     min_confidence: float = 0.0,
 ):
-    sub = BY_ID.get(sid)
+    sub = subject_registry.find(sid) or subject_registry.find(sid, subject_ids_in_db())
 
     if not sub:
         raise HTTPException(404, "unknown subject")
