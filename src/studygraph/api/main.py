@@ -36,14 +36,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(graph.router)
+app.include_router(study.router)
 
 
 @app.exception_handler(DatabaseMissing)
 def database_missing(_request, exc):
     return JSONResponse(status_code=503, content={"detail": str(exc)})
-
-
-app.include_router(study.router)
 
 
 @app.get("/", include_in_schema=False)
