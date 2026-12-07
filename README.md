@@ -31,6 +31,7 @@ cp .env.example .env        # fill in keys
 PYTHONPATH=src uvicorn studygraph.api.main:app --host 0.0.0.0 --port 8000
 ```
 (PowerShell: `$env:PYTHONPATH="src"; uvicorn studygraph.api.main:app --port 8000`)
+Or: `PYTHONPATH=src python -m studygraph.api.main` (set `API_PORT` to change the port).
 
 ## Run pipeline (from repo root, PYTHONPATH=src)
 ```
