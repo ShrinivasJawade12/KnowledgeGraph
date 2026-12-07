@@ -40,10 +40,6 @@ src/studygraph/llm_clients_backup.py
 
 # Local databases and migration files
 *.lbdb
-neo4j-migration-tmp/
-neo4j-plugins/
 
 # Local databases and migration files
 *.lbdb
-neo4j-migration-tmp/
-neo4j-plugins/

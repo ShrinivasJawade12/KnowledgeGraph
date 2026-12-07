@@ -5,8 +5,8 @@ same way for both, so the rest of the codebase needs no changes.
 """
 import base64
 from pathlib import Path
-from config import settings
 import os
+from studygraph.config import settings
 
 class LLMClient:
     """Text-only structured generation. .complete(prompt, schema) -> pydantic instance."""
