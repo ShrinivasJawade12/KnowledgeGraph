@@ -5,6 +5,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY src ./src
 ENV PYTHONPATH=/app/src \
     LADYBUG_DB_PATH=/data/knowledge_graph.lbdb
-EXPOSE 8000
+EXPOSE 8010
 # mount your .lbdb at /data and pass keys / CORS_ORIGINS as environment variables
-CMD ["uvicorn", "studygraph.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "studygraph.api.main:app", "--host", "0.0.0.0", "--port", "8010"]

@@ -9,14 +9,14 @@
      1. ?api=<url> in the address bar (remembered in this browser; ?api=auto forgets it)
      2. window.STUDYGRAPH_API_URL, if a host page sets it before this script
      3. this page's own origin, when the page is served over http(s) (the API serves it at "/")
-     4. http://localhost:8000 when the file is opened from disk -->
+     4. http://localhost:8010 when the file is opened from disk -->
 <script>
 (function () {
     var q = new URLSearchParams(location.search).get("api");
     if (q === "auto") { localStorage.removeItem("studygraph_api"); q = null; }
     if (q) localStorage.setItem("studygraph_api", q);
     var url = q || localStorage.getItem("studygraph_api") || window.STUDYGRAPH_API_URL ||
-        (location.protocol.indexOf("http") === 0 ? location.origin : "http://localhost:8000");
+        (location.protocol.indexOf("http") === 0 ? location.origin : "http://localhost:8010");
     window.STUDYGRAPH_API_URL = url.replace(/\/+$/, "");
 })();
 </script>

@@ -32,17 +32,17 @@ pip install -r requirements.txt
 copy .env.example .env            # fill in keys
 python src\studygraph\api\main.py
 ```
-Open http://localhost:8000/ for the UI (API endpoints are on the same server).
-Change the port with `$env:API_PORT="8010"` before starting.
+Open http://localhost:8010/ for the UI (API endpoints are on the same server).
+Change the port with `$env:API_PORT="<port>"` (or `API_PORT` in `.env`) before starting.
 
-Alternatives: `$env:PYTHONPATH="src"; uvicorn studygraph.api.main:app --reload --port 8000`
-(bash: `PYTHONPATH=src uvicorn studygraph.api.main:app --reload --port 8000`).
+Alternatives: `$env:PYTHONPATH="src"; uvicorn studygraph.api.main:app --reload --port 8010`
+(bash: `PYTHONPATH=src uvicorn studygraph.api.main:app --reload --port 8010`).
 
 ## Configuration (all via `.env` / environment)
 | Variable | Default | Purpose |
 |---|---|---|
 | `LADYBUG_DB_PATH` | `./knowledge_graph.lbdb` | graph database file |
-| `API_HOST` / `API_PORT` | `0.0.0.0` / `8000` | where the server listens |
+| `API_HOST` / `API_PORT` | `0.0.0.0` / `8010` | where the server listens |
 | `CORS_ORIGINS` | localhost:5173/4173 | extra origins allowed to call the API |
 | `SUBJECTS_FILE` | `config/subjects.json` | subject registry |
 | `DOC_ID` | `Data_Science` | default document for pipeline steps |

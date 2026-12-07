@@ -5,10 +5,10 @@ Run from the repo root (any one of these):
 
     python src/studygraph/api/main.py                              # simplest
     python -m studygraph.api.main                                  # needs PYTHONPATH=src
-    PYTHONPATH=src uvicorn studygraph.api.main:app --reload --port 8000
-    $env:PYTHONPATH="src"; uvicorn studygraph.api.main:app --reload --port 8000   # PowerShell
+    PYTHONPATH=src uvicorn studygraph.api.main:app --reload --port 8010
+    $env:PYTHONPATH="src"; uvicorn studygraph.api.main:app --reload --port 8010   # PowerShell
 
-Host/port can be set with API_HOST / API_PORT (defaults 0.0.0.0 / 8000).
+Host/port can be set with API_HOST / API_PORT (defaults 0.0.0.0 / 8010).
 The UI is served at http://localhost:<API_PORT>/ (from FRONTEND_DIR).
 """
 import os
@@ -48,4 +48,4 @@ def ui():
 
 
 if __name__ == "__main__":
-    uvicorn.run(app, host=os.getenv("API_HOST", "0.0.0.0"), port=int(os.getenv("API_PORT", "8000")))
+    uvicorn.run(app, host=os.getenv("API_HOST", "0.0.0.0"), port=int(os.getenv("API_PORT", "8010")))
