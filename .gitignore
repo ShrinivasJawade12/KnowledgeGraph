@@ -1,49 +1,55 @@
 # Python
 __pycache__/
 *.py[cod]
-venv/
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
 .venv/
-Atlas
-.Atlas/
+venv/
 env/
+KGvenv/
+Atlas/
+.Atlas/
 
 # Environment variables
 .env
 .env.*
+!.env.example
 
-# IDE
+# IDE and editor
 .vscode/
+.idea/
 
-# Logs
+# Logs and coverage
 *.log
+coverage.xml
 
-# Database
+# Databases and local backups
 *.db
+*.sqlite
+*.sqlite3
+*.lbdb
+*.lbdb.wal
 
-# Node
-node_modules/
-dist/
-
-# OS
-.DS_Store
-Thumbs.db
-
-
-# Embedding and vector database backups
+# Embedding and vector database data
 outputs/chroma/
 outputs/chroma_bge_backup/
 backup_before_titan/
 
-# Local backups
+# Local backup modules
 src/studygraph/llm_clients_backup.py
 
+# Node
+node_modules/
+dist/
+build/
 
-# Local databases and migration files
-*.lbdb
-
-# Local databases and migration files
-*.lbdb.pytest_cache/
-.coverage
-*.lbdb
-*.lbdb.wal
-!.env.example
+# OS
+.DS_Store
+Thumbs.db
